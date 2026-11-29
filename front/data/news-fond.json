@@ -1,11 +1,11 @@
 {
- "genere": "2026-11-29T14:07:49.038Z",
+ "genere": "2026-11-29T22:07:26.793Z",
  "globales": [
   {
-   "titre": "Le dollar australien rebondit porté par un rapport du FMI - TradingView",
-   "source": "TradingView",
-   "date": "Fri, 27 Nov 2026 12:01:28 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15MzhBTWF5c2d2cWZmTUx4SEZkRnFPc0VZT01QeThrNnI5NGhXSXp6T254TGhvbWlhUEc0bUYzckttdEJyMmhQc3gweFB5cU80YXdqb3VEZVpHelo2RUZmdEtB?oc=5",
+   "titre": "Les marchés émergents dépasseront les économies développées d’ici 2034, selon un rapport - Zonebourse Suisse",
+   "source": "Zonebourse Suisse",
+   "date": "Sun, 29 Nov 2026 14:13:13 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYTVjbFJVZ0Q1SVJvZEpHdVp3MjZBV0xURHd0eW4xWFo1ME9WXzVSVVYyazlrQUFGZE5icGV3U1I5ODJXNGZFYXRMaTZ2YVJxa3kydHBMVVRIUEs0d2VzcXRjRU50NE5zQUp5SGV1b1ItbEcwR0lXeFBfalpQZk5aUUJtNXdpcm9BNUozYXJubzAzcFdDV201NGw3aHg1OW9tX21jZ1ozSE1SY0dyajh1aHBPU2VnN1N5bGRwWEIydWF4dXFXN2hONGJ1eW50NG4tR0VZbVgyUXFkWmxaM1A4ejdR?oc=5",
    "tag": "International",
    "categorie": "globale",
    "sentiment": "positive"
@@ -67,6 +67,15 @@
  ],
  "produits": [
   {
+   "titre": "CAC 40, SBF 120 : la France en crise, la Bourse en fête - Le Revenu",
+   "source": "Le Revenu",
+   "date": "Sat, 28 Nov 2026 08:13:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPOWs5QTNhTlJVaGpCblRJdk1BMmQ0akREUEhIcTlySmJaOUV4c2xub3hZWFNIdE52cVU4cUl5dy1Fa0MtR0k1SkljeTk1dVFJWFJyMjFpS1R3UkV4RTYyRWZUeXRxenJNUlNkZ3BrNnJLVkFySG02VzNDdVVrbWZ5ZXpfZUw5aktSOTFzdkx5eUpVQmIxWFhB?oc=5",
+   "tag": "CAC 40",
+   "categorie": "produits",
+   "sentiment": "negative"
+  },
+  {
    "titre": "CAC 40, Engie, L’Oréal, Thales, Capgemini, Nvidia… les actions en Bourse au programme de Momentum - Capital.fr",
    "source": "Capital.fr",
    "date": "Sat, 28 Nov 2026 07:30:00 GMT",
@@ -81,6 +90,15 @@
    "date": "Fri, 27 Nov 2026 16:39:49 GMT",
    "lien": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9SeTh5WXp6M09uZzhnVlpqcWltSVlNUDVZRnk1VndBZ2I5c2pmRjNGRkZVVG5VWk9xa0Q2US1BRUhBV1AzNkNjRHloX3FmbV83OXNJOWF0R3loTlRnOXZKdGUweHNkTl9uM2xscEhLWUxHUG9zTmFVR2dmU0U?oc=5",
    "tag": "Rheinmetall",
+   "categorie": "produits",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris - Boursorama",
+   "source": "Boursorama",
+   "date": "Fri, 27 Nov 2026 16:35:24 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
+   "tag": "Capgemini",
    "categorie": "produits",
    "sentiment": "neutre"
   },
@@ -103,15 +121,6 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris - Boursorama",
-   "source": "Boursorama",
-   "date": "Thu, 26 Nov 2026 08:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
-   "tag": "Capgemini",
-   "categorie": "produits",
-   "sentiment": "neutre"
-  },
-  {
    "titre": "Le Cac 40 efface ses gains après les statistiques américaines, la perspective d'un resserrement monétaire se confirme pour la Fed, STMicroelectronics, Legrand et Schneider derniers de l'indice - Investir Les Echos",
    "source": "Investir Les Echos",
    "date": "Wed, 25 Nov 2026 13:54:13 GMT",
@@ -119,15 +128,6 @@
    "tag": "CAC 40",
    "categorie": "produits",
    "sentiment": "positive"
-  },
-  {
-   "titre": "Le Cac 40 avance malgré le recul annoncé de la tech à Wall Street, Bureau Veritas et Rémy Cointreau recherchés - Investir Les Echos",
-   "source": "Investir Les Echos",
-   "date": "Wed, 25 Nov 2026 11:39:44 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQMFFzZ21CYl83VHpsYnMxbDhsRThpOXM0VHY4cjIxNjlUZHFCcnFFQkdBMGRXcWhrT2JzdnlIakM2TWtoZk1VRFdSZUhmVEJWOGVjMGduWFkxUmk5WXhqeGlQbDF5MUI5VVU2dEZUUFptNkRUYUt2Zkt1LUE0dWpKOEc2cFp2UFZEb3FUaFNneW41dXpISnJUeWVGRnNWbTMzVXhGVDZjM05KcWZkeG9jb1B0QXFWZ0ZGb1lPQzBmUGxFM0YwSUVwVmo3SmxHdXg2N0E3c3pCUEE5Rl9lVXoxS1F3a3gtQndlNlJxSFRfODhWRGtvb0xEMDY0cDZTNDZnaVJMdHJud1VVUzNR?oc=5",
-   "tag": "CAC 40",
-   "categorie": "produits",
-   "sentiment": "negative"
   },
   {
    "titre": "Rheinmetall, le bon, la brute et le truand de la défense allemande - Investir Les Echos",
@@ -141,20 +141,38 @@
  ],
  "eco": [
   {
-   "titre": "La semaine à venir à Wall Street-La volatilité des marchés boursiers sera mise à l'épreuve par les chiffres de - Boursorama",
-   "source": "Boursorama",
-   "date": "Sun, 29 Nov 2026 14:00:51 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxOVEg3N0pGdUhwWGFIa1JlUlFRcXRFSHhiQ3JKQlV3Uy1sTTZITWp5NEhkaENlT1NlWVRUZC1LWTk1YUp6N1FnMDJlQzBRVHloTE9xS1Y4c0duc0NiREEySlpSdkQ0NU5MdUFrOFZUYmRJNlpXLUpTTXZtdlljeTZ1SEJHN1d5bWVTTzF3RUg3XzIyNzZNb2gwUlUzcmRJZW1jM2JXb3ZyVlZvdTZkdzlESjNHV3dRUlZDa0tsUHdOb29jcDFiQ0ZYSC1lWFlrandtdV9YZGJTeW92aWdkcmtEa2pGMGVGMXNTOE9iUG83b1pYaUhBSmd2UVpkdG9UT0N0Vm94NzFnR2xzWXNDbUZKQ3JWdUZsUVVYeWxyWkV3UEQwSXlNSGh0bnptVF9wTXgxbDRqYkFuTUQyYndWb1R1ZmV4N2VKT25PQ2hqbU4wXzJWeHJSaElJZElTN3B1cFk5dXh2YtIB6gJBVV95cUxOMlRyejRFeGJOSl9QemhDdkpsT3lLV0VEQTdlX0RxcmV5MlBSSGpZT2ltUHAyT0VkVE1wRjktb1J4eGNYekJkNTRvLURfR1JDdndJSUdfbEltempQekRlUld2U28wb0FUdWxmbmRheVhsbjRTREV3S1RGTFNrRzlkbmpsdXBIM1lDZUszZm0tenROSzJzdEZYNXBaczRZZ1NZdnVZT2hDek5sU2ZVVEZsa0RvTnFwZGhjNkJKZF9hb0VFb1J4dTI2N3ZJRWVjU2VrM1gtQ3RMNWNHMkZyeDdFeUV1YVQ1SUpHNkx1QlpCdDZybTNVd2FSaUlRd1BRV1NQLWxhYm8xdmtxQVl2dWZ4aHBHek9tcFRtcTRla1VlNHozTzN1SldXMVdqcFdpRG5aQnZ2VHIxNlhUVGFtRndodU5KYkdvUlZ3azY2UTBELTh2dzFFVTVRUzN6NXlFOENhZ0ZiVjIzd2czUQ?oc=5",
+   "titre": "La Banque du Japon devrait relever ses taux en décembre et pourrait atteindre 2,25 % l’an prochain, selon Maeda - Zonebourse",
+   "source": "Zonebourse",
+   "date": "Sun, 29 Nov 2026 22:01:51 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOTlBczRjUnBPWlR1TFpoU2ZIOE5nRllEejhZdkN0bnJNWWwzbGZ0Rk8xdHUzOHY5QmxYYi1KN2ZRckZMenpRVE9LenNvZFZtcUp5aVVacDRnZEQxeVVJLUVzRVpabkJGa1JZVWVFSnI5YlRXcmlYODhDOEFoVlhWTkpBeWt4SEFUU3ZROE4xRXFIUGVpOVcxSVZoOFM1M2VHZmFZQkZBcWQ1MkRod0VSbnRYQnMwU0lJM0ozMjEwdlo2azdEZngzOEc0QlVTWXozZGRIOWYzaU9rR3lJTFRONlpER0V2S0QxQ1gzX2NySQ?oc=5",
    "tag": "bourse",
    "categorie": "eco",
    "sentiment": "neutre"
   },
   {
-   "titre": "Israël-Après un entretien avec Netanyahu, Eisenkot semble éloigner l'option d'un gouvernement d'union nationale - Zonebourse Suisse",
+   "titre": "Rheinmetall : une évidence au regard de la valorisation, moins en matière d’exécution - Zonebourse Suisse",
    "source": "Zonebourse Suisse",
-   "date": "Sun, 29 Nov 2026 13:44:22 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbmpabm5sVGVKa3lQcEtnTDd6cFNmVGVONzRGNXNUMExmbUF0anlTcVlVNGJKZnBCTFVXTGJpb3duVFdxdnhyTWR3aUV2NmZhR1p1SUg3WF9vMnZ6Q3k1NU4zckxBNTZySkRtaHJVX0JxZk5rTUJ2eVJCMDc0eWg5Z29OQ05DVERmd212ak1jQmpIYTdncE1MdU14T0I3dFRneEQxWTFYTmgwZ3Bva0lWaVZGTmxDZUROVkZqbndJc3dwVTBBZFBkMnVLakh4cm9kSzg3Z3Y5V0pTdGVBRE1GcklTTGFMVEt2bzdKTG5vX0E?oc=5",
+   "date": "Sun, 29 Nov 2026 21:38:44 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZHFGOFREMk5ZRExlOFhjN1JmeDB5RlFXcHc0STNrUl9oZlQzbFQ1ZEpFZUQ5TUZyWkhtQkVWYjFnM3JrQ01adEtGUVRqM2tJZWlDSWZuM2NIUjNXOC0ybE9iMUZlaVpRMF9HVFllV1QxWWo2T25wdVRkY2I3VWE3a0ZXNUh3MUNqX2I5NDhiVl8wUzVTQXpZLThkYW5HVGNvNzdxWkNhNmptbWVWa1Rjb2x6UFBBcmcteTdtc0l4Y2ZFdXJkU1pYOHBmZlVMV2dJSDBHeDVHczhKV0U?oc=5",
    "tag": "bourse",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Budget 2027: le Sénat adopte la partie \"recettes\" du projet de loi de finances après l'avoir modifiée",
+   "source": "BFM Économie",
+   "date": "Sun, 29 Nov 2026 17:55:57 GMT",
+   "lien": "https://www.bfmtv.com/economie/economie-social/finances-publiques/budget-2027-le-senat-adopte-la-partie-recettes-du-projet-de-loi-de-finances-apres-l-avoir-modifie_AD-202611290362.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "«Nous anticipons un ajustement mesuré de la politique monétaire de la Fed» - L'Agefi",
+   "source": "L'Agefi",
+   "date": "Sun, 29 Nov 2026 15:01:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1BlOFkxZE5vWHV0WVU4bjFocEhhQ3J2OFJ3V0pvbmpqNUJERy13NnRKend5RnhNWTN2Y0JTV2xrc0g4QmNuWERrbnFsVWI3VE1KQ1JnZWIwcDlfTVNJLXJVM0pkdmwzMFNCby12SHJoSlgtMk5GT0tnYTVlZ2tWdzh6dl96NG1TXzJlaTFIV1I4bUE2VG03cl9SR19oak11Mk1sZHVpc004cS1UWk8xWmlBQ180UQ?oc=5",
+   "tag": "Fed taux",
    "categorie": "eco",
    "sentiment": "neutre"
   },
@@ -202,6 +220,15 @@
    "tag": "BFM Économie",
    "categorie": "eco",
    "sentiment": "negative"
+  },
+  {
+   "titre": "Arthur Hayes Sees Trump's Nvidia Move As Bailout Signal, Says It Could Unlock A 'Ridiculously Amazing' Crypto Bull Market - TradingView",
+   "source": "TradingView",
+   "date": "Sun, 29 Nov 2026 08:10:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOT3MtTTBYQ2RrSFRVLWFKWWd1OFAwel9Ha0RYbF9nRXFfYnViRTFHQmcyZkp0RHoxSl9HbXh2dFpMRjZ4d0xPRlRjVnY5dm13MlRWSGQ1ak8zVVNidFBWZDg4OXdpTnRxZXJhLXY5VXRKNXRRQjBuZFN6UjNoUEF5ajh5VGZZZDhHSUhVQVNSQTdJVVkteXVhZTk5RnlRc0tQampIUkEwMkswYkNodGlfMndDVHRTcXFZbk9jWUN5bHBGbjQ1RE0zWTU0aEhfYkUyZzFuZ0hodlY4MlBEeG1zN1RDZThrTDBtTHZUWWZtMlB2d3hsZ011SVU4UGZRV3lOelJhSDNpcW5OLXZKMVRUM3liM1ROMS1oTElGQnFWVkV6YTg?oc=5",
+   "tag": "BCE taux",
+   "categorie": "eco",
+   "sentiment": "neutre"
   },
   {
    "titre": "Inflation: une hausse de 4 % attendue début 2027 sur les prix des produits alimentaires",
