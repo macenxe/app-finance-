@@ -1,9 +1,9 @@
 {
  "isin": "LU1120766388",
  "alloc": {
-  "action": 99.1,
+  "action": 99.4,
   "obligation": 0,
-  "liquidite": 0.9,
+  "liquidite": 0.6,
   "autre": 0
  },
  "secteurs": [
@@ -55,39 +55,39 @@
  "holdings": [
   {
    "nom": "Vertex Pharmaceuticals Inc",
-   "pct": 4.1
+   "pct": 4.2
   },
   {
    "nom": "Gilead Sciences Inc",
-   "pct": 4
+   "pct": 4.1
   },
   {
    "nom": "Alnylam Pharmaceuticals Inc",
-   "pct": 3.9
-  },
-  {
-   "nom": "Amgen Inc",
-   "pct": 3.8
-  },
-  {
-   "nom": "Regeneron Pharmaceuticals Inc",
-   "pct": 3.5
+   "pct": 4
   },
   {
    "nom": "Biogen Inc",
+   "pct": 3.6
+  },
+  {
+   "nom": "Amgen Inc",
    "pct": 3.5
   },
   {
-   "nom": "Insmed Inc",
+   "nom": "Revolution Medicines Inc Ordinary Shares",
+   "pct": 3.2
+  },
+  {
+   "nom": "Regeneron Pharmaceuticals Inc",
    "pct": 3.1
   },
   {
-   "nom": "Revolution Medicines Inc Ordinary Shares",
+   "nom": "Roivant Sciences Ltd Ordinary Shares",
    "pct": 2.9
   },
   {
-   "nom": "Roivant Sciences Ltd Ordinary Shares",
-   "pct": 2.8
+   "nom": "Insmed Inc",
+   "pct": 2.4
   },
   {
    "nom": "Ascendis Pharma AS",
