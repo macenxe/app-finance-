@@ -93,6 +93,8 @@ const FONDS: [string, string, string][] = [
   ["LU0270904781", "0P00006SZ0", "Pictet - Security"],
   ["LU0104884860", "0P00000BJZ", "Pictet - Water"],
   ["FR0010380675", "0P00007ZHT", "Lazard Actions Emergentes"],
+  ["FR0010721407", "0P0000JQML", "Amundi Impact Euro Credit Short Term Green Bond"],
+  ["LU1694789451", "0P0001CH1D", "DNCA Invest Alpha Bonds"],
 ];
 
 type Gerant = { nom: string; depuis: string };

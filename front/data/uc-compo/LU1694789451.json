@@ -1,0 +1,73 @@
+{
+ "isin": "LU1694789451",
+ "alloc": {
+  "action": 0,
+  "obligation": 78.8,
+  "liquidite": 21.1,
+  "autre": 0.1
+ },
+ "secteurs": [
+  {
+   "nom": "Industrie",
+   "pct": 23.5
+  },
+  {
+   "nom": "Santé",
+   "pct": 15.3
+  },
+  {
+   "nom": "Finance",
+   "pct": 13.9
+  },
+  {
+   "nom": "Technologie",
+   "pct": 10.5
+  },
+  {
+   "nom": "Immobilier",
+   "pct": 6.5
+  },
+  {
+   "nom": "Conso. cyclique",
+   "pct": 6.4
+  },
+  {
+   "nom": "Énergie",
+   "pct": 6.2
+  },
+  {
+   "nom": "Matériaux",
+   "pct": 5.6
+  },
+  {
+   "nom": "Conso. de base",
+   "pct": 5.5
+  },
+  {
+   "nom": "Communication",
+   "pct": 3.9
+  },
+  {
+   "nom": "Services collectifs",
+   "pct": 2.8
+  }
+ ],
+ "holdings": [
+  {
+   "nom": "Euro Schatz Future Dec 26",
+   "pct": 13.8
+  },
+  {
+   "nom": "Euro OAT Future Dec 26",
+   "pct": 6.1
+  },
+  {
+   "nom": "Long-Term Euro BTP Future Dec 26",
+   "pct": 4.9
+  },
+  {
+   "nom": "Euro Bobl Future Dec 26",
+   "pct": 4.3
+  }
+ ]
+}

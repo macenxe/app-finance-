@@ -1106,6 +1106,52 @@
    "structure": "FCP",
    "note": 5,
    "risque": 2
+  },
+  "FR0010721407": {
+   "gerants": [
+    {
+     "nom": "Hervé Boiral",
+     "depuis": "2015-01-01"
+    },
+    {
+     "nom": "Yaël Muscat",
+     "depuis": "2015-05-02"
+    }
+   ],
+   "fraisCourants": 0.91,
+   "societe": "Amundi Asset Management",
+   "structure": "FCP",
+   "note": 2,
+   "risque": 3
+  },
+  "LU1694789451": {
+   "gerants": [
+    {
+     "nom": "Thibault Chrapaty",
+     "depuis": "2024-01-31"
+    },
+    {
+     "nom": "Fabien Georges",
+     "depuis": "2019-06-20"
+    },
+    {
+     "nom": "Paul LENTZ",
+     "depuis": "2023-10-30"
+    },
+    {
+     "nom": "Pascal Gilbert",
+     "depuis": "2017-12-14"
+    },
+    {
+     "nom": "François Collet",
+     "depuis": "2017-12-14"
+    }
+   ],
+   "fraisCourants": 1.31,
+   "societe": "DNCA Finance",
+   "structure": "SICAV",
+   "note": 3,
+   "risque": 3
   }
  }
 }

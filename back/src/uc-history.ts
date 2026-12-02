@@ -77,6 +77,8 @@ const FONDS: { isin: string; graphId: string; xidRepli: string }[] = [
   { isin: "LU0270904781", graphId: "0P00006SZ0.F", xidRepli: "7034890" },
   { isin: "LU0104884860", graphId: "0P00000BJZ.F", xidRepli: "4899" },
   { isin: "FR0010380675", graphId: "0P00007ZHT.F", xidRepli: "29331624" },
+  { isin: "FR0010721407", graphId: "0P0000JQML.F", xidRepli: "535700686" },
+  { isin: "LU1694789451", graphId: "0P0001CH1D.F", xidRepli: "535699161" },
 ];
 
 // Résout le XID FT depuis la tearsheet (champ xid du data-mod-config, servi en HTML échappé).
