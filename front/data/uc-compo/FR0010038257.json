@@ -1,23 +1,23 @@
 {
  "isin": "FR0010038257",
  "alloc": {
-  "action": 96.1,
-  "obligation": 0.9,
-  "liquidite": 3,
+  "action": 95.9,
+  "obligation": 1.1,
+  "liquidite": 3.1,
   "autre": 0
  },
  "secteurs": [
   {
    "nom": "Industrie",
-   "pct": 41.8
+   "pct": 42.2
   },
   {
    "nom": "Finance",
-   "pct": 14.1
+   "pct": 12.4
   },
   {
    "nom": "Conso. cyclique",
-   "pct": 10.4
+   "pct": 10.5
   },
   {
    "nom": "Conso. de base",
@@ -25,23 +25,23 @@
   },
   {
    "nom": "Matériaux",
-   "pct": 7.8
+   "pct": 7.9
   },
   {
    "nom": "Santé",
-   "pct": 7.1
+   "pct": 7.3
   },
   {
    "nom": "Technologie",
-   "pct": 6.2
+   "pct": 6.1
   },
   {
    "nom": "Énergie",
-   "pct": 2.8
+   "pct": 3.7
   },
   {
    "nom": "Communication",
-   "pct": 1.2
+   "pct": 1.3
   },
   {
    "nom": "Immobilier",
@@ -55,43 +55,43 @@
  "holdings": [
   {
    "nom": "Schneider Electric SE",
-   "pct": 8.4
+   "pct": 8.7
   },
   {
    "nom": "Air Liquide SA",
-   "pct": 7.3
+   "pct": 7.4
   },
   {
    "nom": "Safran SA",
-   "pct": 6.8
+   "pct": 6.9
   },
   {
    "nom": "Lvmh Moet Hennessy Louis Vuitton SE",
-   "pct": 5.9
+   "pct": 5.8
   },
   {
    "nom": "L'Oreal SA",
-   "pct": 5.1
+   "pct": 5.2
   },
   {
    "nom": "Societe Generale SA",
-   "pct": 5.1
-  },
-  {
-   "nom": "AXA SA",
-   "pct": 4.9
+   "pct": 4.6
   },
   {
    "nom": "Airbus SE",
    "pct": 4.2
   },
   {
-   "nom": "Essilorluxottica",
-   "pct": 3.7
+   "nom": "Hermes International SA",
+   "pct": 3.9
   },
   {
-   "nom": "Hermes International SA",
-   "pct": 3.7
+   "nom": "AXA SA",
+   "pct": 3.9
+  },
+  {
+   "nom": "Legrand SA",
+   "pct": 3.8
   }
  ]
 }

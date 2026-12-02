@@ -1,27 +1,27 @@
 {
  "isin": "FR0010380675",
  "alloc": {
-  "action": 96.2,
+  "action": 96,
   "obligation": 0,
-  "liquidite": 3.8,
+  "liquidite": 3.9,
   "autre": 0
  },
  "secteurs": [
   {
    "nom": "Technologie",
-   "pct": 30.8
+   "pct": 29.6
   },
   {
    "nom": "Finance",
-   "pct": 25.4
+   "pct": 26.1
   },
   {
    "nom": "Communication",
-   "pct": 9.4
+   "pct": 10
   },
   {
    "nom": "Conso. cyclique",
-   "pct": 9.3
+   "pct": 8.5
   },
   {
    "nom": "Énergie",
@@ -29,7 +29,11 @@
   },
   {
    "nom": "Industrie",
-   "pct": 4.8
+   "pct": 5
+  },
+  {
+   "nom": "Matériaux",
+   "pct": 4.2
   },
   {
    "nom": "Santé",
@@ -37,15 +41,11 @@
   },
   {
    "nom": "Conso. de base",
-   "pct": 4.1
-  },
-  {
-   "nom": "Matériaux",
-   "pct": 3.6
+   "pct": 4
   },
   {
    "nom": "Services collectifs",
-   "pct": 1.9
+   "pct": 2
   },
   {
    "nom": "Immobilier",
@@ -55,38 +55,38 @@
  "holdings": [
   {
    "nom": "Taiwan Semiconductor Manufacturing Co Ltd",
-   "pct": 5.9
+   "pct": 5.8
   },
   {
    "nom": "SK hynix Inc",
-   "pct": 4.5
-  },
-  {
-   "nom": "Lenovo Group Ltd",
-   "pct": 3.1
-  },
-  {
-   "nom": "MediaTek Inc",
-   "pct": 3
-  },
-  {
-   "nom": "Wiwynn Corp Ordinary Shares",
-   "pct": 2.6
+   "pct": 4.6
   },
   {
    "nom": "China Construction Bank Corp Class H",
+   "pct": 2.5
+  },
+  {
+   "nom": "MediaTek Inc",
+   "pct": 2.5
+  },
+  {
+   "nom": "Samsung Electronics Co Ltd",
    "pct": 2.3
   },
   {
-   "nom": "Tencent Holdings Ltd",
-   "pct": 2.1
-  },
-  {
-   "nom": "NetEase Inc Ordinary Shares",
+   "nom": "Midea Group Co Ltd Class A",
    "pct": 2
   },
   {
-   "nom": "Shinhan Financial Group Co Ltd",
+   "nom": "Tencent Holdings Ltd",
+   "pct": 2
+  },
+  {
+   "nom": "Lenovo Group Ltd",
+   "pct": 1.9
+  },
+  {
+   "nom": "NetEase Inc Ordinary Shares",
    "pct": 1.9
   }
  ]

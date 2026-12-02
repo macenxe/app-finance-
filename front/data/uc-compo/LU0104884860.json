@@ -1,23 +1,23 @@
 {
  "isin": "LU0104884860",
  "alloc": {
-  "action": 99.1,
-  "obligation": 0.1,
-  "liquidite": 0.8,
+  "action": 98.3,
+  "obligation": 0.2,
+  "liquidite": 1.6,
   "autre": 0
  },
  "secteurs": [
   {
    "nom": "Industrie",
-   "pct": 73.6
+   "pct": 71.8
   },
   {
    "nom": "Services collectifs",
-   "pct": 14.5
+   "pct": 14.9
   },
   {
    "nom": "Matériaux",
-   "pct": 6.9
+   "pct": 7.7
   },
   {
    "nom": "Santé",
@@ -25,7 +25,7 @@
   },
   {
    "nom": "Technologie",
-   "pct": 1.4
+   "pct": 2
   },
   {
    "nom": "Immobilier",
@@ -55,43 +55,43 @@
  "holdings": [
   {
    "nom": "Companhia De Saneamento Basico Do Estado De Sao Paulo",
-   "pct": 4.6
+   "pct": 4.4
   },
   {
    "nom": "Parker Hannifin Corp",
-   "pct": 4.3
+   "pct": 4.2
   },
   {
-   "nom": "Ferguson Enterprises Inc",
-   "pct": 3.8
+   "nom": "Ecolab Inc",
+   "pct": 3.5
   },
   {
    "nom": "Agilent Technologies Inc",
    "pct": 3.5
   },
   {
-   "nom": "Vertiv Holdings Co Class A",
-   "pct": 3.3
-  },
-  {
-   "nom": "Ecolab Inc",
-   "pct": 3.3
-  },
-  {
    "nom": "APi Group Corp",
    "pct": 3.3
   },
   {
-   "nom": "Fortune Brands Innovations Inc",
+   "nom": "Ferguson Enterprises Inc",
    "pct": 3.2
   },
   {
    "nom": "Xylem Inc",
-   "pct": 3.2
+   "pct": 3.1
   },
   {
-   "nom": "Veolia Environnement SA",
-   "pct": 3.2
+   "nom": "IDEX Corp",
+   "pct": 2.9
+  },
+  {
+   "nom": "Kurita Water Industries Ltd",
+   "pct": 2.6
+  },
+  {
+   "nom": "Vertiv Holdings Co Class A",
+   "pct": 2.6
   }
  ]
 }

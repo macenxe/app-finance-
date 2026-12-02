@@ -1,39 +1,39 @@
 {
  "isin": "FR0000292278",
  "alloc": {
-  "action": 99.6,
+  "action": 98.9,
   "obligation": 0,
-  "liquidite": 0.4,
+  "liquidite": 1.1,
   "autre": 0
  },
  "secteurs": [
   {
    "nom": "Technologie",
-   "pct": 41.3
+   "pct": 44
   },
   {
    "nom": "Finance",
-   "pct": 25.1
+   "pct": 23.4
   },
   {
    "nom": "Conso. cyclique",
-   "pct": 10.5
+   "pct": 10.9
   },
   {
    "nom": "Industrie",
-   "pct": 10.2
+   "pct": 8.9
   },
   {
    "nom": "Communication",
-   "pct": 8.2
+   "pct": 7.8
   },
   {
    "nom": "Conso. de base",
-   "pct": 2.6
+   "pct": 2.5
   },
   {
    "nom": "Santé",
-   "pct": 2
+   "pct": 2.4
   },
   {
    "nom": "Immobilier",
@@ -55,42 +55,42 @@
  "holdings": [
   {
    "nom": "Taiwan Semiconductor Manufacturing Co Ltd",
-   "pct": 9.5
-  },
-  {
-   "nom": "Samsung Electronics Co Ltd",
-   "pct": 8
+   "pct": 9.6
   },
   {
    "nom": "SK hynix Inc",
-   "pct": 7.4
+   "pct": 8.5
+  },
+  {
+   "nom": "Samsung Electronics Co Ltd",
+   "pct": 8.2
   },
   {
    "nom": "Delta Electronics Inc",
-   "pct": 6
-  },
-  {
-   "nom": "Tencent Holdings Ltd",
-   "pct": 4.8
+   "pct": 6.8
   },
   {
    "nom": "Aspeed Technology Inc",
-   "pct": 4.7
+   "pct": 5.3
   },
   {
-   "nom": "Contemporary Amperex Technology Co Ltd Class A",
-   "pct": 3.9
+   "nom": "Tencent Holdings Ltd",
+   "pct": 4.5
   },
   {
    "nom": "Discovery Ltd",
    "pct": 3.8
   },
   {
-   "nom": "Bajaj Finance Ltd",
+   "nom": "Contemporary Amperex Technology Co Ltd Class A",
+   "pct": 3.6
+  },
+  {
+   "nom": "Capitec Ltd",
    "pct": 3.5
   },
   {
-   "nom": "Capitec Bank Holdings Ltd",
+   "nom": "B3 SA - Brasil Bolsa Balcao",
    "pct": 3.5
   }
  ]

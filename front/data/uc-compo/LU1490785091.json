@@ -8,32 +8,32 @@
  },
  "secteurs": [
   {
-   "nom": "Industrie",
-   "pct": 26.3
+   "nom": "Santé",
+   "pct": 26.6
   },
   {
-   "nom": "Santé",
-   "pct": 23.3
+   "nom": "Industrie",
+   "pct": 25.9
   },
   {
    "nom": "Technologie",
-   "pct": 18.3
+   "pct": 18.6
   },
   {
    "nom": "Finance",
-   "pct": 13.7
+   "pct": 11.9
   },
   {
    "nom": "Conso. cyclique",
-   "pct": 10.6
+   "pct": 9.2
   },
   {
    "nom": "Matériaux",
-   "pct": 5.4
+   "pct": 5.2
   },
   {
    "nom": "Conso. de base",
-   "pct": 2.4
+   "pct": 2.6
   },
   {
    "nom": "Immobilier",
@@ -54,44 +54,44 @@
  ],
  "holdings": [
   {
-   "nom": "ASML Holding NV",
-   "pct": 5.8
-  },
-  {
    "nom": "Novonesis (Novozymes) B Class B",
-   "pct": 5.4
+   "pct": 5.2
   },
   {
-   "nom": "NKT AS",
-   "pct": 4.7
-  },
-  {
-   "nom": "Harvia PLC Ordinary Shares",
-   "pct": 4.5
-  },
-  {
-   "nom": "Rolls-Royce Holdings PLC",
-   "pct": 3.8
-  },
-  {
-   "nom": "Kongsberg Gruppen ASA",
-   "pct": 3.7
-  },
-  {
-   "nom": "Nordea Bank Abp",
-   "pct": 3.7
-  },
-  {
-   "nom": "Erste Group Bank AG.",
-   "pct": 3.6
+   "nom": "ASML Holding NV",
+   "pct": 5.2
   },
   {
    "nom": "Galderma Group AG Registered Shares",
-   "pct": 3.5
+   "pct": 4.4
   },
   {
-   "nom": "Compagnie Financiere Richemont SA Class A",
+   "nom": "NKT AS",
+   "pct": 4.2
+  },
+  {
+   "nom": "Kongsberg Gruppen ASA",
+   "pct": 4.2
+  },
+  {
+   "nom": "Harvia PLC Ordinary Shares",
+   "pct": 3.8
+  },
+  {
+   "nom": "Lonza Group Ltd",
+   "pct": 3.7
+  },
+  {
+   "nom": "UCB SA",
    "pct": 3.4
+  },
+  {
+   "nom": "Alm Brand AS",
+   "pct": 3.3
+  },
+  {
+   "nom": "Deutsche Boerse AG",
+   "pct": 3.3
   }
  ]
 }

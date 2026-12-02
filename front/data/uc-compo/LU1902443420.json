@@ -1,47 +1,47 @@
 {
  "isin": "LU1902443420",
  "alloc": {
-  "action": 98.8,
+  "action": 98.4,
   "obligation": 0,
-  "liquidite": 1.2,
+  "liquidite": 1.6,
   "autre": 0
  },
  "secteurs": [
   {
    "nom": "Technologie",
-   "pct": 35
+   "pct": 36.5
   },
   {
    "nom": "Finance",
-   "pct": 15.9
+   "pct": 15.6
   },
   {
    "nom": "Industrie",
-   "pct": 14.2
-  },
-  {
-   "nom": "Communication",
-   "pct": 7.4
+   "pct": 13.9
   },
   {
    "nom": "Santé",
-   "pct": 7.4
+   "pct": 7.5
+  },
+  {
+   "nom": "Communication",
+   "pct": 6.6
   },
   {
    "nom": "Conso. cyclique",
-   "pct": 5.4
-  },
-  {
-   "nom": "Conso. de base",
    "pct": 5
   },
   {
    "nom": "Matériaux",
-   "pct": 4.3
+   "pct": 4.7
+  },
+  {
+   "nom": "Conso. de base",
+   "pct": 4.7
   },
   {
    "nom": "Services collectifs",
-   "pct": 4.1
+   "pct": 4
   },
   {
    "nom": "Immobilier",
@@ -55,43 +55,43 @@
  "holdings": [
   {
    "nom": "NVIDIA Corp",
-   "pct": 4.7
+   "pct": 5.2
   },
   {
    "nom": "Microsoft Corp",
-   "pct": 4.7
+   "pct": 5.1
   },
   {
    "nom": "Taiwan Semiconductor Manufacturing Co Ltd ADR",
-   "pct": 3.8
-  },
-  {
-   "nom": "Alphabet Inc Class A",
-   "pct": 3.8
+   "pct": 3.9
   },
   {
    "nom": "Apple Inc",
    "pct": 3.6
   },
   {
+   "nom": "Alphabet Inc Class A",
+   "pct": 3.6
+  },
+  {
    "nom": "Samsung Electronics Co Ltd",
-   "pct": 3.3
+   "pct": 3.2
   },
   {
    "nom": "Broadcom Inc",
-   "pct": 2.8
+   "pct": 2.7
   },
   {
    "nom": "TJX Companies Inc",
-   "pct": 2.1
-  },
-  {
-   "nom": "Orange SA",
    "pct": 1.7
   },
   {
-   "nom": "Schneider Electric SE",
-   "pct": 1.6
+   "nom": "Anglo American PLC",
+   "pct": 1.7
+  },
+  {
+   "nom": "Mizuho Financial Group Inc",
+   "pct": 1.7
   }
  ]
 }

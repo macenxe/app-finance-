@@ -1,35 +1,35 @@
 {
  "isin": "LU0366534344",
  "alloc": {
-  "action": 99.7,
+  "action": 99.9,
   "obligation": 0,
-  "liquidite": 0.3,
+  "liquidite": 0.1,
   "autre": 0
  },
  "secteurs": [
   {
    "nom": "Conso. de base",
-   "pct": 35.9
+   "pct": 34.7
   },
   {
    "nom": "Matériaux",
-   "pct": 22.9
+   "pct": 22.7
   },
   {
    "nom": "Industrie",
-   "pct": 21.1
+   "pct": 22.6
   },
   {
    "nom": "Santé",
-   "pct": 15.3
+   "pct": 15.5
   },
   {
    "nom": "Conso. cyclique",
-   "pct": 3.1
+   "pct": 2.9
   },
   {
    "nom": "Technologie",
-   "pct": 1.7
+   "pct": 1.5
   },
   {
    "nom": "Immobilier",
@@ -55,43 +55,43 @@
  "holdings": [
   {
    "nom": "Deere & Co",
-   "pct": 6.5
+   "pct": 6.9
   },
   {
    "nom": "Novonesis (Novozymes) B Class B",
-   "pct": 5.6
+   "pct": 4.8
   },
   {
    "nom": "Danone SA",
-   "pct": 4.7
-  },
-  {
-   "nom": "Sensient Technologies Corp",
-   "pct": 4.3
+   "pct": 4.4
   },
   {
    "nom": "Thermo Fisher Scientific Inc",
+   "pct": 4.3
+  },
+  {
+   "nom": "Sensient Technologies Corp",
    "pct": 4.1
   },
   {
    "nom": "Ecolab Inc",
-   "pct": 4.1
+   "pct": 4
+  },
+  {
+   "nom": "Darling Ingredients Inc",
+   "pct": 3.9
   },
   {
    "nom": "Mowi ASA",
    "pct": 3.9
   },
   {
-   "nom": "IDEXX Laboratories Inc",
-   "pct": 3.8
-  },
-  {
-   "nom": "Darling Ingredients Inc",
+   "nom": "Agilent Technologies Inc",
    "pct": 3.7
   },
   {
-   "nom": "Agilent Technologies Inc",
-   "pct": 3.5
+   "nom": "IDEXX Laboratories Inc",
+   "pct": 3.7
   }
  ]
 }

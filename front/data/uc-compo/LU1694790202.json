@@ -2,8 +2,8 @@
  "isin": "LU1694790202",
  "alloc": {
   "action": 0,
-  "obligation": 74.7,
-  "liquidite": 25.2,
+  "obligation": 59,
+  "liquidite": 41,
   "autre": 0
  },
  "secteurs": [
@@ -52,5 +52,10 @@
    "pct": 0
   }
  ],
- "holdings": []
+ "holdings": [
+  {
+   "nom": "Euro OAT Future Dec 26",
+   "pct": 6
+  }
+ ]
 }

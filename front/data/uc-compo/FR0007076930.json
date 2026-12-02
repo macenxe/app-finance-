@@ -1,47 +1,47 @@
 {
  "isin": "FR0007076930",
  "alloc": {
-  "action": 99.6,
+  "action": 99.5,
   "obligation": 0,
-  "liquidite": 0.4,
+  "liquidite": 0.5,
   "autre": 0
  },
  "secteurs": [
   {
    "nom": "Finance",
-   "pct": 25.9
+   "pct": 24
   },
   {
    "nom": "Industrie",
-   "pct": 14.2
+   "pct": 14
   },
   {
    "nom": "Énergie",
-   "pct": 13.2
+   "pct": 13.9
   },
   {
    "nom": "Conso. cyclique",
-   "pct": 12.7
+   "pct": 12.1
   },
   {
    "nom": "Communication",
-   "pct": 10.8
+   "pct": 11.5
   },
   {
    "nom": "Santé",
-   "pct": 6.5
-  },
-  {
-   "nom": "Technologie",
-   "pct": 5.7
+   "pct": 7.1
   },
   {
    "nom": "Matériaux",
-   "pct": 4.7
+   "pct": 5.4
+  },
+  {
+   "nom": "Technologie",
+   "pct": 5.2
   },
   {
    "nom": "Conso. de base",
-   "pct": 4.5
+   "pct": 5
   },
   {
    "nom": "Immobilier",
@@ -55,43 +55,43 @@
  "holdings": [
   {
    "nom": "TotalEnergies SE",
-   "pct": 9.5
+   "pct": 9.9
   },
   {
    "nom": "BNP Paribas Act. Cat.A",
-   "pct": 8.9
+   "pct": 8.2
   },
   {
    "nom": "Sanofi SA",
-   "pct": 6.5
+   "pct": 7
   },
   {
    "nom": "AXA SA",
-   "pct": 6.2
+   "pct": 6.1
   },
   {
    "nom": "Societe Generale SA",
-   "pct": 5
-  },
-  {
-   "nom": "Compagnie de Saint-Gobain SA",
    "pct": 4.3
   },
   {
    "nom": "Capgemini SE",
-   "pct": 3.5
+   "pct": 4.2
+  },
+  {
+   "nom": "Compagnie de Saint-Gobain SA",
+   "pct": 4.2
   },
   {
    "nom": "Publicis Groupe SA",
-   "pct": 3.3
-  },
-  {
-   "nom": "Michelin",
-   "pct": 3.1
+   "pct": 3.4
   },
   {
    "nom": "Orange SA",
-   "pct": 2.7
+   "pct": 3.1
+  },
+  {
+   "nom": "Michelin",
+   "pct": 2.6
   }
  ]
 }

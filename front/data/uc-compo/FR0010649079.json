@@ -1,15 +1,15 @@
 {
  "isin": "FR0010649079",
  "alloc": {
-  "action": 97.5,
+  "action": 97.8,
   "obligation": 0,
-  "liquidite": 2.5,
+  "liquidite": 2.2,
   "autre": 0
  },
  "secteurs": [
   {
    "nom": "Industrie",
-   "pct": 40.4
+   "pct": 40.8
   },
   {
    "nom": "Technologie",
@@ -17,23 +17,23 @@
   },
   {
    "nom": "Services collectifs",
-   "pct": 12.2
+   "pct": 12
   },
   {
    "nom": "Santé",
-   "pct": 8.9
+   "pct": 8.5
   },
   {
    "nom": "Matériaux",
-   "pct": 7
+   "pct": 7.1
   },
   {
    "nom": "Énergie",
-   "pct": 4.4
+   "pct": 4.6
   },
   {
    "nom": "Conso. de base",
-   "pct": 2.7
+   "pct": 2.6
   },
   {
    "nom": "Conso. cyclique",
@@ -66,32 +66,32 @@
    "pct": 3.2
   },
   {
-   "nom": "Iberdrola SA",
-   "pct": 2.9
-  },
-  {
-   "nom": "Novartis AG Registered Shares",
-   "pct": 2.8
-  },
-  {
    "nom": "Schneider Electric SE",
    "pct": 2.8
   },
   {
-   "nom": "SPIE SA",
+   "nom": "Iberdrola SA",
    "pct": 2.8
   },
   {
-   "nom": "Grenergy Renovables SA",
-   "pct": 2.5
+   "nom": "Novartis AG Registered Shares",
+   "pct": 2.7
   },
   {
    "nom": "Gaztransport et technigaz SA",
+   "pct": 2.7
+  },
+  {
+   "nom": "SPIE SA",
    "pct": 2.5
   },
   {
-   "nom": "STMicroelectronics NV",
-   "pct": 2.5
+   "nom": "Grenergy Renovables SA",
+   "pct": 2.4
+  },
+  {
+   "nom": "SSE PLC",
+   "pct": 2.4
   }
  ]
 }

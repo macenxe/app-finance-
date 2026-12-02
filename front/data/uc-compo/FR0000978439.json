@@ -1,27 +1,27 @@
 {
  "isin": "FR0000978439",
  "alloc": {
-  "action": 98.4,
-  "obligation": 0.1,
-  "liquidite": 1.5,
+  "action": 97.8,
+  "obligation": 0,
+  "liquidite": 2.2,
   "autre": 0
  },
  "secteurs": [
   {
    "nom": "Industrie",
-   "pct": 41.5
+   "pct": 38
   },
   {
    "nom": "Technologie",
-   "pct": 23.4
+   "pct": 28
   },
   {
    "nom": "Conso. cyclique",
-   "pct": 14.7
+   "pct": 14.9
   },
   {
    "nom": "Matériaux",
-   "pct": 7.8
+   "pct": 7.7
   },
   {
    "nom": "Santé",
@@ -33,11 +33,11 @@
   },
   {
    "nom": "Conso. de base",
-   "pct": 3
+   "pct": 3.6
   },
   {
    "nom": "Immobilier",
-   "pct": 1.6
+   "pct": 0
   },
   {
    "nom": "Communication",
@@ -54,24 +54,24 @@
  ],
  "holdings": [
   {
-   "nom": "GL Events",
-   "pct": 7.8
+   "nom": "Figeac Aero SA",
+   "pct": 7.4
   },
   {
-   "nom": "Figeac Aero SA",
-   "pct": 7.5
+   "nom": "GL Events",
+   "pct": 7.4
   },
   {
    "nom": "ID Logistics",
-   "pct": 6.1
+   "pct": 5.7
+  },
+  {
+   "nom": "Lectra",
+   "pct": 5.3
   },
   {
    "nom": "Aubay",
    "pct": 4.8
-  },
-  {
-   "nom": "Lectra",
-   "pct": 4.7
   },
   {
    "nom": "Jacquet Metals Ordinary Shares",
@@ -83,15 +83,15 @@
   },
   {
    "nom": "Delfingen",
-   "pct": 4.2
+   "pct": 4.3
   },
   {
    "nom": "Virbac SA",
-   "pct": 4.1
+   "pct": 3.9
   },
   {
-   "nom": "Mersen SA",
-   "pct": 3.4
+   "nom": "Soitec SA Share From reverse split",
+   "pct": 3.9
   }
  ]
 }

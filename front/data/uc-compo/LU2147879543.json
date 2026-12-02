@@ -1,81 +1,85 @@
 {
  "isin": "LU2147879543",
  "alloc": {
-  "action": 42.8,
-  "obligation": 57.1,
-  "liquidite": 0,
-  "autre": 0
+  "action": 33.1,
+  "obligation": 55.4,
+  "liquidite": 11.5,
+  "autre": 0.1
  },
  "secteurs": [
   {
-   "nom": "Industrie",
-   "pct": 20.9
+   "nom": "Technologie",
+   "pct": 20.3
   },
   {
-   "nom": "Technologie",
-   "pct": 18.5
+   "nom": "Industrie",
+   "pct": 19.2
   },
   {
    "nom": "Finance",
-   "pct": 14.7
+   "pct": 14.5
   },
   {
    "nom": "Conso. cyclique",
-   "pct": 12.4
+   "pct": 12.5
   },
   {
    "nom": "Santé",
-   "pct": 9.9
+   "pct": 9.8
   },
   {
    "nom": "Communication",
-   "pct": 7.3
+   "pct": 7
   },
   {
    "nom": "Conso. de base",
-   "pct": 7.2
+   "pct": 6.8
   },
   {
    "nom": "Énergie",
-   "pct": 2.8
+   "pct": 3
   },
   {
    "nom": "Immobilier",
    "pct": 2.7
   },
   {
-   "nom": "Services collectifs",
-   "pct": 1.9
+   "nom": "Matériaux",
+   "pct": 2.5
   },
   {
-   "nom": "Matériaux",
+   "nom": "Services collectifs",
    "pct": 1.7
   }
  ],
  "holdings": [
   {
    "nom": "Euro Stoxx 50 Future Sept 26",
-   "pct": 5.4
-  },
-  {
-   "nom": "Euro Stoxx Banks Future Sept 26",
-   "pct": 3.6
+   "pct": 3.7
   },
   {
    "nom": "NVIDIA Corp",
-   "pct": 1.8
+   "pct": 2
   },
   {
-   "nom": "Amazon.com Inc",
+   "nom": "Euro Stoxx Banks Future Sept 26",
+   "pct": 1.9
+  },
+  {
+   "nom": "Visa Inc Class A",
    "pct": 1.7
   },
   {
    "nom": "Alphabet Inc Class A",
-   "pct": 1.7
+   "pct": 1.6
   },
   {
-   "nom": "Visa Inc Class A",
+   "nom": "Microsoft Corp",
    "pct": 1.6
+  },
+  {
+   "nom": "Amazon.com Inc",
+   "pct": 1.5
   }
  ]
 }

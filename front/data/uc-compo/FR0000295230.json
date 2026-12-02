@@ -1,43 +1,43 @@
 {
  "isin": "FR0000295230",
  "alloc": {
-  "action": 96.5,
+  "action": 99.2,
   "obligation": 0,
-  "liquidite": 3.5,
+  "liquidite": 0.8,
   "autre": 0
  },
  "secteurs": [
   {
    "nom": "Santé",
-   "pct": 26
-  },
-  {
-   "nom": "Industrie",
-   "pct": 20
-  },
-  {
-   "nom": "Conso. cyclique",
-   "pct": 16.9
+   "pct": 25.2
   },
   {
    "nom": "Technologie",
-   "pct": 15
+   "pct": 18.7
+  },
+  {
+   "nom": "Industrie",
+   "pct": 18.1
+  },
+  {
+   "nom": "Conso. cyclique",
+   "pct": 14.6
   },
   {
    "nom": "Matériaux",
-   "pct": 9.4
+   "pct": 9
   },
   {
    "nom": "Finance",
-   "pct": 7.8
+   "pct": 6.9
   },
   {
    "nom": "Communication",
-   "pct": 3.8
+   "pct": 4.4
   },
   {
    "nom": "Conso. de base",
-   "pct": 1.1
+   "pct": 3.1
   },
   {
    "nom": "Immobilier",
@@ -55,34 +55,38 @@
  "holdings": [
   {
    "nom": "ASML Holding NV",
-   "pct": 5.6
+   "pct": 6.7
   },
   {
    "nom": "Schneider Electric SE",
-   "pct": 5
+   "pct": 5.1
   },
   {
    "nom": "Novonesis (Novozymes) B Class B",
-   "pct": 4.8
+   "pct": 5
   },
   {
-   "nom": "Aon PLC Class A",
+   "nom": "Sartorius Stedim Biotech SA",
    "pct": 4.6
   },
   {
    "nom": "Essilorluxottica",
-   "pct": 4.6
+   "pct": 4.5
   },
   {
-   "nom": "Sartorius Stedim Biotech SA",
-   "pct": 3.9
+   "nom": "Aon PLC Class A",
+   "pct": 4.1
+  },
+  {
+   "nom": "ASM International NV",
+   "pct": 3.7
   },
   {
    "nom": "Industria De Diseno Textil SA Share From Split",
-   "pct": 3.4
+   "pct": 3.5
   },
   {
-   "nom": "Air Liquide SA",
+   "nom": "SAP SE",
    "pct": 3.3
   }
  ]

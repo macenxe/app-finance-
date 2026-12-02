@@ -1,69 +1,65 @@
 {
  "isin": "FR0010097683",
  "alloc": {
-  "action": 35.9,
-  "obligation": 39.6,
-  "liquidite": 22.3,
-  "autre": 2.3
+  "action": 37.3,
+  "obligation": 38.4,
+  "liquidite": 21.7,
+  "autre": 2.5
  },
  "secteurs": [
   {
    "nom": "Technologie",
-   "pct": 26
+   "pct": 24.8
   },
   {
    "nom": "Finance",
-   "pct": 22.4
+   "pct": 23.2
   },
   {
    "nom": "Communication",
-   "pct": 10.6
-  },
-  {
-   "nom": "Industrie",
-   "pct": 8.9
+   "pct": 9.7
   },
   {
    "nom": "Conso. cyclique",
-   "pct": 8.5
+   "pct": 9.1
+  },
+  {
+   "nom": "Industrie",
+   "pct": 8.8
   },
   {
    "nom": "Santé",
-   "pct": 5.9
+   "pct": 6.3
   },
   {
    "nom": "Matériaux",
-   "pct": 5.6
+   "pct": 5.5
   },
   {
    "nom": "Conso. de base",
-   "pct": 4.1
+   "pct": 4.3
   },
   {
    "nom": "Services collectifs",
-   "pct": 3.5
+   "pct": 3.3
   },
   {
    "nom": "Énergie",
-   "pct": 2.8
+   "pct": 2.7
   },
   {
    "nom": "Immobilier",
-   "pct": 1.6
+   "pct": 2.1
   }
  ],
  "holdings": [
   {
    "nom": "Amundi MSCI World Screened ETF",
-   "pct": 5.5
+   "pct": 5.6
   },
   {
-   "nom": "Amundi EUR Corporate Bd 1-5Y ESG ETF Acc",
-   "pct": 4.9
-  },
-  {
-   "nom": "Amundi MSCI World ESGBrdTrnstnETFAcc",
-   "pct": 4.8
+   "nom": "Amundi S&P 500 Eql Wt ESG ETF Acc",
+   "pct": 4.1
   }
  ]
 }

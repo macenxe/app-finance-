@@ -1,39 +1,39 @@
 {
  "isin": "LU1244893696",
  "alloc": {
-  "action": 95.4,
-  "obligation": 0.2,
-  "liquidite": 4.4,
+  "action": 94.4,
+  "obligation": 0.3,
+  "liquidite": 5.4,
   "autre": 0
  },
  "secteurs": [
   {
    "nom": "Technologie",
-   "pct": 47.3
+   "pct": 47.5
   },
   {
    "nom": "Santé",
-   "pct": 19.4
+   "pct": 18.3
   },
   {
    "nom": "Communication",
-   "pct": 12.6
+   "pct": 12
   },
   {
    "nom": "Industrie",
-   "pct": 6.8
+   "pct": 7.6
   },
   {
    "nom": "Finance",
-   "pct": 6
+   "pct": 6.1
   },
   {
    "nom": "Conso. cyclique",
-   "pct": 3.7
+   "pct": 3.9
   },
   {
    "nom": "Énergie",
-   "pct": 3.2
+   "pct": 3.6
   },
   {
    "nom": "Immobilier",
@@ -55,43 +55,43 @@
  "holdings": [
   {
    "nom": "Veeva Systems Inc Class A",
-   "pct": 4.3
-  },
-  {
-   "nom": "Alphabet Inc Class A",
    "pct": 4.1
-  },
-  {
-   "nom": "NVIDIA Corp",
-   "pct": 4.1
-  },
-  {
-   "nom": "OVH Groupe",
-   "pct": 3.9
   },
   {
    "nom": "Match Group Inc Ordinary Shares - New",
-   "pct": 3.9
+   "pct": 4
   },
   {
-   "nom": "Akamai Technologies Inc",
-   "pct": 3.7
+   "nom": "CCC Intelligent Solutions Holdings Inc",
+   "pct": 4
+  },
+  {
+   "nom": "NVIDIA Corp",
+   "pct": 3.6
   },
   {
    "nom": "NetApp Inc",
-   "pct": 3.7
+   "pct": 3.5
   },
   {
-   "nom": "Illumina Inc",
-   "pct": 3.7
-  },
-  {
-   "nom": "Bruker Corp",
-   "pct": 3.6
+   "nom": "SLB Ltd",
+   "pct": 3.4
   },
   {
    "nom": "Taiwan Semiconductor Manufacturing Co Ltd",
-   "pct": 3.6
+   "pct": 3.4
+  },
+  {
+   "nom": "Akamai Technologies Inc",
+   "pct": 3.4
+  },
+  {
+   "nom": "Alphabet Inc Class A",
+   "pct": 3.3
+  },
+  {
+   "nom": "Check Point Software Technologies Ltd",
+   "pct": 3.2
   }
  ]
 }

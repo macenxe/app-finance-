@@ -1,27 +1,27 @@
 {
  "isin": "IE000S1JLOI7",
  "alloc": {
-  "action": 99.8,
+  "action": 99.9,
   "obligation": 0,
-  "liquidite": 0.2,
+  "liquidite": 0.1,
   "autre": 0
  },
  "secteurs": [
   {
    "nom": "Finance",
-   "pct": 21.9
+   "pct": 21.5
   },
   {
    "nom": "Industrie",
-   "pct": 21.9
+   "pct": 20.9
   },
   {
    "nom": "Technologie",
-   "pct": 17.4
+   "pct": 16.9
   },
   {
    "nom": "Communication",
-   "pct": 8
+   "pct": 10.3
   },
   {
    "nom": "Conso. cyclique",
@@ -29,40 +29,36 @@
   },
   {
    "nom": "Matériaux",
-   "pct": 6.2
-  },
-  {
-   "nom": "Conso. de base",
-   "pct": 5.1
+   "pct": 6
   },
   {
    "nom": "Santé",
+   "pct": 4.9
+  },
+  {
+   "nom": "Conso. de base",
    "pct": 4.8
   },
   {
    "nom": "Immobilier",
-   "pct": 3
-  },
-  {
-   "nom": "Énergie",
-   "pct": 2.3
+   "pct": 2.8
   },
   {
    "nom": "Services collectifs",
-   "pct": 2.2
+   "pct": 2.4
+  },
+  {
+   "nom": "Énergie",
+   "pct": 2.4
   }
  ],
  "holdings": [
   {
    "nom": "Recruit Holdings Co Ltd",
-   "pct": 5.6
+   "pct": 7.7
   },
   {
    "nom": "Mitsubishi UFJ Financial Group Inc",
-   "pct": 5
-  },
-  {
-   "nom": "Sumitomo Mitsui Financial Group Inc",
    "pct": 4.9
   },
   {
@@ -70,27 +66,31 @@
    "pct": 4.8
   },
   {
+   "nom": "Sumitomo Mitsui Financial Group Inc",
+   "pct": 4.8
+  },
+  {
    "nom": "Tokio Marine Holdings Inc",
-   "pct": 4.2
+   "pct": 3.8
   },
   {
    "nom": "Komatsu Ltd",
    "pct": 3.6
   },
   {
-   "nom": "Tokyo Electron Ltd",
-   "pct": 3.2
-  },
-  {
-   "nom": "TDK Corp",
-   "pct": 3.2
-  },
-  {
    "nom": "Suzuki Motor Corp",
    "pct": 3.2
   },
   {
-   "nom": "Hitachi Ltd",
+   "nom": "Resona Holdings Inc",
+   "pct": 3.1
+  },
+  {
+   "nom": "Tokyo Electron Ltd",
+   "pct": 3.1
+  },
+  {
+   "nom": "TDK Corp",
    "pct": 3.1
   }
  ]

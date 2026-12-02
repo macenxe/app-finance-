@@ -1,65 +1,65 @@
 {
  "isin": "LU0284394235",
  "alloc": {
-  "action": 21,
-  "obligation": 78.9,
+  "action": 21.2,
+  "obligation": 78.5,
   "liquidite": 0,
-  "autre": 0
+  "autre": 0.3
  },
  "secteurs": [
   {
    "nom": "Industrie",
-   "pct": 25.8
+   "pct": 26.2
   },
   {
    "nom": "Finance",
-   "pct": 24.8
+   "pct": 22.7
   },
   {
    "nom": "Technologie",
-   "pct": 17.7
+   "pct": 17.5
   },
   {
    "nom": "Énergie",
-   "pct": 6.9
-  },
-  {
-   "nom": "Matériaux",
-   "pct": 6.1
+   "pct": 7.8
   },
   {
    "nom": "Santé",
-   "pct": 5.2
+   "pct": 6.4
+  },
+  {
+   "nom": "Matériaux",
+   "pct": 6.2
   },
   {
    "nom": "Services collectifs",
-   "pct": 4.1
-  },
-  {
-   "nom": "Communication",
-   "pct": 3.5
+   "pct": 4.6
   },
   {
    "nom": "Conso. cyclique",
-   "pct": 3.4
+   "pct": 3.5
+  },
+  {
+   "nom": "Communication",
+   "pct": 2.6
   },
   {
    "nom": "Immobilier",
-   "pct": 2.4
+   "pct": 2.2
   },
   {
    "nom": "Conso. de base",
-   "pct": 0.2
+   "pct": 0.3
   }
  ],
  "holdings": [
   {
    "nom": "Euro Bobl Future Dec 26",
-   "pct": 18
+   "pct": 18.4
   },
   {
    "nom": "ASML Holding NV",
-   "pct": 1.9
+   "pct": 1.7
   }
  ]
 }

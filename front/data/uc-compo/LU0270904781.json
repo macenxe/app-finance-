@@ -1,9 +1,9 @@
 {
  "isin": "LU0270904781",
  "alloc": {
-  "action": 99.6,
+  "action": 100,
   "obligation": 0,
-  "liquidite": 0.4,
+  "liquidite": 0,
   "autre": 0
  },
  "secteurs": [
@@ -13,11 +13,11 @@
   },
   {
    "nom": "Industrie",
-   "pct": 13.5
+   "pct": 12.5
   },
   {
    "nom": "Santé",
-   "pct": 6.5
+   "pct": 5.9
   },
   {
    "nom": "Immobilier",
@@ -25,7 +25,11 @@
   },
   {
    "nom": "Conso. cyclique",
-   "pct": 2
+   "pct": 1.8
+  },
+  {
+   "nom": "Finance",
+   "pct": 1.7
   },
   {
    "nom": "Matériaux",
@@ -40,10 +44,6 @@
    "pct": 0
   },
   {
-   "nom": "Finance",
-   "pct": 0
-  },
-  {
    "nom": "Services collectifs",
    "pct": 0
   },
@@ -55,43 +55,43 @@
  "holdings": [
   {
    "nom": "Broadcom Inc",
-   "pct": 7.7
+   "pct": 6.8
   },
   {
    "nom": "Cisco Systems Inc",
-   "pct": 6.3
+   "pct": 6
+  },
+  {
+   "nom": "CrowdStrike Holdings Inc Class A",
+   "pct": 4.8
   },
   {
    "nom": "Cloudflare Inc",
-   "pct": 4.9
-  },
-  {
-   "nom": "Arista Networks Inc",
    "pct": 4.7
   },
   {
    "nom": "Palo Alto Networks Inc",
+   "pct": 4.4
+  },
+  {
+   "nom": "Arista Networks Inc",
    "pct": 4.2
   },
   {
-   "nom": "CrowdStrike Holdings Inc Class A",
+   "nom": "Okta Inc Class A",
    "pct": 4.2
   },
   {
    "nom": "KLA Corp",
-   "pct": 4.2
-  },
-  {
-   "nom": "Zscaler Inc",
-   "pct": 4.1
-  },
-  {
-   "nom": "Thermo Fisher Scientific Inc",
-   "pct": 3.8
+   "pct": 4
   },
   {
    "nom": "Fortinet Inc",
-   "pct": 3.7
+   "pct": 3.8
+  },
+  {
+   "nom": "Teradyne Inc",
+   "pct": 3.4
   }
  ]
 }

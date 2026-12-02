@@ -9,39 +9,39 @@
  "secteurs": [
   {
    "nom": "Technologie",
-   "pct": 40.5
+   "pct": 43
   },
   {
    "nom": "Finance",
-   "pct": 22
+   "pct": 21.6
   },
   {
    "nom": "Industrie",
-   "pct": 11.3
+   "pct": 11.7
   },
   {
    "nom": "Conso. cyclique",
-   "pct": 7.9
-  },
-  {
-   "nom": "Communication",
-   "pct": 7.5
+   "pct": 7.3
   },
   {
    "nom": "Matériaux",
-   "pct": 4.3
+   "pct": 5.8
+  },
+  {
+   "nom": "Communication",
+   "pct": 5.3
   },
   {
    "nom": "Santé",
-   "pct": 2.9
+   "pct": 3.1
   },
   {
    "nom": "Énergie",
-   "pct": 2.3
+   "pct": 1.4
   },
   {
    "nom": "Immobilier",
-   "pct": 1.1
+   "pct": 1
   },
   {
    "nom": "Conso. de base",
@@ -55,42 +55,42 @@
  "holdings": [
   {
    "nom": "Taiwan Semiconductor Manufacturing Co Ltd",
-   "pct": 9.5
+   "pct": 9.1
   },
   {
    "nom": "Samsung Electronics Co Ltd",
-   "pct": 7.7
+   "pct": 8.6
   },
   {
    "nom": "SK hynix Inc",
-   "pct": 6.9
+   "pct": 7.3
   },
   {
    "nom": "Tencent Holdings Ltd",
-   "pct": 5.3
-  },
-  {
-   "nom": "Alibaba Group Holding Ltd Ordinary Shares",
-   "pct": 4.1
+   "pct": 4.2
   },
   {
    "nom": "ICICI Bank Ltd",
-   "pct": 3.4
-  },
-  {
-   "nom": "DBS Group Holdings Ltd",
-   "pct": 2.9
-  },
-  {
-   "nom": "China Construction Bank Corp Class H",
-   "pct": 2.9
+   "pct": 3.3
   },
   {
    "nom": "MediaTek Inc",
-   "pct": 2.6
+   "pct": 2.9
   },
   {
-   "nom": "KB Financial Group Inc",
+   "nom": "Alibaba Group Holding Ltd Ordinary Shares",
+   "pct": 2.8
+  },
+  {
+   "nom": "China Construction Bank Corp Class H",
+   "pct": 2.8
+  },
+  {
+   "nom": "DBS Group Holdings Ltd",
+   "pct": 2.7
+  },
+  {
+   "nom": "Zijin Mining Group Co Ltd Class H",
    "pct": 2.1
   }
  ]

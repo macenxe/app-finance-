@@ -1,43 +1,43 @@
 {
  "isin": "LU1160365091",
  "alloc": {
-  "action": 99.3,
+  "action": 98.8,
   "obligation": 0,
-  "liquidite": 0.7,
+  "liquidite": 1.2,
   "autre": 0
  },
  "secteurs": [
   {
    "nom": "Conso. cyclique",
-   "pct": 19.1
+   "pct": 18.9
   },
   {
    "nom": "Communication",
-   "pct": 18.5
-  },
-  {
-   "nom": "Technologie",
-   "pct": 18.1
+   "pct": 18.3
   },
   {
    "nom": "Finance",
+   "pct": 17.6
+  },
+  {
+   "nom": "Technologie",
    "pct": 16.1
   },
   {
    "nom": "Santé",
-   "pct": 12.3
+   "pct": 11.6
   },
   {
    "nom": "Conso. de base",
-   "pct": 4.5
+   "pct": 5.1
   },
   {
    "nom": "Immobilier",
-   "pct": 4
+   "pct": 4.4
   },
   {
    "nom": "Industrie",
-   "pct": 3.8
+   "pct": 4.3
   },
   {
    "nom": "Matériaux",
@@ -55,7 +55,7 @@
  "holdings": [
   {
    "nom": "Tencent Holdings Ltd",
-   "pct": 9.6
+   "pct": 9.4
   },
   {
    "nom": "Alibaba Group Holding Ltd ADR",
@@ -63,35 +63,35 @@
   },
   {
    "nom": "China Merchants Bank Co Ltd Class H",
-   "pct": 4.4
+   "pct": 5.1
   },
   {
    "nom": "Ping An Insurance (Group) Co. of China Ltd Class H",
-   "pct": 4.2
-  },
-  {
-   "nom": "WuXi Biologics (Cayman) Inc",
-   "pct": 4.2
+   "pct": 4.3
   },
   {
    "nom": "NetEase Inc ADR",
-   "pct": 4
+   "pct": 4.2
   },
   {
    "nom": "Taiwan Semiconductor Manufacturing Co Ltd",
-   "pct": 3.3
-  },
-  {
-   "nom": "NAURA Technology Group Co Ltd Class A",
-   "pct": 3.1
-  },
-  {
-   "nom": "Bilibili Inc ADR",
-   "pct": 2.8
+   "pct": 3.4
   },
   {
    "nom": "Jiangsu Hengrui Pharmaceuticals Co Ltd Class A",
+   "pct": 3.1
+  },
+  {
+   "nom": "WuXi Biologics (Cayman) Inc",
+   "pct": 3
+  },
+  {
+   "nom": "Contemporary Amperex Technology Co Ltd Class A",
    "pct": 2.8
+  },
+  {
+   "nom": "Ping An Bank Co Ltd Class A",
+   "pct": 2.7
   }
  ]
 }

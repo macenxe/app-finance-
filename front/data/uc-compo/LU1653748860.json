@@ -9,23 +9,23 @@
  "secteurs": [
   {
    "nom": "Conso. de base",
-   "pct": 38
+   "pct": 37.1
   },
   {
    "nom": "Industrie",
-   "pct": 26.1
+   "pct": 26
   },
   {
    "nom": "Conso. cyclique",
-   "pct": 13.3
+   "pct": 13.1
   },
   {
    "nom": "Matériaux",
-   "pct": 10.1
+   "pct": 10.8
   },
   {
    "nom": "Santé",
-   "pct": 7.3
+   "pct": 7.6
   },
   {
    "nom": "Services collectifs",
@@ -33,7 +33,7 @@
   },
   {
    "nom": "Technologie",
-   "pct": 1
+   "pct": 1.1
   },
   {
    "nom": "Immobilier",
@@ -55,42 +55,42 @@
  "holdings": [
   {
    "nom": "GEA Group AG",
-   "pct": 4.3
-  },
-  {
-   "nom": "Unilever PLC",
-   "pct": 3.9
+   "pct": 4.6
   },
   {
    "nom": "Kerry Group PLC Class A",
-   "pct": 3.4
+   "pct": 3.5
   },
   {
-   "nom": "Danone SA",
-   "pct": 3
-  },
-  {
-   "nom": "Canadian Pacific Kansas City Ltd",
-   "pct": 3
-  },
-  {
-   "nom": "Compass Group PLC",
-   "pct": 2.9
+   "nom": "Unilever PLC",
+   "pct": 3.5
   },
   {
    "nom": "Novonesis (Novozymes) B Class B",
-   "pct": 2.8
+   "pct": 3.1
+  },
+  {
+   "nom": "Danone SA",
+   "pct": 2.9
   },
   {
    "nom": "Haleon PLC",
    "pct": 2.8
   },
   {
-   "nom": "Sainsbury (J) PLC",
+   "nom": "Compass Group PLC",
+   "pct": 2.8
+  },
+  {
+   "nom": "Canadian Pacific Kansas City Ltd",
    "pct": 2.7
   },
   {
-   "nom": "SGS AG",
+   "nom": "Mowi ASA",
+   "pct": 2.6
+  },
+  {
+   "nom": "Sainsbury (J) PLC",
    "pct": 2.5
   }
  ]

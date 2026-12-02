@@ -1,18 +1,34 @@
 {
  "isin": "LU0512124107",
  "alloc": {
-  "action": 5.4,
-  "obligation": 94.5,
+  "action": 5.5,
+  "obligation": 94.4,
   "liquidite": 0,
   "autre": 0
  },
  "secteurs": [
   {
-   "nom": "Immobilier",
-   "pct": 0
+   "nom": "Technologie",
+   "pct": 39.1
+  },
+  {
+   "nom": "Industrie",
+   "pct": 32.2
   },
   {
    "nom": "Conso. cyclique",
+   "pct": 12.3
+  },
+  {
+   "nom": "Énergie",
+   "pct": 11.5
+  },
+  {
+   "nom": "Finance",
+   "pct": 5
+  },
+  {
+   "nom": "Immobilier",
    "pct": 0
   },
   {
@@ -24,27 +40,11 @@
    "pct": 0
   },
   {
-   "nom": "Technologie",
-   "pct": 0
-  },
-  {
    "nom": "Communication",
    "pct": 0
   },
   {
-   "nom": "Finance",
-   "pct": 0
-  },
-  {
    "nom": "Services collectifs",
-   "pct": 0
-  },
-  {
-   "nom": "Industrie",
-   "pct": 0
-  },
-  {
-   "nom": "Énergie",
    "pct": 0
   },
   {
@@ -54,16 +54,12 @@
  ],
  "holdings": [
   {
-   "nom": "Euro Schatz Future Dec 26",
-   "pct": 5.5
-  },
-  {
    "nom": "Euro Bobl Future Dec 26",
-   "pct": 4
+   "pct": 4.2
   },
   {
-   "nom": "Euro Stoxx 50 Future Dec 26",
-   "pct": 2.9
+   "nom": "Euro Schatz Future Dec 26",
+   "pct": 2.8
   }
  ]
 }

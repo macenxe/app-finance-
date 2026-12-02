@@ -1,31 +1,31 @@
 {
  "isin": "LU0217139020",
  "alloc": {
-  "action": 98,
-  "obligation": 0.2,
-  "liquidite": 1.9,
+  "action": 98.9,
+  "obligation": 0.1,
+  "liquidite": 0.9,
   "autre": 0
  },
  "secteurs": [
   {
    "nom": "Conso. cyclique",
-   "pct": 59.9
+   "pct": 58
+  },
+  {
+   "nom": "Conso. de base",
+   "pct": 13.9
   },
   {
    "nom": "Finance",
    "pct": 12.7
   },
   {
-   "nom": "Conso. de base",
-   "pct": 12
+   "nom": "Santé",
+   "pct": 7.4
   },
   {
    "nom": "Technologie",
-   "pct": 7.5
-  },
-  {
-   "nom": "Santé",
-   "pct": 7.1
+   "pct": 7.2
   },
   {
    "nom": "Immobilier",
@@ -59,11 +59,7 @@
   },
   {
    "nom": "Visa Inc Class A",
-   "pct": 4.2
-  },
-  {
-   "nom": "Garmin Ltd",
-   "pct": 4.1
+   "pct": 4.4
   },
   {
    "nom": "Hermes International SA",
@@ -75,23 +71,27 @@
   },
   {
    "nom": "Moncler SpA",
-   "pct": 3.8
+   "pct": 3.9
   },
   {
-   "nom": "Compagnie Financiere Richemont SA Class A",
-   "pct": 3.8
-  },
-  {
-   "nom": "Marriott International Inc Class A",
+   "nom": "Apple Inc",
    "pct": 3.7
   },
   {
-   "nom": "InterContinental Hotels Group PLC",
+   "nom": "Compagnie Financiere Richemont SA Class A",
    "pct": 3.6
   },
   {
-   "nom": "Mastercard Inc Class A",
+   "nom": "L'Oreal SA",
+   "pct": 3.6
+  },
+  {
+   "nom": "Hilton Worldwide Holdings Inc",
    "pct": 3.5
+  },
+  {
+   "nom": "Ferrari NV",
+   "pct": 3.4
   }
  ]
 }
