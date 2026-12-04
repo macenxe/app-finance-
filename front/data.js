@@ -54,11 +54,11 @@ const ACTIONS_SUPP = [
 // Dernière valeur connue des séries FRED (générée depuis front/data/history/),
 // affichée sur le tableau de bord pour coller au dernier point du graphique.
 const HISTO_DERNIER = {
-  'fred:DGS10':                 { valeur:'5,06 %', var:'+13 pb', hausse:true, date:'au 01/12' },
+  'fred:DGS10':                 { valeur:'5,07 %', var:'+1 pb', hausse:true, date:'au 02/12' },
   // OAT 10 ans : plus d'entrée ici — la carte est servie en live par majOAT (app.js), qui lit
   // le dernier point de front/data/history/oat.json (append quotidien par Actions).
   'fred:IRLTLT01DEM156N':       { valeur:'3,42 %', var:'-6 pb', hausse:false, date:'octobre 2026' },
-  'fred:ECBESTRVOLWGTTRMDMNRT': { valeur:'2,44 %', var:'', hausse:null, date:'au 01/12' },
+  'fred:ECBESTRVOLWGTTRMDMNRT': { valeur:'2,45 %', var:'', hausse:null, date:'au 03/12' },
   'hicp:CP0000EZ19M086NEST':    { valeur:'4,0 %', var:'+0,3 pt', hausse:true, date:'octobre 2026' },
 };
 
