@@ -1,12 +1,21 @@
 {
- "genere": "2026-12-03T06:59:16.838Z",
+ "genere": "2026-12-04T06:45:44.771Z",
  "globales": [
   {
    "titre": "Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse",
    "source": "BFM Bourse",
-   "date": "Wed, 02 Dec 2026 04:53:15 GMT",
+   "date": "Thu, 03 Dec 2026 04:12:52 GMT",
    "lien": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aTnc0Rjh1VDBYdE4taXhhQnBSV3BBZzd2UlhaMEVUWmJtQnBHYWlUMmpxWVB1Vm9YaWVxTnc3Qkg?oc=5",
    "tag": "Marchés",
+   "categorie": "globale",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "La roupie termine une séance volatile quasiment inchangée, tous les regards tournés vers la décision de la Banque de réserve de l’Inde - Zonebourse",
+   "source": "Zonebourse",
+   "date": "Thu, 03 Dec 2026 02:35:28 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPd1F5QXRLUnlSQ1R0cDc1MDhSWEJjZHZyOTdLZUVkbFFZeWZjWmctSUdMSjZjMVBLTXRoNFF3Y2tnb0ZfeVNNSEx0YUprbFhya3M0aWVWVDRLaGJxOGQ5ckpFem9GNVBrRHZNaXE0RTZBeVVzUk5wWkV3Y1VDeVJTRlc2Rl9PLW1vTjhCb1I2aGxnZDZLcy1IdWp0Q0F5R1NZazZraml0U3doc2o0bUlDYWhfb3VOWUJOUEdjU0ZRRHp5ZGw4YWVZcGNDY0l2RGxrRVIzNlJOZE1WdEhjU0xPdGdRNTd5YjlKeDVndF91bEd0U0k?oc=5",
+   "tag": "BCE / Taux",
    "categorie": "globale",
    "sentiment": "neutre"
   },
@@ -20,22 +29,13 @@
    "sentiment": "negative"
   },
   {
-   "titre": "Nouvelle séance de hausse pour le Cac 40, le patron de Nvidia dans le viseur du Congrès, l'Espagne promise à la droite - Les Echos",
-   "source": "Les Echos",
-   "date": "Mon, 30 Nov 2026 08:17:24 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNY1pvSG9OUnYzY0ZYTm1NcTI1cGNSa3p1UUpubWx3bGZlaFlCRUJuVFBxSVhKR3NYaDNsdXZJWVEzS2lhem1ja0lKQk5mbEY1QTRkTHdtMnRpUFJBRGl6V0lYcHlST0xnM2FEY3J6eXpvam9QTkVDaG5TX0ZHSTdDaVFPUDgtN01hLUxFZ1VzMXBWald6UG4teE1yTzdEQ3E5Z0NHZzlVT3UzelhmWHpuaHd0WmtYVzI0Y0ttUDYyTGVEV2Y0WEx3dTBmMXB1TzhKVlpwYkpnekQzWUV1OVpWX1ZiTWVKV0VUM21mbU44UHFrV1FWZ0dNX21wSzFVM25VSDBFVGJ0cUl1aEVvTzlpNkVqZVg?oc=5",
+   "titre": "CAC 40 : la Bourse hésite après le sursis sur la note de la France, le taux à 10 ans à surveiller - Capital.fr",
+   "source": "Capital.fr",
+   "date": "Mon, 30 Nov 2026 10:01:57 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcXNydXZDeUcteXdNaUpnN3VkbXlqQkNDazl2YTNKY3V2SDNFWmN5ejV0UHhmckxvTnE4dDlrRnd4UWc5LTBwRlNMTlMzdXdPU2hZaFpmb1IzazRLTERyUnlfSFNlLTRIMnJrLWRpbHhFXzhWS0h3MzkybmdhMW5SWWlTMEptZDR1c0NWclZVTmo0VXJ4Yk1aQzRTT0p4VHVVX0hLb3ZDWUxRZ09TUHduSGZMcHJVQ3FNMlI0Z1A0RWU5OXhKZ1BtWFNnVVVGeGwwLUZ5a2lhcG5DR20yZFE?oc=5",
    "tag": "Marchés",
    "categorie": "globale",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "Les marchés émergents dépasseront les économies développées d’ici à 2034, selon un rapport - Zonebourse Suisse",
-   "source": "Zonebourse Suisse",
-   "date": "Sun, 29 Nov 2026 14:13:13 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPYTVjbFJVZ0Q1SVJvZEpHdVp3MjZBV0xURHd0eW4xWFo1ME9WXzVSVVYyazlrQUFGZE5icGV3U1I5ODJXNGZFYXRMaTZ2YVJxa3kydHBMVVRIUEs0d2VzcXRjRU50NE5zQUp5SGV1b1ItbEcwR0lXeFBfalpQZk5aUUJtNXdpcm9BNUozYXJubzAzcFdDV201NGw3aHg1OW9tX21jZ1ozSE1SY0dyajh1aHBPU2VnN1N5bGRwWEIydWF4dXFXN2hONGJ1eW50NG4tR0VZbVgyUXFkWmxaM1A4ejdR?oc=5",
-   "tag": "International",
-   "categorie": "globale",
-   "sentiment": "positive"
+   "sentiment": "neutre"
   },
   {
    "titre": "Retour au vert pour le Cac 40 dans un marché toujours très volatil - Les Echos",
@@ -45,69 +45,51 @@
    "tag": "Marchés",
    "categorie": "globale",
    "sentiment": "neutre"
-  },
-  {
-   "titre": "Le dollar australien rebondit porté par un rapport du FMI - TradingView",
-   "source": "TradingView",
-   "date": "Fri, 27 Nov 2026 12:01:28 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15MzhBTWF5c2d2cWZmTUx4SEZkRnFPc0VZT01QeThrNnI5NGhXSXp6T254TGhvbWlhUEc0bUYzckttdEJyMmhQc3gweFB5cU80YXdqb3VEZVpHelo2RUZmdEtB?oc=5",
-   "tag": "International",
-   "categorie": "globale",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "Hernández de Cos devrait succéder à Lagarde : quelle orientation pour les taux d’intérêt de la BCE ? - Morningstar",
-   "source": "Morningstar",
-   "date": "Thu, 26 Nov 2026 15:00:25 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZTJXSll6dXdFTy0ydG9yUGZySzlrU1VtY016Y3BQcW1ic2xicHJPSEFCcDdTV0NrV0JVd3ROdGFOYVVXVnR4eWF6RS1wYTl4WHRTa1c0cTI1YWRQQWNRS0RvVDFiZzJDVVo2Zm5zTk1hNXpHTFh1eHN1ZFE0Z05TckM5dlNxUGVaeUI4bVJQV0hEby1OMVpCcUktV1RBR3JTWlhtZ2d1eHVDYVFBTXkxOUJNU3lVaGxwdTVTVjU4NndvTlluazlJOGpQa2o?oc=5",
-   "tag": "BCE / Taux",
-   "categorie": "globale",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "La BCE était prête à relever ses taux en octobre, mais elle a reporté sa décision - compte-rendu - Zonebourse Suisse",
-   "source": "Zonebourse Suisse",
-   "date": "Thu, 26 Nov 2026 13:08:13 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNkhZa1dGTGNGajFoa0M3eGtHajUyZmJfcERsTlZBdDgxcDJDb0VYYmdyWUhEMTl5TVpaWWpWTDRIYVdaUVctMmxxRG5wWW43RnFmdU9kODRadnBnaWlyelN6NXo4UzhQdFppRzEwQmV5Y3dCV2NDUzhwTG1hUHh2MkIwX0JtMGxURUFySlZEZ2lQNFFxVmNJYU1wVWxTUWQzazRaaXVMN2VaaXcxOGxydUhpVHcyNGNjb1RlZ01KVTQ0U1d0U3BfNTFzTmdnY0ItWnpacnprU3prOU1nTEl1TzZpTzhhQzdE?oc=5",
-   "tag": "BCE / Taux",
-   "categorie": "globale",
-   "sentiment": "neutre"
   }
  ],
  "produits": [
   {
-   "titre": "Cac 40 : L’indice parisien a ouvert la séance en hausse de +0.38% - BFM Bourse",
-   "source": "BFM Bourse",
-   "date": "Wed, 02 Dec 2026 08:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbnc4MGVBMHRmNDRnVjJMSHVKYmJBbGF2MjlsSEFPdE5fdW9rUHRKei1CSUYzRy1tSG11QUw0YXB1TUJRZmVUUFRaOU45X2dKb3dfZHhqbFdCb1o4VzJySjNOY0FwaXBPaU5iWWtrUWxOcWgwWEhlQTRTeW84R1FBSUVFWlNqNVU2aUprREtsaGgtRXFNN1k5cm42Y1FoelA2MzV0NG9hdGlKaXdqanU5ZUNfQ3M1X0VTZk5HSU5WQ0FNdjdOdkp4Q0F3?oc=5",
-   "tag": "CAC 40",
-   "categorie": "produits",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "CAC 40 : la Bourse hésite après le sursis sur la note de la France, le taux à 10 ans à surveiller - Capital.fr",
-   "source": "Capital.fr",
-   "date": "Mon, 30 Nov 2026 10:01:57 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcXNydXZDeUcteXdNaUpnN3VkbXlqQkNDazl2YTNKY3V2SDNFWmN5ejV0UHhmckxvTnE4dDlrRnd4UWc5LTBwRlNMTlMzdXdPU2hZaFpmb1IzazRLTERyUnlfSFNlLTRIMnJrLWRpbHhFXzhWS0h3MzkybmdhMW5SWWlTMEptZDR1c0NWclZVTmo0VXJ4Yk1aQzRTT0p4VHVVX0hLb3ZDWUxRZ09TUHduSGZMcHJVQ3FNMlI0Z1A0RWU5OXhKZ1BtWFNnVVVGeGwwLUZ5a2lhcG5DR20yZFE?oc=5",
-   "tag": "CAC 40",
+   "titre": "STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris - Boursorama",
+   "source": "Boursorama",
+   "date": "Fri, 04 Dec 2026 04:46:46 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NR0Rfci13d0ZjSVNlQXVlSU5WdG9HZTJmNTRzZ1BhWXhiQzlKa1diY25Ebi1KS0ZiN0NLWENYOTRFOUtLRjVvWmRsdk1NUS0zblRQeg?oc=5",
+   "tag": "Stellantis",
    "categorie": "produits",
    "sentiment": "neutre"
   },
   {
    "titre": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris - Boursorama",
    "source": "Boursorama",
-   "date": "Mon, 30 Nov 2026 08:00:00 GMT",
+   "date": "Fri, 04 Dec 2026 02:16:51 GMT",
    "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
    "tag": "Capgemini",
    "categorie": "produits",
    "sentiment": "neutre"
   },
   {
+   "titre": "Le bitcoin chute sur fond de craintes liées à l'IA et à la sécurité des cryptomonnaies, le Cac 40 grappille encore quelques fractions - Les Echos",
+   "source": "Les Echos",
+   "date": "Thu, 03 Dec 2026 11:47:06 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOMDh5cHQ4aGV1TkhtTTZtazl0U3QwN0tRc0hLUGhIYXJrOS1kd0NIRnFrUWpuZUt4VFoxZjdSd3ZRRnpOZ19scksxeHFPcUpTcThZRUJEaVp5SF9Sdmk1UTI5YktLdV9WVk42LVVxZmZQb3JTd1Z3Z2p2ZEtmYThMX3JZYXd6QV92OEJrYVdwYWpXalc2clVJbXJvNUM0SEFSNWJLUG12WkFFV3V6X28wNjZVbUxfVnh2alIwajBCNW1mVlhtRHdzbWI1M01JLURtYlNBYTVPNVgzRWFDbDhnMjFTYm5fNWlmbUcyR3NIS1FRUVJPZHh6TGZyR2RJeXpRTVUyQkRSV3lvZnBiNzNmaWI5ZGhsSmlxQ1NsQzVKM0FsZ19jWmRzNnZB?oc=5",
+   "tag": "CAC 40",
+   "categorie": "produits",
+   "sentiment": "negative"
+  },
+  {
+   "titre": "Le Cac 40 temporise après sa meilleure séance depuis un mois, le titre Stellantis lésé par une note d'UBS - Les Echos",
+   "source": "Les Echos",
+   "date": "Thu, 03 Dec 2026 08:13:54 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOelRxa1NkM3hNMHYwajVGZG9DNTNzRnl3YXlHM3Jva0NYc09DYnRPcmloSldMeG1jNU5nX3hGbUZHbUVoT1BYb0Vwa3c2M0tWOEdZMHRjaUhGcU9ZVndZSUNTcW04TGg5cVpjeWNwNm52dnpjTUZmUXFOQ2xCT0ZXU3l4cFJjUzVnZm1LSVQ2bUgwTmFkMFlLMERCcUU1U1VxZnA2Vk94LXZPUEEteTZVdmdBU0s1aXh5UEUyWWNnMWtQWGViM3VXb2hvT2QyQU1FdmVSWXd3Y0xhLWhOcXlwT1RmWjBzZDZZUWNfVVp1MGlnZzVCTXZpVWt0Rmp4UlphZ1UyMmVQdDJWUk1JNmc?oc=5",
+   "tag": "CAC 40",
+   "categorie": "produits",
+   "sentiment": "positive"
+  },
+  {
    "titre": "CAC 40, Engie, L’Oréal, Thales, Capgemini, Nvidia… les actions en Bourse au programme de Momentum - Capital.fr",
    "source": "Capital.fr",
    "date": "Sat, 28 Nov 2026 07:30:00 GMT",
    "lien": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUVJYYl9zLWVSZUROQUVya3BHaC1Udnh1N2dCdm1QRDJFYWhfOWc5emdneF9WWW96YVZ1MGRPNE9WTnJkSEhXY2hkS3JfWU96d29SODJHVmpzMEk1cEZUY1ZkbTNGRTVPbU4tTkVaSDBmQmc5dnpGREhvTGFJb2Zia0dYczY4VFVLWTlzanpXUTRjNUhKN2FaM0k3WF9RWmJOM0dEM1h0a3NuYzlnLXIzZWR3VFpUMUtWWm9SU20ycW5WS1RQZU12R09peTRlNEY0WTVTejE5cFQ?oc=5",
-   "tag": "Capgemini",
+   "tag": "CAC 40",
    "categorie": "produits",
    "sentiment": "neutre"
   },
@@ -132,170 +114,242 @@
  ],
  "eco": [
   {
-   "titre": "Prudence en vue en Europe avec Nvidia et la Fed - Zonebourse",
-   "source": "Zonebourse",
-   "date": "Thu, 03 Dec 2026 06:53:06 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQ1YyQlNoLTlVX0FlbXpCVzRKWWd6dUFLdURydWd0bmJOSkVVRnZLZlZrSmRiZ0FFdVlLalk2OUtMMjc4T3pyM19vcVhCY3FXcldqUmszNXNBbTRUbG1oNFJ4N2VQbkd0VmstSlo4RGxUTkFtTWxSd0pMV0xtS3dHbUJweFJXRWN1dUw3R0ZQd3RGcFd5dmN3RDFaOTB6cDE0M0hTUkZqc2IxUzRa?oc=5",
+   "titre": "Le Nikkei finit en baisse de 2,7% - Les Echos",
+   "source": "Les Echos",
+   "date": "Fri, 04 Dec 2026 06:31:33 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObUMySGJ1R2k2TzhVMnIzZFRhalRSTlczYVRzaW50LWlqN1FITF90MVdzRkttUmRFS1REQWg2c0RVenNBdENDZzdCTnBhaVJTUV9oTVk5Y0VWOGd6Sy1FaUMwVHJnYjZsSUQ4V2RJQms2NTNPd0h4eTB2SmxmN0ZaR2RIMHdHZjZ2WDJ1MFBRZncwLTU3V1ptaHZPbXNPVHJNajU3UA?oc=5",
    "tag": "bourse",
    "categorie": "eco",
    "sentiment": "negative"
   },
   {
-   "titre": "Point marchés-Prudence en vue en Europe avec Nvidia et la Fed - Zonebourse",
-   "source": "Zonebourse",
-   "date": "Thu, 03 Dec 2026 06:48:32 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLTc1Ykd2eFJfbDRuMElIcTdraFdKV0h6bFN1R3Zuc25ndk1HeVRKQ1lxd3dsVWFFTkxpQ3BXUW9tUVhmekp1VEZXdWQ0S3ZURkVzRWVwNlM2UXZ2YnY1Y1ViVVplYUlRS0NmMjZ4Y2prZEk1QndGb3NjeTJSLTk2NWRmOGxmQzNxNDRsZ1BTa0taUHFiSHhJbXdLQk5aRGhlQjVSWUYweTJwR1lmM1hEWmx4ZlhtTXdWeHNwMkwxQQ?oc=5",
-   "tag": "Fed taux",
-   "categorie": "eco",
-   "sentiment": "negative"
-  },
-  {
-   "titre": "Renault alerte sur le Made in Europe",
+   "titre": "Le Monde qui bouge : le parti pris : Venezuela, le casse-tête de la dette - 04/12",
    "source": "BFM Économie",
-   "date": "Thu, 03 Dec 2026 06:39:31 GMT",
-   "lien": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-renault-alerte-sur-le-made-in-europe_VN-202612030202.html",
+   "date": "Fri, 04 Dec 2026 06:29:51 GMT",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/le-monde-qui-bouge-le-parti-pris-venezuela-le-casse-tete-de-la-dette-04-12_EN-202612040176.html",
    "tag": "BFM Économie",
    "categorie": "eco",
-   "sentiment": "negative"
+   "sentiment": "neutre"
   },
   {
-   "titre": "Le Nikkei finit en hausse de 1,61% - Les Echos",
-   "source": "Les Echos",
-   "date": "Thu, 03 Dec 2026 06:33:43 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYk1vWUtwWWM0SUZoWklIOVBaY2JUNmhxZDhza1VJZlJIbGQtZDU3Q2dNODRFbkE1UzEtQm0tSDE5UWtmUHQyajNMV2x1MXRaUWVOY29FVUVwV0ZtTnZ0WXdOb0xqWkxUbEM2UEUyVEY4MFhCc3pONTZsTDBBYjdmd2RoVEJwcVFTX3VtRHM4bTlZNzB5dFU1TVV3TU04UnRtaE45S0tn?oc=5",
+   "titre": "Le Monde qui bouge : le parti pris : Venezuela, le casse-tête de la dette - 04/12",
+   "source": "BFM Économie",
+   "date": "Fri, 04 Dec 2026 06:29:31 GMT",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/le-monde-qui-bouge/video-le-monde-qui-bouge-le-parti-pris-venezuela-le-casse-tete-de-la-dette-04-12_VN-202612040183.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Le Monde qui bouge : le parti pris : Venezuela, le casse-tête de la dette - 04/12",
+   "source": "BFM Économie",
+   "date": "Fri, 04 Dec 2026 06:28:53 GMT",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/le-monde-qui-bouge/le-monde-qui-bouge-le-parti-pris-venezuela-le-casse-tete-de-la-dette-04-12_EN-202612040172.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Donald Trump assure que le patron de la Fed aurait évoqué des \"chiffres de l'emploi comme on n'en a jamais vu\": à une semaine d’une décision très attendue sur les taux d’intérêt, le président américain affirme avoir reçu un appel de Kevin Warsh",
+   "source": "BFM Économie",
+   "date": "Fri, 04 Dec 2026 06:25:13 GMT",
+   "lien": "https://www.bfmtv.com/economie/international/donald-trump-assure-que-le-patron-de-la-fed-aurait-evoque-des-chiffres-de-l-emploi-comme-on-n-en-a-jamais-vu-a-une-semaine-d-une-decision-tres-attendue-sur-les-taux-d-interet-le-president-americain-affirme-avoir-recu-un-appel-de-kevin-warsh_AD-202612040170.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Les actions indiennes et la roupie progressent tandis que la banque centrale intensifie sa lutte contre l’inflation avec une hausse de taux de 50 points de base, les obligations reculent - Zonebourse Suisse",
+   "source": "Zonebourse Suisse",
+   "date": "Fri, 04 Dec 2026 06:13:41 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQmd1X2kxZ3pyZVZEQVNoM3ZuWTdfd3VXeXJDYnlxNVNKd00ycGYweEZnVHBVNXItV0lzR0h4M045NldlaGFGY2JSOFRDYlI4ZjR1V1FIMms1SjhrcXhPRlNUM2lTUXFUNk9TbVNQT1NkeFk0b3N4YnRuM1RVVkZoSkttV1FmdGxZTDViTm50Tl82cU1IMllCLVRsQ2p1dW53TkJuVXZSZTZNc1lUcF95aGNvLXJVZW4wa3pDa3VULWJqb1pSRWQwLVFfSFpuV281QjRySk9vRDF0QTZRZDRVQWZraHluR0RTX1d3ZDNWMkQzZw?oc=5",
+   "tag": "banque centrale",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Action RVRC Group AB | Cours RVRC Bourse Nasdaq Stockholm - Zonebourse",
+   "source": "Zonebourse",
+   "date": "Fri, 04 Dec 2026 05:59:33 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMickFVX3lxTE04b2h6TGpvdjBaaEVob3FKcHd3SE5lM1VQWl9obVZXLXVHdEVOeDlkWFhpcjFhcFhMQnNjd3l1Q3lVaXhCSlY2cjIyNGhLNHBHdExkc1hmelg3WnBiQkJjcGVULTNBUC1YQ1JIZjVVNWVXdw?oc=5",
    "tag": "bourse",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Face à une décision de Bruxelles, les marins remorqueurs bloquent les ports à travers la France (le gouvernement soutient leurs revendications)",
+   "source": "BFM Économie",
+   "date": "Fri, 04 Dec 2026 05:56:01 GMT",
+   "lien": "https://www.bfmtv.com/economie/entreprises/transports/face-a-une-decision-de-bruxelles-les-marins-remorqueurs-bloquent-les-ports-a-travers-la-france-le-gouvernement-soutient-leurs-revendications_AD-202612040140.html",
+   "tag": "BFM Économie",
    "categorie": "eco",
    "sentiment": "positive"
   },
   {
-   "titre": "ENGIE Cours Action ENGI, Cotation Bourse Euronext Paris - Boursorama",
+   "titre": "SANOFI Cours Action SAN, Cotation Bourse Euronext Paris - Boursorama",
    "source": "Boursorama",
-   "date": "Thu, 03 Dec 2026 05:59:18 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90ZzVod2I0UkczbkNGZnVDSWV4WGhKLURFbVU1dVRSVGNPY3hYZ1Fnb096aG1MZFB0aWFDYXdSRTRKZWRveUU3TnVHdmxVSEpUMDVF?oc=5",
+   "date": "Fri, 04 Dec 2026 05:50:26 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5hSGE4Q2NUclVldnpENmJnbGVFY2NVS21LRzFPUW9qc25NOVhEQkxwcnV6RXRwQUFrd3c4S2RiTDlnNFdrb3hVSWYtdHZoeVlQaWc?oc=5",
    "tag": "CAC 40",
    "categorie": "eco",
    "sentiment": "neutre"
   },
   {
-   "titre": "Un premier coup dur pour Lula: la croissance brésilienne est en repli pour la première fois depuis cinq ans",
+   "titre": "31 milliards de dollars pourraient être remboursés: deux entreprises américaines saisissent la justice pour que les importateurs récupèrent des droits de douane imposés par Donald Trump",
    "source": "BFM Économie",
-   "date": "Thu, 03 Dec 2026 05:58:05 GMT",
-   "lien": "https://www.bfmtv.com/economie/international/un-premier-coup-dur-pour-lula-la-croissance-bresilienne-est-en-repli-pour-la-premiere-fois-depuis-cinq-ans_AD-202612030153.html",
+   "date": "Fri, 04 Dec 2026 05:44:34 GMT",
+   "lien": "https://www.bfmtv.com/economie/international/31-milliards-de-dollars-pourraient-etre-rembourses-deux-entreprises-americaines-saisissent-la-justice-pour-que-les-importateurs-recuperent-des-droits-de-douane-imposes-par-donald-trump_AD-202612040131.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
+  {
+   "titre": "Contre l'avis du gouvernement, le Sénat réduit les crédits pour l'aide médicale d'État aux étrangers (elle était déjà \"sous budgétisée\" selon la Sécu)",
+   "source": "BFM Économie",
+   "date": "Fri, 04 Dec 2026 05:31:36 GMT",
+   "lien": "https://www.bfmtv.com/economie/economie-social/finances-publiques/contre-l-avis-du-gouvernement-le-senat-reduit-les-credits-pour-l-aide-medicale-d-etat-aux-etrangers-elle-etait-deja-sous-budgetisee-selon-la-secu_AD-202612040123.html",
    "tag": "BFM Économie",
    "categorie": "eco",
    "sentiment": "neutre"
   },
   {
-   "titre": "\"Un véritable Trésor européen\": le gouverneur de la Banque de France plaide pour lever de la dette commune afin de financer l'IA, la défense, l'énergie ou le quantique",
-   "source": "BFM Économie",
-   "date": "Thu, 03 Dec 2026 05:50:29 GMT",
-   "lien": "https://www.bfmtv.com/economie/economie-social/union-europeenne/un-veritable-tresor-europeen-le-gouverneur-de-la-banque-de-france-plaide-pour-lever-de-la-dette-commune-afin-de-financer-l-ia-la-defense-l-energie-ou-le-quantique_AD-202612030141.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "ROI-Des taux « réels » à zéro montrent que la Fed dispose d'une marge de manœuvre pour relever ses taux : McGe - Boursorama",
-   "source": "Boursorama",
-   "date": "Wed, 02 Dec 2026 23:31:12 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNckFGY0w3a3lac3E1VVkwM3RXdHVROEo1RVpRYy1vM1BlWE13MF9hd2RzUEFQMUtHRGJOYlFoLW01dkxfMkFsQ2hsbURBNmF3c21qMWdWclZWT1VrWnFmeVYyMzRlbC1ZYXZXSWRvSXhTWGxMc0xJR21uX2xGaVA4bjM0dTdLaUtkck9zcnhjN0lLWV9DTHFjTVZCZnJDWDBPd3JqX0x2aVEtTTY0NzJUdW1OTi1vRzQyLWpGWF9WYVZVWXNSQzZHSDA1TndfeF9IRkRBZWtrNjBTMG1OcnhMeHFKX2JjdlNxbWVFeTM4MFZNS3F2cFdIR1JPLUhIN3BHUmI3MWYycG5iczh0MjJXNVI3dnNNZVNHZlNn0gGbAkFVX3lxTE1yQUZjTDdreVpzcTVVWTAzdFd0dVE4SjVFWlFjLW8zUGVYTXcwX2F3ZHNQQVAxS0dEYk5iUWgtbTV2TF8yQWxDaGxtREE2YXdzbWoxZ1ZyVlZPVWtacWZ5VjIzNGVsLVlhdldJZG9JeFNYbExzTElHbW5fbEZpUDhuMzR1N0tpS2RyT3NyeGM3SUtZX0NMcWNNVkJmckNYME93cmpfTHZpUS1NNjQ3MlR1bU5OLW9HNDItakZYX1ZhVlVZc1JDNkdIMDVOd194X0hGREFla2s2MFMwbU5yeEx4cUpfYmN2U3FtZUV5MzgwVk1LcXZwV0hHUk8tSEg3cEdSYjcxZjJwbmJzOHQyMlc1Ujd2c01lU0dmU2c?oc=5",
-   "tag": "Fed taux",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Des taux « réels » à zéro montrent que la Fed dispose d'une marge de manœuvre pour relever ses taux : McGeever - TradingView",
-   "source": "TradingView",
-   "date": "Wed, 02 Dec 2026 23:31:12 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5la1JCNzdTVlNnVzA5WkxsTEhlMmxhTVVfRHlmUFg1eHRFR2lYYlQ4eHoxMHh2Vm0zUExrazFNR1RreHpDNl9la0Y5OTN3MUtaSTR3OU1OdHhBbDJ0Wk5KUzNhRmJ1a05kVkthU2piWVBGU1RFa1Y0?oc=5",
-   "tag": "Fed taux",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "S&P 500 - Les actions à suivre mercredi: Nvidia, Berkshire, Marvell, Sandisk, MongoDB, GitLab, Macy's, Ford, Alphabet",
-   "source": "ABC Bourse",
-   "date": "Wed, 02 Dec 2026 21:10:17 GMT",
-   "lien": "https://www.abcbourse.com/marches/sp-500--les-actions-a-suivre-mercredi-nvidia-berkshire-marvell-sandisk-mo_707046",
-   "tag": "ABC Bourse",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Les actions à suivre jeudi: Safran, Scor, Société Générale",
-   "source": "ABC Bourse",
-   "date": "Wed, 02 Dec 2026 18:05:15 GMT",
-   "lien": "https://www.abcbourse.com/marches/les-actions-a-suivre-jeudi-safran-scor-societe-generale_707040",
-   "tag": "ABC Bourse",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Safran: Laurent Guillot succédera à Ross McInnes en tant que président du conseil d'administration",
-   "source": "ABC Bourse",
-   "date": "Wed, 02 Dec 2026 17:52:55 GMT",
-   "lien": "https://www.abcbourse.com/marches/safran-laurent-guillot-succedera-a-ross-mcinnes-en-tant-que-president-du-consei_707039",
-   "tag": "ABC Bourse",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Société Générale dévoile un programme de rachat d'actions exceptionnel de 1,25 milliard d'euros",
-   "source": "ABC Bourse",
-   "date": "Wed, 02 Dec 2026 17:42:46 GMT",
-   "lien": "https://www.abcbourse.com/marches/societe-generale-devoile-un-programme-de-rachat-d-actions-exceptionnel-de-1-25-m_707037",
-   "tag": "ABC Bourse",
-   "categorie": "eco",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "CAC 40: La Bourse de Paris finit en nette hausse, l'avionneur Airbus s'est distingué",
-   "source": "ABC Bourse",
-   "date": "Wed, 02 Dec 2026 16:45:10 GMT",
-   "lien": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-finit-en-nette-hausse-l-avionneur-airbus-s-est-disti_707022",
-   "tag": "ABC Bourse",
-   "categorie": "eco",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "JPMorgan reste prudente sur les banques françaises, mais distingue BNP Paribas",
-   "source": "ABC Bourse",
-   "date": "Wed, 02 Dec 2026 16:34:02 GMT",
-   "lien": "https://www.abcbourse.com/marches/jpmorgan-reste-prudente-sur-les-banques-francaises-mais-distingue-bnp-paribas_707019",
-   "tag": "ABC Bourse",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Produits de taux et liquidités : l'inflation accélère, les taux refluent - Le Revenu",
-   "source": "Le Revenu",
-   "date": "Wed, 02 Dec 2026 15:46:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQUUJobWRQUFJlUnUtX3pwYkh0NGlqN19wZWs3aldVM3lGaEZIVGdQdFBIRVkxN242aV9PeVdYbFZGZ0FwOFBVTzBjaEpGeEJlYURfMjFZc3diWWQ3bDhDYUNSN3RxSmZuRWFJRU94NzVvbVNWTE8tZ2VFQ3g4TUVaYk1oN29nNEhoUlN1VG1ReUY0YWMtZ0VLMmJJMEY1SUc3enVscXRtYkNsOC13aEEyUXlfb3lKa041OTZiekRvekVEaDdx?oc=5",
+   "titre": "L’inflation annuelle aux Philippines à 7,4 % en novembre, sous les attentes - Zonebourse Suisse",
+   "source": "Zonebourse Suisse",
+   "date": "Fri, 04 Dec 2026 01:13:19 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbFR1bVVVT1BPSER1OTllM2ZRYUdvN2Q2WmN3Q3hNeXpuRm1ibmhkbkZzVXowOWVWWnNveFpPOVlfTXY0NFJyMmJXcGNWN25fTWFKV3RyVVBEQzZPMUt4VGtjNEVGZ3VLSWhQSEFkUHlvZTBxOS1HdDgyYmlsQVF4MzVWMjNjZGJzX2xHLUdIVWVFZEg4djFuRTVQX3BVRmU2ZWh3ZXlJQkpUTVFpdDBTcEN2ZW1UV2QzM0JlZUhRQjdMVWpSaFVvVmRuaVhEdw?oc=5",
    "tag": "inflation zone euro",
    "categorie": "eco",
-   "sentiment": "positive"
+   "sentiment": "neutre"
   },
   {
-   "titre": "ENQUÊTE-La Fed devrait relever ses taux ce mois-ci, puis à nouveau début 2027 - Boursorama",
+   "titre": "S&P 500 - Les actions en vue jeudi: Nvidia, Strategy, Cloudflare, Snowflake, Salesforce, Tesla, Kroger",
+   "source": "ABC Bourse",
+   "date": "Thu, 03 Dec 2026 21:50:20 GMT",
+   "lien": "https://www.abcbourse.com/marches/sp-500--les-actions-en-vue-jeudi-nvidia-strategy-cloudflare-snowflake-sal_707135",
+   "tag": "ABC Bourse",
+   "categorie": "eco",
+   "sentiment": "negative"
+  },
+  {
+   "titre": "Trump affirme avoir discuté avec le président de la Fed Kevin Warsh de la bonne santé de l'économie américaine - Boursorama",
    "source": "Boursorama",
-   "date": "Wed, 02 Dec 2026 15:26:47 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQU1lLdlNnRGZHTlFLX1ZXcHRKc0FNSGlBZFlXWFMxb3pud3dNTk5BcVF5UFcwN0hWREhiWUhPVUY4R3R1SWNsdnVUNUVYYUE3czlwaHUtU25lcU1XT0hvVWkwLXBWQVhwRFlJU3B3elRVNzNZdE1ScEhfcVYzRzBRdlliT1dGX2RzaXpuS2JhMWpTb0F6am1Da0ppTkxMT2JWWkxkQUNDWjJLZjNPQ21tZHczRkRfb1FEZWwzbm1ZVnY5Y2xXa3kxTURKTU93X0JuemR2dXhDaTVCUWRjTlZ3cmYzWURmV2lkTkZjcW00RFUzOE9Ld1Y3RnlVWWxOdUN2bFHSAYICQVVfeXFMUFNZS3ZTZ0RmR05RS19WV3B0SnNBTUhpQWRZV1hTMW96bnd3TU5OQXFReVBXMDdIVkRIYllIT1VGOEd0dUljbHZ1VDVFWGFBN3M5cGh1LVNuZXFNV09Ib1VpMC1wVkFYcERZSVNwd3pUVTczWXRNUnBIX3FWM0cwUXZZYk9XRl9kc2l6bktiYTFqU29BemptQ2tKaU5MTE9iVlpMZEFDQ1oyS2YzT0NtbWR3M0ZEX29RRGVsM25tWVZ2OWNsV2t5MU1ESk1Pd19CbnpkdnV4Q2k1QlFkY05Wd3JmM1lEZldpZE5GY3FtNERVMzhPS3dWN0Z5VVlsTnVDdmxR?oc=5",
+   "date": "Thu, 03 Dec 2026 21:05:52 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPajVGQ3dIdGRFeWVyeXhKMmFxeFczMEszTTcyQzJERHFyUF9Lb1ZVczNsWFhqRG9DdHozRGpNRTlLT0RDb0N6RHZ1RGV0dEF6QjI1MkpWaEZZZlFpUDdzQzRtZVRUUkVGQUpRZ3pIa0c1MlU4bVFma0YtTEk5VjRmQjZWbDJseHpGUHpOeWlRYTNEVFI4NVdGaDgtcDJYZFo0WFJ5ajhNb1diV3FTREVfVUdINWRtc1oyS0FUaV9kTTRvXy05cXpZcUlwN2U2eEdPY1JuOUZoMDdHSjRTaFpHekkteW1aQ1FzR1RNU2Y5YUIzUmh6Nkx3OFpjZXpKNXBIYW1KdmhIUnVaaXVJaU9TdVdkdmVZVG04bDVydllfYjUyYlF5LTQ0U1pHRWVieWfSAa8CQVVfeXFMT2o1RkN3SHRkRXllcnl4SjJhcXhXMzBLM003MkMyRERxclBfS29WVXMzbFhYakRvQ3R6M0RqTUU5S09EQ29DekR2dURldHRBekIyNTJKVmhGWWZRaVA3c0M0bWVUVFJFRkFKUWd6SGtHNTJVOG1RZmtGLUxJOVY0ZkI2VmwybHh6RlB6TnlpUWEzRFRSODVXRmg4LXAyWGRaNFhSeWo4TW9XYldxU0RFX1VHSDVkbXNaMktBVGlfZE00b18tOXF6WXFJcDdlNnhHT2NSbjlGaDA3R0o0U2haR3pJLXltWkNRc0dUTVNmOWFCM1JoejZMdzhaY2V6SjVwSGFtSnZoSFJ1Wml1SWlPU3VXZHZlWVRtOGw1cnZZX2I1MmJReS00NFNaR0VlYnln?oc=5",
    "tag": "Fed taux",
    "categorie": "eco",
    "sentiment": "neutre"
   },
   {
-   "titre": "L'Oréal mise gros sur l'intelligence artificielle, mais ses ambitions financières divisent les analystes",
+   "titre": "Trump affirme avoir discuté avec le président de la Fed Kevin Warsh de la bonne santé de l'économie américaine - TradingView",
+   "source": "TradingView",
+   "date": "Thu, 03 Dec 2026 21:05:52 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oNWhmUVYta3ZNZzN6WVBKV2hpUEg3eEc0UUJVNzhXWUx1YUpsYVh6WkdjMkh3VzJPMmxPWS10RjVNMzFGZlRBNUY5NmJiZDBMQm0zWHp3OGFfMzFZZHRucE5FMFZpQjNSMklVRjdoUHdyZ2xfeGFF?oc=5",
+   "tag": "Fed taux",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Gautier Cloix (H Company) : H Company mise sur le cloud souverain d'AWS - 03/12",
+   "source": "BFM Économie",
+   "date": "Thu, 03 Dec 2026 20:14:22 GMT",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-gautier-cloix-h-company-h-company-mise-sur-le-cloud-souverain-d-aws-03-12_VN-202612030877.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Stéphan Hadinger (Amazon Web Services) : AWS fait son show à Las Vegas - 03/12",
+   "source": "BFM Économie",
+   "date": "Thu, 03 Dec 2026 19:36:22 GMT",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/tech-and-co/video-stephan-hadinger-amazon-web-services-aws-fait-son-show-a-las-vegas-03-12_VN-202612030854.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "La Fed doit trouver un équilibre délicat - Boursorama",
+   "source": "Boursorama",
+   "date": "Thu, 03 Dec 2026 18:05:37 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOb3hSWHNmWWJSeVotQ2ZjYkJkN2EwVjZidlk4c1ZFaDFnZHRKdjZsMUt4UDEzOFpxOWtMNWE2OHBfcG9hSlFHOUlxak9RdXRjRGpSdlliQkVxbkZyN292QU9mckI2dXptQmRuemdNMWZRb19mUjBIWjM3clUzVWtMUzdXYmhSVEpkUkM2bXN0TkdfWUVtY2lqZnNhMVY4NTVraFJ6WXh3dHVVWEU2NzM3ODhnb2RuYzBOMDNBOTZQUdIBvwFBVV95cUxOb3hSWHNmWWJSeVotQ2ZjYkJkN2EwVjZidlk4c1ZFaDFnZHRKdjZsMUt4UDEzOFpxOWtMNWE2OHBfcG9hSlFHOUlxak9RdXRjRGpSdlliQkVxbkZyN292QU9mckI2dXptQmRuemdNMWZRb19mUjBIWjM3clUzVWtMUzdXYmhSVEpkUkM2bXN0TkdfWUVtY2lqZnNhMVY4NTVraFJ6WXh3dHVVWEU2NzM3ODhnb2RuYzBOMDNBOTZQUQ?oc=5",
+   "tag": "Fed taux",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "L'Europe finit de manière étale, des inquiétudes sur les cryptos",
    "source": "ABC Bourse",
-   "date": "Wed, 02 Dec 2026 15:21:42 GMT",
-   "lien": "https://www.abcbourse.com/marches/l-oreal-mise-gros-sur-l-intelligence-artificielle-mais-ses-ambitions-financiere_707016",
+   "date": "Thu, 03 Dec 2026 17:11:38 GMT",
+   "lien": "https://www.abcbourse.com/marches/l-europe-finit-de-maniere-etale-des-inquietudes-sur-les-cryptos_707123",
+   "tag": "ABC Bourse",
+   "categorie": "eco",
+   "sentiment": "negative"
+  },
+  {
+   "titre": "Engie va construire ses premières batteries au Brésil d'une capacité de 370 mégawatts",
+   "source": "ABC Bourse",
+   "date": "Thu, 03 Dec 2026 17:07:24 GMT",
+   "lien": "https://www.abcbourse.com/marches/engie-va-construire-ses-premieres-batteries-au-bresil-d-une-capacite-de-370-mega_707120",
    "tag": "ABC Bourse",
    "categorie": "eco",
    "sentiment": "neutre"
+  },
+  {
+   "titre": "CAC 40: La Bourse de Paris clôture en légère progression, Air France-KLM change de nom",
+   "source": "ABC Bourse",
+   "date": "Thu, 03 Dec 2026 16:50:51 GMT",
+   "lien": "https://www.abcbourse.com/marches/cac-40-la-bourse-de-paris-cloture-en-legere-progression-air-france-klm-change_707113",
+   "tag": "ABC Bourse",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
+  {
+   "titre": "Jensen Huang défend Nvidia des accusations de contrebande mais admet des trous dans la raquette",
+   "source": "ABC Bourse",
+   "date": "Thu, 03 Dec 2026 16:32:35 GMT",
+   "lien": "https://www.abcbourse.com/marches/jensen-huang-defend-nvidia-des-accusations-de-contrebande-mais-admet-des-trous-d_707111",
+   "tag": "ABC Bourse",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Comment continuer à investir dans le secteur des cryptomonnaies alors que la réglementation se durcit",
+   "source": "ABC Bourse",
+   "date": "Thu, 03 Dec 2026 16:14:00 GMT",
+   "lien": "https://www.abcbourse.com/marches/comment-continuer-a-investir-dans-le-secteur-des-cryptomonnaies-alors-que-la-reg_707109",
+   "tag": "ABC Bourse",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "États-Unis : la Fed pourrait relever ses taux directeurs dès le 9 décembre - Le Revenu",
+   "source": "Le Revenu",
+   "date": "Thu, 03 Dec 2026 14:57:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORVNYX2pXVVgxVGIzcDRHSHhCd3BmZVNLS2loc3UzYlNaeS1vZmdQTXUwOFYtMDhSS1hfcFB1WHF6ajdZb0YyczlQcXU1c0l5d1ZldEdyQWZ2VGdWMm1TT2dzTDNidjVPX0Z4a3F5VmR3YlBMUXJzT1o2TkxsVVRLNHF4TXZPVXJ4eE1LZkZTLS1IWHdZSmRjc000eHg4XzlLRU9IbVRyTTV1OFdpOUQtU3ZPT3dNZGpZUE5zeFdiWHltSU0?oc=5",
+   "tag": "Fed taux",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "L'emploi américain à l'épreuve vendredi, avant une nouvelle hausse des taux de la Fed - Les Echos",
+   "source": "Les Echos",
+   "date": "Thu, 03 Dec 2026 14:55:34 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPMXNzUzNyTVkyN2t5WUFYazFwSWpFQmxsUzFQcm1BdHR1SDNLWlpXR3JoaWZSRWJsZ1JnZlZEOGVjeVNSWjFmaHZrTS1vblZlTnZZSVFFa0c0RVJnRE1WUW44R3ZDU2pPNk9RdUJhWlNQWDJZRDlhODFKbll4VXczOXNLejVydzMtT2tTd1dCUHJBVms5eDNFQkZmUDA4ZGxIbkthT2kzSUdWRXFqX2RhUVBPcXRvakFMZGVyaW1SdWRjdGN6SWVISzhGcDBrczhsTlVMRnhPcWRXUkpGVFhSX0l3YkdhdjZw?oc=5",
+   "tag": "Fed taux",
+   "categorie": "eco",
+   "sentiment": "positive"
   }
  ],
  "fiscal": [],
  "uc": [
+  {
+   "titre": "Le voyage de Magellan - TF1+",
+   "source": "TF1+",
+   "date": "Tue, 01 Dec 2026 17:37:51 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PRXctWHlkUVdSLTRHcTRuLXI1M3dkSmNoaFY5MkxRTzBEZ21xM2dMYnpJOGQtcXhNN3M4VzZMVlVFd2JIRkpMLW9WaFEzLWg2WGg4d3UzVGMzQWpIN29r?oc=5",
+   "tag": "Magellan",
+   "categorie": "uc",
+   "sentiment": "neutre"
+  },
   {
    "titre": "Ce 28 novembre où Magellan a trouvé un passage secret - Le Nouvel Obs",
    "source": "Le Nouvel Obs",
@@ -326,7 +380,7 @@
   {
    "titre": "Au MotoPark, le restaurant \"Le R\" se réinvente et devient \"Magellan\" - Midi Libre",
    "source": "Midi Libre",
-   "date": "Sat, 21 Nov 2026 04:06:00 GMT",
+   "date": "Sat, 21 Nov 2026 08:00:00 GMT",
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOREpucWZHX0hYWFhvM0laV2tVQW05TVhqc20wd0xaUXcwR2diLUxtWWRCZklhLVhKMkx2b2ExTG1OYkhwNEtJYVJyeW5QZmczSnpXcUhQY25BT25GeHFVaUdvUE1tbFBJSzZyOGNFQm9GcVdoODg4MG9LZEU0aElqamFxRnQ4WEdDLUFYa0dsVEFNelJRUXMtOTZqSmJlY0Ywa0pXMHJ1M3RIWGtaTWtqbjd3?oc=5",
    "tag": "Magellan",
    "categorie": "uc",
@@ -342,19 +396,10 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "Le voyage de Magellan : le premier tour du monde - TF1+",
-   "source": "TF1+",
-   "date": "Wed, 11 Nov 2026 08:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcFljVE8wb19obUNWUU9fLU8zR2RzRkpiSE5saTRZZ0pJWGVYQkM5dmNJVVNlYnVqQ3EyVnctaW9tNkJKVVN6MTVYVWpLSE9DcFhUQkk0eHVoc3RwNlNLcVpoMkl3Z3ZlcndiYWRwTG0xLXJQaGphTTBvZWtURklZUEx3OUJLNlVVU2N5a0dvTVJZU241S1FZMXN1VEMtQVBZSmotbW41NUFTVU1uU2ZNZ2pR?oc=5",
-   "tag": "Magellan",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "En Malaisie, la vérité sur le tour du monde de Magellan - ARTE.tv",
-   "source": "ARTE.tv",
-   "date": "Mon, 09 Nov 2026 08:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQkhFNzdXc2tVazB4SHpzc1RYMmRSVFFNa2x2RE8xYXE4Wk5WZDhDMFFVVDIzaDE5MGZnWDRUSk1PRFlaLVE5ejRMa05UNGljUTE3emJ2dHNiaUluNVF1Nmc3dFR4YkoyNXkyUkJnVktrUkk3Tmt3Q0l2SFlBX1dPcmFaODhXX1BEaWhjTjZVa0ZBYTlQQm5QWjhwSG1DMnM?oc=5",
+   "titre": "MAGELLAN – un grand récit d’aventures au Théâtre Douze Théâtre Douze Paris – 12 novembre 2026 - Unidivers",
+   "source": "Unidivers",
+   "date": "Thu, 12 Nov 2026 08:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOVFsVG9SYlpicFE5Vi1HMGRuRWlvbXAyZGxINndCQ0JRZXZOOEJ3SUMxZ2lfQ1VqVFZoNG9Yam54NGd4RmNUUnJSeWtkdFdneUNvV0d6R254U1dEYlJWUWRMM21lTUQ4MFoxcHNLS3FWWENrSlBFMkZCVlBOb044b1B1VHNyeXc2ckY0X3V6bWlPN2xPUUNKRlVyUVBNY0haVkxzU1lDalQtbVdzZFhVVzlHZ01BbFBzRHZIX2lFYk1aNWNtbmc?oc=5",
    "tag": "Magellan",
    "categorie": "uc",
    "sentiment": "neutre"
@@ -423,11 +468,11 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "Mayssa Al Midani, Gérante du fonds Pictet Nutrition - Boursier.com",
-   "source": "Boursier.com",
-   "date": "Fri, 28 Aug 2020 07:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWjFYNHZaMlBZamx3djRPZDZxX3ZIcEIxYlZwWUw4UVhXVXdHWVMyUUZabGxoclBoMGhpc0loQ2c4OVI3eEhBM2wxSzJqSDhkYzZuX05zTFVFZV9CV1hXYWt3SjFaNWJxS0pPSDlTOGlDd0tDM1lKZDZiczNrejZKdFVkQVcyMUx3WFJET2lZUGotaTBlVHZuZ09TNGdoUDVOUWUwTGs2REFXRUJ1aXF5UWVaaw?oc=5",
-   "tag": "Pictet Nutrition",
+   "titre": "Keith Ney est nommé co-gérant de Carmignac patrimoine - allnews.ch",
+   "source": "allnews.ch",
+   "date": "Mon, 12 Apr 2021 07:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONm9QSkl3eExRbWRqSWFMUGM5WlJDcjRGemVDWGZucUQ3THMyeURsdWZHS01BcGRVTHgxQkVwT2UtVU1TVm9lcUZ2UnR1MTlfekdWUEJkU3lORlFOZjRIT182YnVNa1FFb0VQWXFpYnlJUUNraF9pWnMtUWIxcERTT0tEbmlRczJ6T0NZRUdDNm1NUXNJRzlRSkJpaG93QUNFOG1USndDQQ?oc=5",
+   "tag": "Carmignac Patrimoine",
    "categorie": "uc",
    "sentiment": "neutre"
   }
