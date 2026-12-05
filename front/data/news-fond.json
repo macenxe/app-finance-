@@ -1,6 +1,15 @@
 {
- "genere": "2026-12-05T14:13:31.130Z",
+ "genere": "2026-12-05T22:15:27.806Z",
  "globales": [
+  {
+   "titre": "AGENDA DU 7 AU 11 DECEMBRE: La Fed à l'honneur parmi un concert de banques centrales - ABC Bourse",
+   "source": "ABC Bourse",
+   "date": "Fri, 04 Dec 2026 16:37:03 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmFhQ1NSeVdkeUFrSlhMLXRLSnQyaFExWDhLV3o1UVBIdEhSdHJlMm9kYTR5bDFIOE14dXpRb3p4ZXZBMEhDMzhDam9CQVZMS0c1dnlHNEdKbGhKVks2X0EzNjd6RTNOYVBFRzZwN19IUmZsV1JlUXYwZDdSQ2p0cEFGZ2lGRHZCUWJPajhkMlFPVkJEWWV2bUw4V3dGdHNzbXNZcW5DRHpSQnYtZzVMVGlQU0FDM2xsVXBRZQ?oc=5",
+   "tag": "Inflation",
+   "categorie": "globale",
+   "sentiment": "neutre"
+  },
   {
    "titre": "Les créations d'emplois US chutent de 6 000 en novembre : quel impact pour la Fed ? - TradingView",
    "source": "TradingView",
@@ -67,9 +76,27 @@
  ],
  "produits": [
   {
+   "titre": "CAC 40, Airbus, Dassault Aviation, Bouygues, Vinci… les actions en Bourse au programme de Momentum - Capital.fr",
+   "source": "Capital.fr",
+   "date": "Sat, 05 Dec 2026 07:30:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOeVhTLXBvQzBZbzBscm1iVWxpUW9NWVdjalBEYlFnMmxuY1l3a1dpbF96WWlUVjJacVFGTmtUSFdxM2p1Mm1OcmpRZ2NOaTh1MWQ4UG1YMDZtVk1iRGJyZWtianFsLTNVcVljNHp6Q1FDYmZIdmNlR3g5X24xYjA2ZmFYQlFrRGJ0QUVUVS1CRGZ6SEZGZWk2UzlFS2paUkpKRW5uSGx0Rm1BQllFQlFFVFhLNzAyVE8tRlVqM1pfbDktRk5Ib3J1RGdBMlA5U1JBNm9yYWUyTWJYeUp0?oc=5",
+   "tag": "CAC 40",
+   "categorie": "produits",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse",
+   "source": "BFM Bourse",
+   "date": "Fri, 04 Dec 2026 20:04:18 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aTnc0Rjh1VDBYdE4taXhhQnBSV3BBZzd2UlhaMEVUWmJtQnBHYWlUMmpxWVB1Vm9YaWVxTnc3Qkg?oc=5",
+   "tag": "CAC 40",
+   "categorie": "produits",
+   "sentiment": "neutre"
+  },
+  {
    "titre": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris - Boursorama",
    "source": "Boursorama",
-   "date": "Sat, 05 Dec 2026 09:57:51 GMT",
+   "date": "Fri, 04 Dec 2026 08:00:00 GMT",
    "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
    "tag": "Capgemini",
    "categorie": "produits",
@@ -94,6 +121,15 @@
    "sentiment": "neutre"
   },
   {
+   "titre": "Le Cac 40 temporise après sa meilleure séance depuis un mois, le titre Stellantis lésé par une note d'UBS - Les Echos",
+   "source": "Les Echos",
+   "date": "Thu, 03 Dec 2026 08:13:54 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOelRxa1NkM3hNMHYwajVGZG9DNTNzRnl3YXlHM3Jva0NYc09DYnRPcmloSldMeG1jNU5nX3hGbUZHbUVoT1BYb0Vwa3c2M0tWOEdZMHRjaUhGcU9ZVndZSUNTcW04TGg5cVpjeWNwNm52dnpjTUZmUXFOQ2xCT0ZXU3l4cFJjUzVnZm1LSVQ2bUgwTmFkMFlLMERCcUU1U1VxZnA2Vk94LXZPUEEteTZVdmdBU0s1aXh5UEUyWWNnMWtQWGViM3VXb2hvT2QyQU1FdmVSWXd3Y0xhLWhOcXlwT1RmWjBzZDZZUWNfVVp1MGlnZzVCTXZpVWt0Rmp4UlphZ1UyMmVQdDJWUk1JNmc?oc=5",
+   "tag": "CAC 40",
+   "categorie": "produits",
+   "sentiment": "positive"
+  },
+  {
    "titre": "Renault, Stellantis, Tesla, Nvidia, Uber… En Bourse, «qui seront les gagnants des mobilités du futur, en quête de rentabilité - Capital.fr",
    "source": "Capital.fr",
    "date": "Mon, 30 Nov 2026 18:00:00 GMT",
@@ -105,11 +141,29 @@
  ],
  "eco": [
   {
-   "titre": "Le Kremlin veut une clarification de l'Europe avant toute discussion sur l'Ukraine - Zonebourse Suisse",
-   "source": "Zonebourse Suisse",
-   "date": "Sat, 05 Dec 2026 13:41:12 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZUVDQVpXTVNRQmtlRFd4SG1oNVZtNEExX1VlUC1xcXdHUkJseXJxN3BPU0dzWHpkdms4WDFVM2VEVkVDRFFYV2VzV2NhUHgtUnM4NDI4dnR1WlFEVnNBRllDMXhSOUliOW9EaXR5ZGdzSnNpa3liRENZS1pVWElPMHVPT2ptNnQzTmZncnV2eGNHWXUzanp6cHFVbE8ydG15dnU0S2NTcUNjT052c1Q2UHRiZndlWGFob0twZ2h1OWFONUhpNFB5aEhmU3daOHhzNVpmNW1GaWp5dw?oc=5",
+   "titre": "Le gouvernement britannique choisit Quantinuum pour faire progresser l’informatique quantique tolérante aux fautes - Zonebourse",
+   "source": "Zonebourse",
+   "date": "Sat, 05 Dec 2026 21:20:28 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOblpjZWNfTHdWdGJGTFNUUHpJaGM0Rmw2djh0bC1uYXVKNjFhQ1U5YkVHVUtsUmdRMjYtelVReWJjVTR0NFgyVHk2NnZ4eVh1WldIbGdxd1hWRlg2RXBIa2tZbkNkcGZiV3lqTkU1c0tkbEhNN2h3Q1pQZko4bXZPVThhLVRVVTByelVKaFFBSlhOZUxORHpkSW51VS1QdUNWNDBjbldDc2V6aVdFT05HMHJfcWdIMU5idmxyY2NucExUdFdSZkZLTHB1RHBVRlZIMkFTckhzenh0TDhkdjdvSVUtSlZGMzRaeVoxVy1aWEhVQQ?oc=5",
    "tag": "bourse",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
+  {
+   "titre": "Marie Pierrat (Fédération du Courtage en Crédit) : FDC, les acteurs de l'intermédiation bancaire - 05/12",
+   "source": "BFM Économie",
+   "date": "Sat, 05 Dec 2026 15:59:14 GMT",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/l-hebdo-des-pme/video-marie-pierrat-federation-du-courtage-en-credit-fdc-les-acteurs-de-l-intermediation-bancaire-05-12_VN-202612050328.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Le gouverneur de la banque centrale des Philippines estime que les anticipations d’inflation sont mieux ancrées - Zonebourse",
+   "source": "Zonebourse",
+   "date": "Sat, 05 Dec 2026 09:01:12 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaEtGU2N0LWdMU2ZlYWdjQ2pOMkRYQk0xQkFpNjQyME5lY2Z3V3FFb3dKYkplQ1FmZDNSY1Y5MWY0M3pkbkVONU9YTEdDbGVVa2VTU0F4NzlaWlA0MUZzbGt2dWdDYnJ3QkxVU3hfbkVRcXBqNEJMOFBDWjJUekhfZVVmQzctcXVLMnpqcXlidlpWeFdqeE5ncEFWazd2RVZmbnkyM2tyTWhVaDlzR3BCV1ZCbUdlNk44VkNxSk43T1FNTE1UMWh6aE9mQjNYVWVpQVd3dS16MXF5Z2thcWVtTGN4TGMxTktFM0ZBMlVoZ0s?oc=5",
+   "tag": "inflation zone euro",
    "categorie": "eco",
    "sentiment": "neutre"
   },
@@ -123,37 +177,19 @@
    "sentiment": "positive"
   },
   {
+   "titre": "Philippine central bank governor says inflation expectations better anchored - TradingView",
+   "source": "TradingView",
+   "date": "Sat, 05 Dec 2026 08:50:47 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSmFSYWtEdDMxNVRTeUFnbUNsR0t3cWhiOE05UFppazZRcVhBNm9FcUNJTUdVT0d4YTRIcnVkVWs0WVhCZ0hSdnIzZy11OFhzN0xJdFJ0cXg5ejlmVm45WEw2TUs2U2xJd0pOUEo1dXlGU1VIRU5lN3hqRHlhcEhoWFhZM1JPX2pRdUJmWTFwdEJjakRXaGJkaDU0TWdSMDM2c0FWZmZwZndwakpueTBlY2h1endhcEsycnNjQXRic3VxU29aMXlQc0xLa3JjbU1kN3lTdmVwV2Fra2UtNGc?oc=5",
+   "tag": "inflation zone euro",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
    "titre": "Les enfants allemands vont recevoir 10 euros par mois et les adultes vont placer une partie de leur salaire sur les marchés: le pays opte pour la capitalisation pour sauver son système de retraites",
    "source": "BFM Économie",
    "date": "Sat, 05 Dec 2026 08:08:12 GMT",
    "lien": "https://www.bfmtv.com/economie/international/les-enfants-allemands-vont-recevoir-10-euros-par-mois-et-les-adultes-vont-placer-une-partie-de-leur-salaire-sur-les-marches-le-pays-opte-pour-la-capitalisation-pour-sauver-son-systeme-de-retraites_AN-202612050180.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Le Financial Times en fait l'un de ses articles les plus lus, Bloomberg multiplie les sujets: comment \"l'effet Lisnard\" en France intrigue et fascine la presse étrangère et les marchés",
-   "source": "BFM Économie",
-   "date": "Sat, 05 Dec 2026 05:59:00 GMT",
-   "lien": "https://www.bfmtv.com/economie/le-financial-times-en-fait-l-un-de-ses-articles-les-plus-lus-bloomberg-multiplie-les-sujets-comment-l-effet-lisnard-en-france-intrigue-et-fascine-la-presse-etrangere-et-les-marches_AV-202612050067.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Livret A, LEP, PEL... Vers une hausse des taux de l'épargne réglementée en 2027",
-   "source": "BFM Économie",
-   "date": "Sat, 05 Dec 2026 05:32:21 GMT",
-   "lien": "https://www.bfmtv.com/economie/video-livret-a-lep-pel-vers-une-hausse-des-taux-de-l-epargne-reglementee-en-2027_VN-202612050118.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "Les marchés : indices, pourquoi tant de volatilité ? – 04/12",
-   "source": "BFM Économie",
-   "date": "Fri, 04 Dec 2026 21:50:40 GMT",
-   "lien": "https://www.bfmtv.com/economie/replay-emissions/c-est-votre-argent/les-marches-indices-pourquoi-tant-de-volatilite-04-12_EN-202612040861.html",
    "tag": "BFM Économie",
    "categorie": "eco",
    "sentiment": "neutre"
@@ -166,42 +202,6 @@
    "tag": "ABC Bourse",
    "categorie": "eco",
    "sentiment": "neutre"
-  },
-  {
-   "titre": "Les perspectives concernant les taux d'intérêt de la Fed devraient mettre à l'épreuve la fragile reprise des actions américaines - TradingView",
-   "source": "TradingView",
-   "date": "Fri, 04 Dec 2026 21:14:19 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBTODU0ejU5U2ZkQ2RMc1Nnd1hwdGFqWks1X1AwUGVfYTVqRWkzdzB4Q1JuaXVmUVBEUGpuYXJmWmloQlhUOVBxb2xuTFFMbGlLd3o5RDZQdFVYVWktbG1Ba3BGU0lNT2xBdm1BTFE5dm5GdmdjbnZZ?oc=5",
-   "tag": "Fed taux",
-   "categorie": "eco",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "Trump estime que la Fed doit changer sa façon de penser - Boursorama",
-   "source": "Boursorama",
-   "date": "Fri, 04 Dec 2026 20:28:07 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRlZlM1ZYMkJDVHFac0VrVElOWldnYUFreEFvamlUbnlrTUJmZWVIZXRhZmdzOFJ3RWNLNXNacTlmY1BHTDhNajd2aDZxdU81WjRIQ1d5OHd1STVGT1E4SjZwR1I2RzFQc2YzOGRxNTE2ZzlmalNjQVFKR0d6WURJOEU0YXdCZC1IR2lhbzFQNUtaQklaSmxvZXNqYjF2M0F2SnhxVGxWR2ZfVnVVMXZwNl9JQXI1SF9Tak1HazRtSTlGSkJwTU5zSlZPbkJGd9IB0wFBVV95cUxPTGJ2ejYtRDFKcFRlUFZwaVhvSWwzdndoX0RCVVZJRE5vRUk1VmVzUGVCUUVYMUgzOENNZjdxWmdOY0g0VjZPQ3JZRC1RQ21pTnhXZVdXUGdSRXNSclJHMVJjMzhTSDhaSEdQSWwxLUJkWWlMcW9ZanFuOHJWZ1VLWGFYUWVfV0lHemtNN05vYzNWUmREZ2EwZlhUd2xyZDRyTVU3ZjlRUWxzMFphRjVyTEJDOTdDUXdEc0F5dXNocTJDQi1EUWtQVjBIcFB2N1o3ZXBV?oc=5",
-   "tag": "Fed taux",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Emploi américain : pourquoi un chiffre négatif ne devrait pas inquiéter la Fed - Boursorama",
-   "source": "Boursorama",
-   "date": "Fri, 04 Dec 2026 17:33:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNY2MyMXJmcHQyY3pNMXcwaUkydEJ4SFNZRnREWmhfelozVmFqZUxSSlpOdWhNN0x0VjJaVjM2SmZTN1FCeGlYYzluckl0akhTTTNyQ2NxbGJDX0JNWlBNMnhUeWRwblpsRXhjWkcza0hWa3FKaWV1eFJXOTFSM0d2QjIxeFk0cmE0QlNlZWNvczRMamFlUXQ5T2JPdG1MMjBWcGNEcU52WEFxMHY0YS0yeEdfMGRJVFd3elNfS1ZIYXpXbEFxTzFYUGlvSjBRVURmN25mMDk5TG9hQ2ZXUHpjZm1vc2tnZ05MaWlXcng2Y9IB7wFBVV95cUxNY2MyMXJmcHQyY3pNMXcwaUkydEJ4SFNZRnREWmhfelozVmFqZUxSSlpOdWhNN0x0VjJaVjM2SmZTN1FCeGlYYzluckl0akhTTTNyQ2NxbGJDX0JNWlBNMnhUeWRwblpsRXhjWkcza0hWa3FKaWV1eFJXOTFSM0d2QjIxeFk0cmE0QlNlZWNvczRMamFlUXQ5T2JPdG1MMjBWcGNEcU52WEFxMHY0YS0yeEdfMGRJVFd3elNfS1ZIYXpXbEFxTzFYUGlvSjBRVURmN25mMDk5TG9hQ2ZXUHpjZm1vc2tnZ05MaWlXcng2Yw?oc=5",
-   "tag": "Fed taux",
-   "categorie": "eco",
-   "sentiment": "negative"
-  },
-  {
-   "titre": "US economy loses 6,000 jobs in November ahead of Fed rate decision - TradingView",
-   "source": "TradingView",
-   "date": "Fri, 04 Dec 2026 17:18:57 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVFZSekdKUy1yY2dlR2VnOXpDVWNLR0VOMEdma010Y2E3NHkxQ1hlWFA2MnRpUTNFVHNLdFc5NW96eW1UNTE3OWE5VlVqbWlUOWNudEFQU09hdFNfVS1PQmx1Vkl6bEZxR0lzM3IyZy1YSmVyeGxveGhtVS1PZFpPT0VvRllhOGloZWlMQzg1UlYyRHdnampOaDI0c09EdUtZQlZlZ041WTdqUzJCbm5ITmJlWG1Eeks0QjlVdGJ1blBSdXFSZ0JPQw?oc=5",
-   "tag": "Fed taux",
-   "categorie": "eco",
-   "sentiment": "negative"
   },
   {
    "titre": "L'Europe achève sur une note mitigée une séance bien remplie",
@@ -220,15 +220,6 @@
    "tag": "ABC Bourse",
    "categorie": "eco",
    "sentiment": "negative"
-  },
-  {
-   "titre": "AGENDA DU 7 AU 11 DECEMBRE: La Fed à l'honneur parmi un concert de banques centrales - ABC Bourse",
-   "source": "ABC Bourse",
-   "date": "Fri, 04 Dec 2026 16:37:03 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmFhQ1NSeVdkeUFrSlhMLXRLSnQyaFExWDhLV3o1UVBIdEhSdHJlMm9kYTR5bDFIOE14dXpRb3p4ZXZBMEhDMzhDam9CQVZMS0c1dnlHNEdKbGhKVks2X0EzNjd6RTNOYVBFRzZwN19IUmZsV1JlUXYwZDdSQ2p0cEFGZ2lGRHZCUWJPajhkMlFPVkJEWWV2bUw4V3dGdHNzbXNZcW5DRHpSQnYtZzVMVGlQU0FDM2xsVXBRZQ?oc=5",
-   "tag": "Fed taux",
-   "categorie": "eco",
-   "sentiment": "neutre"
   },
   {
    "titre": "AGENDA DU 7 AU 11 DECEMBRE: La Fed à l'honneur parmi un concert de banques centrales",
@@ -315,15 +306,6 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "Ce 28 novembre où Magellan a trouvé un passage secret - Le Nouvel Obs",
-   "source": "Le Nouvel Obs",
-   "date": "Sat, 28 Nov 2026 07:57:29 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYU0ySTFheEZCZGp3anNPazEwanpqTk13ME10M3RSNjB4OUdVVHFSQldKb1RLdUdsTnpCdmVvQU5sU0ExT3RzOHRBcmtic2JOa3ZRdnBENGE0a3pMdTJSX2RpQ19wVy1WcGtQWUxKYUlySzVSSW9jV1NJdjU1Sm40M1dTLXBZN1E5Y2tjaE9lbS1DT1dkNlVlRXRPWGU0VU9VelNYMlo4aEszV296MUZxcEhB?oc=5",
-   "tag": "Magellan",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
-  {
    "titre": "Fonds DNCA Invest SRI Europe Growth - Banque Populaire",
    "source": "Banque Populaire",
    "date": "Sat, 21 Nov 2026 08:17:03 GMT",
@@ -340,6 +322,15 @@
    "tag": "Magellan",
    "categorie": "uc",
    "sentiment": "negative"
+  },
+  {
+   "titre": "« Magellan », une lecture interprétée par la comédienne Odile Frédeval, à la Véndéthèque de La Châtaigneraie - maville.com",
+   "source": "maville.com",
+   "date": "Mon, 16 Nov 2026 16:02:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOR1BWdi1fRndTYVB6MldZV2RHeW5JOVdlYVF4dkpjVmJOelZxZ0ZTV1FiSU4yengyZzN1V2dLMlgxWEhSeGd1ZHFzVnYxZ2JOeDdPNllkdmtjMkdnQTV5Nm1BcWZ6ck5IenlZTkNZdEs2UWtnSGZRMkRqMXdMVnJHbGw1M29jTkE5aWpvWUk3dTEwQzk0aTlFOHprUHA4YXY5R29jUVY2Y3otRVJCbE55NkxKT0ZTU0hOVFY2RVRKbWNrR0dYNGc5NnloNHpOYWhQTE1ndThzNWtmX1RZanI4bllxdkpWY0RuVmNMTFhyd1hzMGtMYUJBUHRQU3F4ZF9XckRyMg?oc=5",
+   "tag": "Magellan",
+   "categorie": "uc",
+   "sentiment": "neutre"
   },
   {
    "titre": "« Magellan », une lecture interprétée par la comédienne Odile Frédeval, à la Véndéthèque de La Châtaigneraie - Ouest-France",
@@ -425,7 +416,7 @@
   {
    "titre": "Fonds DNCA Invest SRI Norden Europe - Banque Populaire",
    "source": "Banque Populaire",
-   "date": "Wed, 12 Jan 2022 16:36:39 GMT",
+   "date": "Wed, 12 Jan 2022 08:00:00 GMT",
    "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUXl0NjdwQl9jcU1lQ1ZRRElGUGFwVFVrYnhoVG0xYXV3MlNZeTlTQmtCdEFqYkVfcWdOdFJJbTFWd3VKbVdoZmF0NjJsZkdrQlJRT0xGQmVwZmtId2ozZXQyNnlFOXpuM2lHWmFZN3RxQ21pem9ySnFVVVJFdHJKY01ZcURYZGhGYkxJ?oc=5",
    "tag": "DNCA Invest SRI Norden Europe",
    "categorie": "uc",
