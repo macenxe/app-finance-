@@ -1,6 +1,118 @@
 {
  "evenements": [
   {
+   "date": "2026-12-05",
+   "isin": "FR0007076930",
+   "fonds": "Centifolia",
+   "type": "risque",
+   "titre": "Risque Morningstar modifié sur Centifolia : 3/5 → 4/5",
+   "detail": "Note de risque Morningstar (3 ans) passée de 3/5 à 4/5."
+  },
+  {
+   "date": "2026-12-05",
+   "isin": "FR0000295230",
+   "fonds": "Comgest Renaissance Europe C",
+   "type": "risque",
+   "titre": "Risque Morningstar modifié sur Comgest Renaissance Europe C : 4/5 → 3/5",
+   "detail": "Note de risque Morningstar (3 ans) passée de 4/5 à 3/5."
+  },
+  {
+   "date": "2026-12-05",
+   "isin": "FR0010564229",
+   "fonds": "Conservateur Actions Monde C",
+   "type": "note",
+   "titre": "Note Morningstar modifiée sur Conservateur Actions Monde C : 5/5 → 4/5",
+   "detail": "Note Morningstar (3 ans) passée de 5/5 à 4/5."
+  },
+  {
+   "date": "2026-12-05",
+   "isin": "LU1490785091",
+   "fonds": "DNCA Invest SRI Norden Europe",
+   "type": "note",
+   "titre": "Note Morningstar modifiée sur DNCA Invest SRI Norden Europe : 2/5 → 1/5",
+   "detail": "Note Morningstar (3 ans) passée de 2/5 à 1/5."
+  },
+  {
+   "date": "2026-12-05",
+   "isin": "LU1490785091",
+   "fonds": "DNCA Invest SRI Norden Europe",
+   "type": "risque",
+   "titre": "Risque Morningstar modifié sur DNCA Invest SRI Norden Europe : 4/5 → 3/5",
+   "detail": "Note de risque Morningstar (3 ans) passée de 4/5 à 3/5."
+  },
+  {
+   "date": "2026-12-05",
+   "isin": "LU1819480192",
+   "fonds": "Echiquier Artificial Intelligence B",
+   "type": "risque",
+   "titre": "Risque Morningstar modifié sur Echiquier Artificial Intelligence B : 4/5 → 3/5",
+   "detail": "Note de risque Morningstar (3 ans) passée de 4/5 à 3/5."
+  },
+  {
+   "date": "2026-12-05",
+   "isin": "FR0000978439",
+   "fonds": "Palatine France Small Cap",
+   "type": "note",
+   "titre": "Note Morningstar modifiée sur Palatine France Small Cap : 3/5 → 2/5",
+   "detail": "Note Morningstar (3 ans) passée de 3/5 à 2/5."
+  },
+  {
+   "date": "2026-12-05",
+   "isin": "FR0010649079",
+   "fonds": "Palatine Planète",
+   "type": "note",
+   "titre": "Note Morningstar modifiée sur Palatine Planète : 3/5 → 2/5",
+   "detail": "Note Morningstar (3 ans) passée de 3/5 à 2/5."
+  },
+  {
+   "date": "2026-12-05",
+   "isin": "LU0366534344",
+   "fonds": "Pictet - Nutrition",
+   "type": "note",
+   "titre": "Note Morningstar modifiée sur Pictet - Nutrition : 3/5 → 2/5",
+   "detail": "Note Morningstar (3 ans) passée de 3/5 à 2/5."
+  },
+  {
+   "date": "2026-12-05",
+   "isin": "FR0010564328",
+   "fonds": "Conservateur Obligations Moyen Terme",
+   "type": "note",
+   "titre": "Note Morningstar modifiée sur Conservateur Obligations Moyen Terme : 2/5 → 1/5",
+   "detail": "Note Morningstar (3 ans) passée de 2/5 à 1/5."
+  },
+  {
+   "date": "2026-12-05",
+   "isin": "FR0007439666",
+   "fonds": "Congrégation Investissement",
+   "type": "risque",
+   "titre": "Risque Morningstar modifié sur Congrégation Investissement : 3/5 → 4/5",
+   "detail": "Note de risque Morningstar (3 ans) passée de 3/5 à 4/5."
+  },
+  {
+   "date": "2026-12-05",
+   "isin": "FR0010871830",
+   "fonds": "Moneta Long Short",
+   "type": "note",
+   "titre": "Note Morningstar modifiée sur Moneta Long Short : 5/5 → 4/5",
+   "detail": "Note Morningstar (3 ans) passée de 5/5 à 4/5."
+  },
+  {
+   "date": "2026-12-05",
+   "isin": "LU0255976994",
+   "fonds": "Pictet - Asian Equities Ex Japan",
+   "type": "note",
+   "titre": "Note Morningstar modifiée sur Pictet - Asian Equities Ex Japan : 3/5 → 2/5",
+   "detail": "Note Morningstar (3 ans) passée de 3/5 à 2/5."
+  },
+  {
+   "date": "2026-12-05",
+   "isin": "FR0010721407",
+   "fonds": "Amundi Impact Euro Credit Short Term Green Bond",
+   "type": "risque",
+   "titre": "Risque Morningstar modifié sur Amundi Impact Euro Credit Short Term Green Bond : 3/5 → 4/5",
+   "detail": "Note de risque Morningstar (3 ans) passée de 3/5 à 4/5."
+  },
+  {
    "date": "2026-11-14",
    "isin": "IE000S1JLOI7",
    "fonds": "Lazard Japanese Strategic Equity",
