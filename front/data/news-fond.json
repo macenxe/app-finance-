@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-06T14:18:44.711Z",
+ "genere": "2026-12-06T22:20:21.696Z",
  "globales": [
   {
    "titre": "AGENDA DU 7 AU 11 DECEMBRE: La Fed à l'honneur parmi un concert de banques centrales - ABC Bourse",
@@ -38,15 +38,6 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "Cac 40 : En attendant l'emploi américain, le CAC 40 grappille du terrain - BFM Bourse",
-   "source": "BFM Bourse",
-   "date": "Thu, 03 Dec 2026 18:58:06 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaUdKX1BOOXJrRnJZYi0tTWh2a1FWeUNER18xU3h4Q3BMbXVGMHY1Y1k3dkZseW9xWGdxVVZtaWZneE4yelVzbnZrUFZlRm1aVWhiMjZYVDJkOVFPT1ZUZDB0ZVpFMnFxaENBcTJlWlJDS0VteGZ2WWd6NmM2T1E4cDN1ODVUc1VXblpZSHB6YUxnREJKSjVIOVJiWC1vc2lYbWp4cnU2bC1QcnUwdVZ6d1lYM1FJUC1oZTlMbVRQVHhOUGp0WjNYVEg2dHNBSHl5SzRldGpURQ?oc=5",
-   "tag": "Marchés",
-   "categorie": "globale",
-   "sentiment": "neutre"
-  },
-  {
    "titre": "La roupie termine une séance volatile quasiment inchangée, tous les regards tournés vers la décision de la Banque de réserve de l’Inde - Zonebourse",
    "source": "Zonebourse",
    "date": "Thu, 03 Dec 2026 02:35:28 GMT",
@@ -63,24 +54,42 @@
    "tag": "Marchés",
    "categorie": "globale",
    "sentiment": "neutre"
+  },
+  {
+   "titre": "CAC 40 : la Bourse hésite après le sursis sur la note de la France, le taux à 10 ans à surveiller - Capital.fr",
+   "source": "Capital.fr",
+   "date": "Mon, 30 Nov 2026 10:01:57 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcXNydXZDeUcteXdNaUpnN3VkbXlqQkNDazl2YTNKY3V2SDNFWmN5ejV0UHhmckxvTnE4dDlrRnd4UWc5LTBwRlNMTlMzdXdPU2hZaFpmb1IzazRLTERyUnlfSFNlLTRIMnJrLWRpbHhFXzhWS0h3MzkybmdhMW5SWWlTMEptZDR1c0NWclZVTmo0VXJ4Yk1aQzRTT0p4VHVVX0hLb3ZDWUxRZ09TUHduSGZMcHJVQ3FNMlI0Z1A0RWU5OXhKZ1BtWFNnVVVGeGwwLUZ5a2lhcG5DR20yZFE?oc=5",
+   "tag": "Marchés",
+   "categorie": "globale",
+   "sentiment": "neutre"
   }
  ],
  "produits": [
-  {
-   "titre": "STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris - Boursorama",
-   "source": "Boursorama",
-   "date": "Fri, 04 Dec 2026 17:20:42 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NR0Rfci13d0ZjSVNlQXVlSU5WdG9HZTJmNTRzZ1BhWXhiQzlKa1diY25Ebi1KS0ZiN0NLWENYOTRFOUtLRjVvWmRsdk1NUS0zblRQeg?oc=5",
-   "tag": "Stellantis",
-   "categorie": "produits",
-   "sentiment": "neutre"
-  },
   {
    "titre": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris - Boursorama",
    "source": "Boursorama",
    "date": "Fri, 04 Dec 2026 17:20:36 GMT",
    "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
    "tag": "Capgemini",
+   "categorie": "produits",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris - Boursorama",
+   "source": "Boursorama",
+   "date": "Fri, 04 Dec 2026 08:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NR0Rfci13d0ZjSVNlQXVlSU5WdG9HZTJmNTRzZ1BhWXhiQzlKa1diY25Ebi1KS0ZiN0NLWENYOTRFOUtLRjVvWmRsdk1NUS0zblRQeg?oc=5",
+   "tag": "Stellantis",
+   "categorie": "produits",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Le bitcoin a connu un gros trou d'air, Stellantis a encore chuté, le Cac 40 a résisté, ce qu'il faut retenir de ce jeudi en Bourse - Les Echos",
+   "source": "Les Echos",
+   "date": "Thu, 03 Dec 2026 16:44:46 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOYWNQMmg2czZURWZGZ2ZjVmxvUFVhV19FYUpseDVFSFZQX2JXRFozNktGakhnYU91UVUzYXVmajZ5T2JMRFY0alVyZ0V0bzdBWmVDaFFkSVRIQWZjdHhPYklqRmtsRXFpZTVWRWZOaklDX2F6THJ3d0VpYWJYUWowUXlrZTlyNlV6NUplT3cxc3VzdEhlZXNVc2VNWjdUX09RSVFQYzdlX2dWSEdvWTRXU0F6Q3dnb2Z2TlQ4elBQWElBTEV0ZUVpLWlMYXRkelJkdGI2cVZ4MHdGTTdjTkhEWlhMcy1NNWtjOVJYN1VpN0VqQlBwUHN6akZEMjUxQTRuOTh5TS1DQW85dnY4UW8xRjhlVzJ5bFRLX3hNdGxTWHFoQQ?oc=5",
+   "tag": "Stellantis",
    "categorie": "produits",
    "sentiment": "neutre"
   },
@@ -92,6 +101,15 @@
    "tag": "Stellantis",
    "categorie": "produits",
    "sentiment": "neutre"
+  },
+  {
+   "titre": "Chute du bitcoin sur des craintes de piratage liées à l'IA : « Le risque immédiat relève peut-être davantage de la psychologie des investisseurs que d'une percée technologique imminente - Les Echos",
+   "source": "Les Echos",
+   "date": "Thu, 03 Dec 2026 13:52:06 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQaHlPOWVSQWk3NXFxZXY4aDQ5anRQN21RZS1yeFlFLTV4VzU4TUJWbndpRGRtYUVOeTUzS3ltUFY1eGx3SFQzWlRaVGFJWHdCellkR0hqeEdfOTg3dzd6OU1aSWsweGpZSkowcVRUSm96YWlJaTB6RUdDLXgtR004WHJybFlacTRCZUp6QU4weEJ5dXVTendPQlBBcVdubEhhRVZtT05FRjFvbDFLSENfemVSSjJabnZfbmZoT0c4Ynl1clU1bVV6V3JNR01GN0FHeE5RWFhyX0FzVmFQZGRsVDFVY1JRTTJBS3ZKeFphamVZWkRkQ2VaZWdLVXpSYy0tQTBwVjJwTDFtU1d4SjYyWHFYMjFFWWF3emRWOHlvdWVGZHludVRsM3JCc3Q2eHNWVVk5RmM3LW92OTRRd0hHeURwdE9laVUwaDlJS1ZKVXFIb056Rml5ZUphMEwxdHBRQlN5ODVnZlFldw?oc=5",
+   "tag": "CAC 40",
+   "categorie": "produits",
+   "sentiment": "negative"
   },
   {
    "titre": "Le bitcoin chute sur fond de craintes liées à l'IA et à la sécurité des cryptomonnaies, le Cac 40 grappille encore quelques fractions - Les Echos",
@@ -110,33 +128,60 @@
    "tag": "CAC 40",
    "categorie": "produits",
    "sentiment": "positive"
-  },
-  {
-   "titre": "Renault, Stellantis, Tesla, Nvidia, Uber… En Bourse, «qui seront les gagnants des mobilités du futur, en quête de rentabilité - Capital.fr",
-   "source": "Capital.fr",
-   "date": "Mon, 30 Nov 2026 18:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOaGY5Znlnbzl1SzJDQzJjcVdEY0VSdjh6SFNMa1k4MUNQbmlwOV9Fc1VIdS1rS0swbzRlLVB4WEI5X1FvaE9EWmYzWV9YTUtRX1FNZGVtMFFQblJvR1BIeWJ2eV9HNW0yUE9UN01taDhiWF80ODFiX1dIX1d1UTRuM3RhM1VYeThUbHAwSlR3N0Y3Q290RWNZQlBWOTQtNUU4R1Y0ZTFnY3VwQUZScUdnYW5MZjU2WTFlTlpKMHV5YmxXbEpITjgweThDaEZJZlJlNHNtdjgwamluN0lqai02ZndIWm1TRlloZ0NoNHE0bkVOaVVhWm1ySGg3MU4?oc=5",
-   "tag": "Stellantis",
-   "categorie": "produits",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "CAC 40 : la Bourse hésite après le sursis sur la note de la France, le taux à 10 ans à surveiller - Capital.fr",
-   "source": "Capital.fr",
-   "date": "Mon, 30 Nov 2026 10:01:57 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcXNydXZDeUcteXdNaUpnN3VkbXlqQkNDazl2YTNKY3V2SDNFWmN5ejV0UHhmckxvTnE4dDlrRnd4UWc5LTBwRlNMTlMzdXdPU2hZaFpmb1IzazRLTERyUnlfSFNlLTRIMnJrLWRpbHhFXzhWS0h3MzkybmdhMW5SWWlTMEptZDR1c0NWclZVTmo0VXJ4Yk1aQzRTT0p4VHVVX0hLb3ZDWUxRZ09TUHduSGZMcHJVQ3FNMlI0Z1A0RWU5OXhKZ1BtWFNnVVVGeGwwLUZ5a2lhcG5DR20yZFE?oc=5",
-   "tag": "CAC 40",
-   "categorie": "produits",
-   "sentiment": "neutre"
   }
  ],
  "eco": [
+  {
+   "titre": "La BCE devra probablement relever ses taux lors de sa prochaine réunion, estime Moulin - Zonebourse Suisse",
+   "source": "Zonebourse Suisse",
+   "date": "Sun, 06 Dec 2026 21:57:11 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPREZGSUJwUTZjUGtPRThaN281VWJDMWRLZ05lWWdGQlFzdlRaOUpZYVVFdUE3M19MeVFhZW80dHZXbkN3OUVhMTFJTU95Q3hvR3dkOVZ4c3R4T1ctQXVSOGo1SWFDWjh3QXJ5ZktkZGx1LTVHRkFPdzlmVVFKemhwQ1VCalhxRWpPSzdLSFVCMVR6Y2VhVzFvT1haWVNzUXRLQWNnQ3NZWEkzcWZhbFY4WDBUY0syRmFWUERlRlp6R3FIUWZUWEk3M1A4X01tczJxSWE1NklIOW40cm9UMGc?oc=5",
+   "tag": "bourse",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "BCE : une hausse des taux \"probablement nécessaire\" en décembre, estime le gouverneur de la Banque de France - TradingView",
+   "source": "TradingView",
+   "date": "Sun, 06 Dec 2026 20:15:26 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51X2RJWGNTS2pzdWIxSEVZMHAzbkJqZm5WcGlIVjNMaHU2cmwydG0yVnNzTGVoMHR1WTVnY3dvbzJGdDJiTWR1bFY1aDBhV21IUzBvejJuM0ZKZHVpczBxMnpR?oc=5",
+   "tag": "BCE taux",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
+  {
+   "titre": "Yaël Braun-Pivet veut un 49.3 qui protège vos pensions de l'inflation - Capital.fr",
+   "source": "Capital.fr",
+   "date": "Sun, 06 Dec 2026 15:58:25 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZENpTWcwYW9lcU1JSkR3b2t3MlhSZ1dtUUVoYW1GZUdjejFBeEpRYkFjcHFEV1NfR2Q3MDBPR1VIaGFzRURzWWgzQWtSY2xUQ1QtczV6cGh1YkJIbDRqWG9keUc4bVptUFo5Mk9kOXlTMTRHeEF6QVVDYUhsZVVxYV81VU1JMXQxeWlNRHZialRTWG9zS19xbERlTE1KZmdubjE3LWNBdFJTc000V0ZYYS1MMXo?oc=5",
+   "tag": "inflation zone euro",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Elle s’apprête à refroidir l’économie américaine contre l'avis de Donald Trump: face à une inflation proche de 4%, la Fed devrait relever une nouvelle fois ses taux",
+   "source": "BFM Économie",
+   "date": "Sun, 06 Dec 2026 15:58:16 GMT",
+   "lien": "https://www.bfmtv.com/economie/international/elle-s-apprete-a-refroidir-l-economie-americaine-contre-l-avis-de-donald-trump-face-a-une-inflation-proche-de-4-la-fed-devrait-relever-une-nouvelle-fois-ses-taux_AV-202612060315.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "La Fed a les cartes en main pour relancer un cycle de hausse de taux - L'Agefi",
+   "source": "L'Agefi",
+   "date": "Sun, 06 Dec 2026 15:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2lCWmhpN1FZUXdtbjhIbFlOZVpmUkpIc1dzZkpCVGtKMmZBaXJVUGxSM2J2eGxxRy01eVdzclZuS2JlcXMyN3VnQVRRSGU4RWdGbWg3d2ZZZHp4Y3czVkZPOGtBNWZGOVFfWm82azgxRURNbVZ0T1h5UkthU29xVEpKVm5Dd20tMWZMZExZbDBZUXpxNWY4RkoyNkV0S1B4UExuNkxESmFhanR3ZUFDWA?oc=5",
+   "tag": "Fed taux",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
   {
    "titre": "La semaine à venir à Wall Street-Les perspectives concernant les taux d'intérêt de la Fed devraient mettre à l - Boursorama",
    "source": "Boursorama",
    "date": "Sun, 06 Dec 2026 14:01:01 GMT",
    "lien": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPWHZ2b2RzYnNhUkZ2QkhaOUFrQTVtTEVTbzlodGtzZzFXd0lrZVNrejFyRG4yUng2Vm5kX3ZpcWZZWVdoU0NDOFJWX1lwOWFzZmxSNDFKek1rYWJrbDJRU3BsX2FfQ29UVFVRRDhQTGhLdWpLOE1nOW54bDhXTnRSMnhuX1hnNWh1ZmdlMXZ5dklhZkpvMzVraXdLaEROV1p6dlFQR1BmLU9SNzBkdnp4a25xVE9GQlMyRzFlRF8xOWlTNkxnY3dKbi02RHowUVVLYzNLbWo2SWlIZFZDVWpmTngtank0ZF9jRXlLb3lKWGFsYTRTVlQ5aUwtUFY1VEVLM2luZkptT21GZEszOGhkbFNtX1RlS2F4eEhqbjFFTkhUaXpUNk02T0gzbF9IUV9BVm5uSi14NUk0T2dTTHFwN0lBaXg1ZW9Dc1d4aFdnX1BMQnQ2bEs2cWhLQdIB4AJBVV95cUxONGpkSklSUzFaMjdCOXdIR2o2bVBlRld3Q29COEtTX2JnSlBDQkZmLUJhUWVqM19PU2JHdU9DWWt5aWdtcWs1NkNuUEVTclNvRmxFSGk5VVlkZFA4SUpVMXNmdHA2T283Zk4tYTJhRFVBeFNnQmhHWGU4QmtQUjd4ZGJSS2pZQjU1d0NrMGRROG1vMk5YcVZNUjk1bGlxYnQtak9KVkdZeW84MmVYN2p2UWRpS1ZRYTIxdF9hNm9WTHZMNGtkcC1xQW9GSnFZVWZTaXpBQlU1VmhnRE5PSDZIVDNZZ0FpT3EzY0xaZENadUh4dDJJa1gzOVVIWUtEZGNuYVN5cWhOR0lKcjdXNGxEN3Q2WW5tWFBLdm15X3QzLU12MWg4alNXUXRUcW5nTUhtWFoySjctNU43OUhwZ1JTdndNaDVPUElXaXFWaGlMbTlrcGFQYURod1FtcVlKV3F6?oc=5",
-   "tag": "bourse",
+   "tag": "Fed taux",
    "categorie": "eco",
    "sentiment": "neutre"
   },
@@ -168,7 +213,7 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "Marie Pierrat (Fédération du Courtage en Crédit) : FDC, les acteurs de l'intermédiation bancaire - 05/12",
+   "titre": "Marie Pierrat (Fédération du Courtage en Crédit) : FCC, les acteurs de l'intermédiation bancaire - 05/12",
    "source": "BFM Économie",
    "date": "Sat, 05 Dec 2026 15:59:14 GMT",
    "lien": "https://www.bfmtv.com/economie/replay-emissions/l-hebdo-des-pme/video-marie-pierrat-federation-du-courtage-en-credit-fdc-les-acteurs-de-l-intermediation-bancaire-05-12_VN-202612050328.html",
@@ -297,20 +342,20 @@
    "sentiment": "neutre"
   },
   {
+   "titre": "Point sur... Echiquier Artificial Intelligence - Février 2023 - La Financière de l'Echiquier",
+   "source": "La Financière de l'Echiquier",
+   "date": "Thu, 16 Feb 2023 08:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeVJUYW9PYjBMeFk0VTkteDV0dEU3Z2Q4WS1TMDBWQXpuRktiZmdsQk12ZHprejdKamlGTlMzZjd5RWlEbmE4TktqRm5XVEdnRVdQc2wtRUdWRjJMMTFBeDgyUEs0Q2hUa2pLRXJJRFpFN3R6Q28xSDhISEUxX19WVndPX3FFcUNzWDZ5aGlIZWlSbmc?oc=5",
+   "tag": "Echiquier Artificial Intelligence",
+   "categorie": "uc",
+   "sentiment": "neutre"
+  },
+  {
    "titre": "Carmignac Patrimoine FR0010135103, fonds patrimonial diversifié - MACSF",
    "source": "MACSF",
    "date": "Fri, 17 Jun 2022 01:42:12 GMT",
    "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRW9ZNld4a3I5Tk0wcm5JY05SUDdqSi1VeDBLWFptNzJoR3ktNWxzZ3FUYWVjQW1JMlBkdUVBRkdDUTRKaXZ5Z2dhVXFBc3hzck9KVzBUUElyX1V0QzVPRDZwRjdLMVNKZU8ta2JzLWFaN3pXSWNIeXQ1NFhpR01qdHRSSFU1S3dmRmZJRDdkM2d1cnJZc3V5UUNkZ0hJUk9LV0FYNHBJSnZVbi1TaWVjUm9Gc2NwX3Job25HenF2OXlTLWQ4Y1BnVThVVmREOTRUclFaQlpNN0hTRzRTZVE?oc=5",
    "tag": "Carmignac Patrimoine",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Fonds CPR Global Silver Age - Banque Populaire",
-   "source": "Banque Populaire",
-   "date": "Sat, 12 Feb 2022 09:15:29 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQXy01M0NVUTVPaVF3NFFraC1OazB2VUVlU3Y1TUhGWm1nc1E2RGdYdy1yaTBRdHVISVowVGFBZkpFY2RIZk0tREZYVnk1djIwOVRsU21sUk1ZX2NvOGhvS2tkeFBOZERPOUJ6VnB1elplQnRweU5LQkpBTHprTXAzOW8zNlYxYVd6VDQ5QWloUFg1WGFJOVkzTEQ4ZUM?oc=5",
-   "tag": "CPR Global Silver Age",
    "categorie": "uc",
    "sentiment": "neutre"
   }
