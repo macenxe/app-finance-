@@ -1,6 +1,15 @@
 {
- "genere": "2026-12-09T04:04:04.513Z",
+ "genere": "2026-12-09T18:51:11.232Z",
  "globales": [
+  {
+   "titre": "La Fed débarque dans un marché moins complaisant et plutôt angoissé - Zonebourse",
+   "source": "Zonebourse",
+   "date": "Wed, 09 Dec 2026 06:39:03 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdVJvRVl3U3lrTXU2TWEtdkx2SjJSdkJtNUhjRnlHRFFpWWRNTDF0VjhydU5hSGl4RndsOG4wd1hTQXZod29VOGVNVnIyR3FMMHc0YlFDMkZONlgtTVhXVzloUHpiNC1FaWZDYl9YUGFYTHpMU3g3dUl2OXFHS3U2QzBoelB1VUJaVHl5b3hwOE5VdndPNHduUGhYVlBtODFBSWRwbUc0Nmo2dzFKYXB6dENfVnpfZEpDc2pPLUhWUFdZM0F5YXdV?oc=5",
+   "tag": "Fed / Taux",
+   "categorie": "globale",
+   "sentiment": "neutre"
+  },
   {
    "titre": "Le Cac 40 stable avant la Fed, la tech américaine tente de se stabiliser après les derniers dégagements - Les Echos",
    "source": "Les Echos",
@@ -29,15 +38,6 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "Banque Centrale Européenne: Le candidat Hernandez de Cos prône un resserrement \"modéré\" face à l'inflation - Boursorama",
-   "source": "Boursorama",
-   "date": "Mon, 07 Dec 2026 17:36:11 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNaG91RDYzNkUzaWZqenhnUFJCaHkyWDY5T3J4NmRmeXBJTlh2RzFvQ3ZhaTd1ZGhNbVdWOVVKMGhmb1ZGQ3dsQkhod3htOEU3X1p1WW9lU0xZMElRWld3N0dhZTkyZUkxQ2o5eld1QjJ5UWZLb0t0cHh4OElkdmdSOElwYjFzN1dDR01xU2VFT2REempJQWxzenpNMmdwanpHdTMtdlhXWHpGYVktd2F1V0ZCSFo3SE40QTlXQURJZ20yckd0VU0yclVCM1VMR0NXa0FfMVU5V19ZZ2ZBM0xPeFJULUlELTYzM1NlM1Zfem53SnFnSVNhLVdneEI1STJpc1FfQXJWT0FSSXp6VHJmU0FuM29zZ3RSVVY3d2xWeUMwamhDNVHSAaYCQVVfeXFMTWhvdUQ2MzZFM2lmanp4Z1BSQmh5Mlg2OU9yeDZkZnlwSU5Ydkcxb0N2YWk3dWRoTW1XVjlVSjBoZm9WRkN3bEJIaHd4bThFN19adVlvZVNMWTBJUVpXdzdHYWU5MmVJMUNqOXpXdUIyeVFmS29LdHB4eDhJZHZnUjhJcGIxczdXQ0dNcVNlRU9kRHpqSUFsc3p6TTJncGp6R3UzLXZYV1h6RmFZLXdhdVdGQkhaN0hONEE5V0FESWdtMnJHdFVNMnJVQjNVTEdDV2tBXzFVOVdfWWdmQTNMT3hSVC1JRC02MzNTZTNWX3pud0pxZ0lTYS1XZ3hCNUkyaXNRX0FyVk9BUkl6elRyZlNBbjNvc2d0UlVWN3dsVnlDMGpoQzVR?oc=5",
-   "tag": "BCE / Taux",
-   "categorie": "globale",
-   "sentiment": "neutre"
-  },
-  {
    "titre": "Cac 40 : Alors que Wall Street digère l'échec de la fusion entre SpaceX et Tesla, le CAC 40 cale - BFM Bourse",
    "source": "BFM Bourse",
    "date": "Mon, 07 Dec 2026 16:52:19 GMT",
@@ -54,18 +54,27 @@
    "tag": "Fed / Taux",
    "categorie": "globale",
    "sentiment": "positive"
+  },
+  {
+   "titre": "CAC 40 : La Bourse de Paris attendue sur une note prudente lundi - Zonebourse",
+   "source": "Zonebourse",
+   "date": "Mon, 07 Dec 2026 07:36:29 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbUtQU1NWRExvYWNrYzhhVVJCNFJlblY0Ul9JazdsMDYyYm90cF9EQ2JEZWVUbTZQWWxTYzdXTTVLQS1GQ2xOSWZqVjJyU3pabXNMZ1htTWt1U3BqdDZlXzRfWEx1QkcycjRtMVZvUzZ2VXNmci1GWC00dWh5cUd1RkFvaFN6WGNZeDdZWjA3VGp5ODZOSjgtUmZzWWVPWmJhejVlN0Q2cWVwdTVpWUZteFFYSk92WFNPT1Fpc2dqMTE?oc=5",
+   "tag": "Inflation",
+   "categorie": "globale",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "AGENDA DU 7 AU 11 DECEMBRE: La Fed à l'honneur parmi un concert de banques centrales - ABC Bourse",
+   "source": "ABC Bourse",
+   "date": "Fri, 04 Dec 2026 16:37:03 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmFhQ1NSeVdkeUFrSlhMLXRLSnQyaFExWDhLV3o1UVBIdEhSdHJlMm9kYTR5bDFIOE14dXpRb3p4ZXZBMEhDMzhDam9CQVZMS0c1dnlHNEdKbGhKVks2X0EzNjd6RTNOYVBFRzZwN19IUmZsV1JlUXYwZDdSQ2p0cEFGZ2lGRHZCUWJPajhkMlFPVkJEWWV2bUw4V3dGdHNzbXNZcW5DRHpSQnYtZzVMVGlQU0FDM2xsVXBRZQ?oc=5",
+   "tag": "Inflation",
+   "categorie": "globale",
+   "sentiment": "neutre"
   }
  ],
  "produits": [
-  {
-   "titre": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris - Boursorama",
-   "source": "Boursorama",
-   "date": "Wed, 09 Dec 2026 02:35:36 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
-   "tag": "Capgemini",
-   "categorie": "produits",
-   "sentiment": "neutre"
-  },
   {
    "titre": "Le Cac 40 finit en repli de 0,4%, Axa au plus haut historique - Les Echos",
    "source": "Les Echos",
@@ -85,11 +94,20 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse",
-   "source": "BFM Bourse",
-   "date": "Tue, 08 Dec 2026 01:53:25 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aTnc0Rjh1VDBYdE4taXhhQnBSV3BBZzd2UlhaMEVUWmJtQnBHYWlUMmpxWVB1Vm9YaWVxTnc3Qkg?oc=5",
-   "tag": "CAC 40",
+   "titre": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris - Boursorama",
+   "source": "Boursorama",
+   "date": "Mon, 07 Dec 2026 08:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
+   "tag": "Capgemini",
+   "categorie": "produits",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris - Boursorama",
+   "source": "Boursorama",
+   "date": "Mon, 07 Dec 2026 08:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NR0Rfci13d0ZjSVNlQXVlSU5WdG9HZTJmNTRzZ1BhWXhiQzlKa1diY25Ebi1KS0ZiN0NLWENYOTRFOUtLRjVvWmRsdk1NUS0zblRQeg?oc=5",
+   "tag": "Stellantis",
    "categorie": "produits",
    "sentiment": "neutre"
   },
@@ -99,15 +117,6 @@
    "date": "Fri, 04 Dec 2026 07:30:45 GMT",
    "lien": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdHZSaUxqOFI2MElYamJXeWxpQlFabk1LOHRJcUNzZHBnYzRmY21KbEZha0E5cEZ5Szl3LWc0UkFabEpaeUhVWWQ5MTZGNExCeXRNNkxBb2FnN2F0c29uTlBvYXp0RkVZNWJyY2VpU0hUUTVSNVJ6LVQxMVpzeTdRTnRKbVRFZVl5ZXc0Q2Q0SDIzc3BWRWRoUGtPaWNsQ3pYSTFZaklTUWNwenpob213bVdPcW1ITU1ybmtHQmVMZmU?oc=5",
    "tag": "CAC 40",
-   "categorie": "produits",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Le bitcoin a connu un gros trou d'air, Stellantis a encore chuté, le Cac 40 a résisté, ce qu'il faut retenir de ce jeudi en Bourse - Les Echos",
-   "source": "Les Echos",
-   "date": "Thu, 03 Dec 2026 16:44:46 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOYWNQMmg2czZURWZGZ2ZjVmxvUFVhV19FYUpseDVFSFZQX2JXRFozNktGakhnYU91UVUzYXVmajZ5T2JMRFY0alVyZ0V0bzdBWmVDaFFkSVRIQWZjdHhPYklqRmtsRXFpZTVWRWZOaklDX2F6THJ3d0VpYWJYUWowUXlrZTlyNlV6NUplT3cxc3VzdEhlZXNVc2VNWjdUX09RSVFQYzdlX2dWSEdvWTRXU0F6Q3dnb2Z2TlQ4elBQWElBTEV0ZUVpLWlMYXRkelJkdGI2cVZ4MHdGTTdjTkhEWlhMcy1NNWtjOVJYN1VpN0VqQlBwUHN6akZEMjUxQTRuOTh5TS1DQW85dnY4UW8xRjhlVzJ5bFRLX3hNdGxTWHFoQQ?oc=5",
-   "tag": "Stellantis",
    "categorie": "produits",
    "sentiment": "neutre"
   },
@@ -123,91 +132,163 @@
  ],
  "eco": [
   {
-   "titre": "NVIDIA Cours Action NVDA, Cotation Bourse NASDAQ - Boursorama",
-   "source": "Boursorama",
-   "date": "Wed, 09 Dec 2026 03:10:31 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FY3p6cDdaTUwxUFkxZjNJcjdVd1YtTnJocUg0eEJhYjBhTUNsemQtbWVaMFh3TVVKRFBuQ203c2ZyNzdDMVpoOXU2YXpTNjg?oc=5",
-   "tag": "bourse",
+   "titre": "Budget 2027: le Sénat adopte le texte avec un déficit à 5,1% du PIB, avant un probable 49.3",
+   "source": "BFM Économie",
+   "date": "Wed, 09 Dec 2026 18:49:34 GMT",
+   "lien": "https://www.bfmtv.com/economie/economie-social/finances-publiques/budget-2027-le-senat-adopte-le-texte-avec-un-deficit-a-5-1-du-pib-avant-un-probable-49-3_AD-202612090804.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "negative"
+  },
+  {
+   "titre": "Baromètre AMF 2026 : les 10 choses à retenir sur l'épargne des Français - Le Revenu",
+   "source": "Le Revenu",
+   "date": "Wed, 09 Dec 2026 18:08:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTmFackJxRnozazY2aXp1WFFtRVNRMXYxMTYycUk2dUlZemRKamdmR3c4UmpGSVQ0STZZaG1wRHVfQWJTQURaQ0JmbVVQQmNTTUZmTE16ZHRTd1hES0FmZkJkR1FZSTFxMk50R3VrMXpiWlNROF9aWDdoQnA3RmdkMmYyVnJ2NzNNZzc3eENBZVpPOEdsZlYya0pRYlgyaDNsc2Z5YXEtUmJ0WktsQ0d4NlFidVVZbTN2UGZFWWF5MnpRRDJRQUZwS1pOYVlsNHFuQUNj?oc=5",
+   "tag": "CAC 40",
    "categorie": "eco",
    "sentiment": "neutre"
   },
   {
-   "titre": "Inflation américaine : la Fed en passe de serrer encore la vis - TradingView",
+   "titre": "Elle atteindra 121,7% du PIB en 2027: la moitié de la hausse de la dette française est liée aux choix politiques et fiscaux faits depuis 2017",
+   "source": "BFM Économie",
+   "date": "Wed, 09 Dec 2026 18:06:16 GMT",
+   "lien": "https://www.bfmtv.com/economie/economie-social/finances-publiques/elle-atteindra-121-7-du-pib-en-2027-la-moitie-de-la-hausse-de-la-dette-liee-aux-choix-politiques-depuis-2017-selon-des-economistes_AD-202612090763.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
+  {
+   "titre": "La Bourse de Paris termine en hausse avant la Fed - TradingView",
    "source": "TradingView",
-   "date": "Tue, 08 Dec 2026 23:01:14 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BUEdqSjVDUC1Fd3d2Mjk3aHBFRm9MRWxRN2k4bUN5N1dVTncwV2hZTmY5bzRiTGZ5ajFXMmh5RE1HVnItZUt0bmhtTGpFR3hVNWlZRmNKZ3hkaXMtWkxvYTJR?oc=5",
-   "tag": "Fed taux",
+   "date": "Wed, 09 Dec 2026 18:00:03 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5QYm5ZeDdZWjZpb0ljRF9nZjU1aGN1dmdPYm96OWdUWXBTa05IUFlOcWc0dlJaYU5HZWdWQmxiZzVxU2JSZzREYmlVZXFaYVNPZEM4cjNsMVA1WUo5d1Q4S21B?oc=5",
+   "tag": "CAC 40",
    "categorie": "eco",
-   "sentiment": "neutre"
+   "sentiment": "positive"
   },
   {
-   "titre": "\"Chez Thales, on est obsédé par anticiper les vagues technologiques\", affirme Patrice Caine, son PDG",
-   "source": "BFM Économie",
-   "date": "Tue, 08 Dec 2026 20:47:47 GMT",
-   "lien": "https://www.bfmtv.com/economie/replay-emissions/bfm-awards/video-chez-thales-on-est-obsede-par-anticiper-les-vagues-technologiques-affirme-patrice-caine-son-pdg_VN-202612080878.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Engie",
-   "source": "BFM Économie",
-   "date": "Tue, 08 Dec 2026 20:19:12 GMT",
-   "lien": "https://www.bfmtv.com/economie/entreprises/engie-entreprise-fusion-entre-gaz-de-france-et-suez_DN-202108310583.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Le dollar à plat avant la Fed - Zonebourse",
+   "titre": "Les Bourses mondiales attendent la dernière décision de la Fed de l'année - Zonebourse",
    "source": "Zonebourse",
-   "date": "Tue, 08 Dec 2026 19:33:25 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeENXNTZmNjNJeE5NVjBGRy1LdjFWMWVSRzdxeG44cS1mTUdQWVNQVnAwbmNpeVhuRXNlNVZHUzB2XzZtM1ZZbHpjamdwT3R5WW5CRnRWa1JsZEgxVk0yd2x3Q2hjLW90UVh3dHpNVElGRGJjcC1rbzZ5Qmptb1M4RVJ2cVlyaTdmWFFkZHVGbFI5bmRm?oc=5",
+   "date": "Wed, 09 Dec 2026 17:31:34 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONDZrR1RsWTdoYVBRdm8xOXJvM0pHVEFDbmpsdEE1cXB6T0dwdHpjNkh1LUpyaVhJbjBaMzRYRk5vQXZreGpCdzNPSGNEOThYWTBBdHg5ZGNrYlFLYTYwWlp5d1pibTV0WWpsRzJ4bG43LTNscG9SZ1RSMjE1VzZYcHMtUEh0X1Jtcm1ZSlV2SS11cWJuM29pbDA5cXRoeFZtOHhGWHhlaVFHYTJTbVhLOGhkblk5MWRWZmx0b3pkTHJsODNtRUxZaGhfWHFWTmM?oc=5",
    "tag": "Fed taux",
    "categorie": "eco",
    "sentiment": "neutre"
   },
   {
-   "titre": "Schneider Electric remporte le BFM award 2026 de l'impact digital",
+   "titre": "Quelle est la pièce d'origine Volkswagen la plus vendue ? Une saucisse ?",
    "source": "BFM Économie",
-   "date": "Tue, 08 Dec 2026 19:24:40 GMT",
-   "lien": "https://www.bfmtv.com/economie/replay-emissions/bfm-awards/video-schneider-electric-remporte-le-bfm-award-2026-de-l-impact-digital_VN-202612080823.html",
+   "date": "Wed, 09 Dec 2026 17:19:01 GMT",
+   "lien": "https://www.bfmtv.com/economie/video-quelle-est-la-piece-d-origine-volkswagen-la-plus-vendue-une-saucisse_VN-202612090713.html",
    "tag": "BFM Économie",
    "categorie": "eco",
    "sentiment": "neutre"
   },
   {
-   "titre": "Cac 40 : Entre débats budgétaires et prudence avant la Fed, le CAC 40 manque de tonus - BFM Bourse",
-   "source": "BFM Bourse",
-   "date": "Tue, 08 Dec 2026 16:53:41 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxON1ZNa29kaHVsck9MSFQxTFpPWkNWWmJXZ2ZxUGhndnRUbldiMmcxaEVCR01SSDB3a1VNYnhqVERmeG02ZFJmeFgyNDhFa3VhNUFNVTdCWHRjZVNKcGpvT2lfakMtUExwUlh0U2t6eHAzQnFRbTdNRFBNRE8tR0pKWHJXdnpDWHJYMFhBcExxR1JsdGx0eXRDMkRqNjVENlBlaGxrbnVMUXV3TDdwZXphMWRVc3c4Z2JJMDZ1Qmx4SUFFS1J4UDdfOVJpZGtodEw3QU5wYmtnb2RXcENVdDg5cUxreEIzVWhV?oc=5",
+   "titre": "Les seuils techniques incontournables sur les marchés et les valeurs – 09/12",
+   "source": "BFM Économie",
+   "date": "Wed, 09 Dec 2026 17:13:03 GMT",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/les-seuils-techniques-incontournables-sur-les-marches-et-les-valeurs-09-12_EN-202612090703.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Les seuils techniques incontournables sur les marchés et les valeurs - 09/12",
+   "source": "BFM Économie",
+   "date": "Wed, 09 Dec 2026 17:11:45 GMT",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/video-les-seuils-techniques-incontournables-sur-les-marches-et-les-valeurs-09-12_VN-202612090702.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Ciao Carrefour ! Après s'être débarrassé de ses 1.200 magasins italiens pour un euro symbolique, le géant français voit son enseigne disparaître du pays",
+   "source": "BFM Économie",
+   "date": "Wed, 09 Dec 2026 17:08:16 GMT",
+   "lien": "https://www.bfmtv.com/economie/international/ciao-carrefour-apres-s-etre-debarrasse-de-ses-1-200-magasins-italiens-pour-un-euro-symbolique-le-geant-francais-voit-son-enseigne-disparaitre-du-pays_AV-202612090695.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "La Fed s'apprête à annoncer une hausse des taux et à publier les nouvelles prévisions des responsables de la p - Boursorama",
+   "source": "Boursorama",
+   "date": "Wed, 09 Dec 2026 16:59:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQS3U1aUJ5WkdRcFNicTVUNDFyQ1VXYWN1bVB3VEdJR3VaTnFnM05iMTdZcGc5Z3JROWVkcU92bVR2ajZlVzkwNDBqekNGNG0zalNQb3EtX3M5LUZLV0hVUENvTjg5UnF0VEVJWl9DQ0FDbDdmUHRSUm5uN3BuQmt4VTR3d1Y3SlAxZEtEWTU0VDI2OGtLNXBCTEpXNHhLNDRPTTdUOHVtMnhlWFNxRUptbkdJdTcta0xuTDJOS2FJVDdLMG55aUNPZThFdmM2WWZSN1BWNVJFNV9rYUM4Y1F6YjRoRnE1bUpKWk1JMEJ1czBfNWFBaWF4NHYwaTJSbjVKVFNlTUZ4MFBEcktpdVlOX0doNERPN3BUOEZSUEJhcEJkWjNkYmZlWFlBNm9rRjDSAbQCQVVfeXFMT3M2MjBWWEY5UHdMMG1oeEs0aEFQb2RDX3J2WUIzSS1qcGRvclYyN2xFaEVvbTBFUmxBaXBvU1huZ0ctQi1WbkxISmRPSDVQSGZwSzUwYjlvTm1pemE1Y1J6YThWRFUxc3BsNUtucDc0X3VEdU9mSDN4M21nWlRQZzJtRGtrMXhjZ3JkVHJYVFFONUlHaVdUVGxGMnV4azNmZXFCbTNsZDVLbUEtR0RtTTJNdWFILVBFVGtZalhITFNSdW9sd3ItaGxCYVFoVHpHUGNoTURHSUx3RVRZMEtEb3ZPdzZ3WEVLX0t5ejdUR0xQbnd0Z1NjamZIMG0xaHZLRFByQ1g5dXZidFh3cmxBQzZQQW5sZjFLZm1ZSUQwdloyTTJ5VXZKS2xFNlpVLUZhVE1OTHE?oc=5",
+   "tag": "Fed taux",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
+  {
+   "titre": "Que changerait l'euro numérique ?",
+   "source": "BFM Économie",
+   "date": "Wed, 09 Dec 2026 16:44:17 GMT",
+   "lien": "https://www.bfmtv.com/economie/video-que-changerait-l-euro-numerique_VN-202612090672.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Le Club : L'euro numérique pourrait (enfin ?) être adopté – 09/12",
+   "source": "BFM Économie",
+   "date": "Wed, 09 Dec 2026 16:43:13 GMT",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/le-club-l-euro-numerique-pourrait-enfin-etre-adopte-09-12_EN-202612090669.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Le Club : L'euro numérique pourrait (enfin ?) être adopté - 09/12",
+   "source": "BFM Économie",
+   "date": "Wed, 09 Dec 2026 16:40:44 GMT",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/video-le-club-l-euro-numerique-pourrait-enfin-etre-adopte-09-12_VN-202612090685.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Volkswagen mise sur la saucisse pour se relancer",
+   "source": "BFM Économie",
+   "date": "Wed, 09 Dec 2026 16:13:55 GMT",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse-le-debrief/video-volkswagen-mise-sur-la-saucisse-pour-se-relancer_VN-202612090652.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "La Fed s'apprête à augmenter les taux... avant un shutdown record ? - Zonebourse",
+   "source": "Zonebourse",
+   "date": "Wed, 09 Dec 2026 15:44:16 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNelo3SUtQWVBLSGN1eEJXUFpXT3BraHFiNVhXaTUyRVl0V0J4WU9KOHNyZ3BYQ0F5a0FpeHJvTFlCbXNHTTdrTGNrRlVLNVRXZ09jYlNPY1gxRkMtR0c4dVZjaVhNcXJXZjY2d0pZTDY0aEgxZkVjdW5qMER3cmQwN3lzUXRzMGgzOFNKLXFhWWYyV2I2SW1RU05QVG4wWGlmTkpOZVB5SWJWSkNqdHFyTUhPYkIycTAzRzd1dy1FUW5IUQ?oc=5",
+   "tag": "Fed taux",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
+  {
+   "titre": "L'inflation américaine et la décision de la Banque nationale suisse au programme ce jeudi - Les Echos",
+   "source": "Les Echos",
+   "date": "Wed, 09 Dec 2026 14:55:46 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZFMtSG1YakZEMVhVQ2FGSkh2OGs4cXhYY3FiYUJpc2sxRk5wTjNWaGJ4MVNDZkRtVHp2emQ1UUFUVU5oaTNDVHFoX2FBbEJVNml4WW5BVmx6WmlMcVl6SThDbERLVlAxaVRTdm82YXpzTFhfQTNLX3djcDJmWDdOc2d4OVJFQUtxcHdFa04wa3ZOTkQtV29SelZFVzdlNWczVzB4TFNnT2lpMFl1TnpuNUFFSVp5bm9WSm9hSWMtTjdiVmppVjdDc3Rxd19GZkMzZmZMTGdSbXFqQ2dFb2N5dmFHSGkya2xOYXYxaU5EdlY?oc=5",
+   "tag": "inflation zone euro",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Wall Street ouvre en baisse, tous les regards tournés vers la Fed - Les Echos",
+   "source": "Les Echos",
+   "date": "Wed, 09 Dec 2026 14:42:08 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdEJQNmdzaGJwNkNUbTQ1aEVSVzN5QmViazJFd3RvVXhGT0ZIcmV3alh4WV9BZVp2bVZqU1FRTEhPaHJmclotaWZqSGN1aDZNY3Z0MUVicnZzb3RJeklnc0FoUnY3ek9iZzJzbFVDSDJMVnBNVnNjdEZsTmVyUzBPemZjSm5FeW5la0x5WDhLRVFCRG5SZ2JMcHl4Q21vX0hBbTdJMF80SmNuX0p1NzZkSmFlNnBkQnBTRVczRm1lV1lGMWRTVmFjTTFhUmZ5R2MzSTMw?oc=5",
    "tag": "Fed taux",
    "categorie": "eco",
    "sentiment": "negative"
   },
   {
-   "titre": "Data centers, crédit privé : la BCE monte la garde face à la fièvre du financement de l'IA - Les Echos",
-   "source": "Les Echos",
-   "date": "Tue, 08 Dec 2026 16:25:23 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPWnFfOHI2M044OGZxVFlWUzJ5QXJFZ2JsWWVRZ2djMWtLTGxXbU9PbFFrbTlKNUVkUlNOY1F4NTk3YXkzdF94dEhSYVNmdGk4TEc5RWZQalV0c05GU0tYZXpRbDdTd0NUZlRSWGdXVFRUZW5CekdYY3lMR1EwMHVfbzJKXzR2UGsxb3BFdGFwR09kanJhckd5Z0N3T00zQW1QblhPSlFBRU1xTHQ4ZWJkS294Y1RtRERYaXpzX3c1dkV0RDlOOUVwZmhIVlZsNUVHR3VlS2Fxcmt0QWl5QnhrYUNlLVh0MEk?oc=5",
-   "tag": "BCE taux",
-   "categorie": "eco",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "BCE : Hernández de Cos plaide pour un resserrement modéré face à l'inflation - Le Revenu",
-   "source": "Le Revenu",
-   "date": "Tue, 08 Dec 2026 15:30:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOLUVnbmdoYjNiRjlJTjZtakNaNXB1WDhVMThwT0dETVhqNTN5WWNBa2lwMzJBT3JJMG10X005bm12NzJCVUh3OE5RbFlkRnlOWE1URDBqNDd6MmZPeEtyTEdvOEVnVlVHZElnVVVWVmkzYldiOGxad0hRMzJzUVZucDVNbmZBSWo2R0JhbmRVSl9rUW5UOVlWUWlrMVBqRzBDT2o3UnE4WVlrS0JCeWZ4Z1lEOVZvM0NXcU9lV25qWXF5QUpVQ09VN2ZVemJvX2oteG41RQ?oc=5",
-   "tag": "BCE taux",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "La Fed devrait relever ses taux mercredi, mais combien de hausses prépare-t-elle encore pour 2027 - Les Echos",
-   "source": "Les Echos",
-   "date": "Tue, 08 Dec 2026 14:55:51 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdzdHS1paQW9CUVkyd2I1VmxXMUdlRVRCV1BrbEhXNXpWSWNHazhUeW42WDg0bEQ3Y01PQThLdkx6WlB5S0VVX3A4Q2FGNXVTZ0VQTUZUMlZtaDVEU1JsWFRzRy1CdFlNcGdEZ3lkUFlTY2Q4bllwS0ZVRWEzZmI0bGZNTGJ6eEZrVHMzSzdOWUFpYjlkcFg0U2tpc1l3bmRfbnkxZnRQSzRfYVVid253Uk05c2J4Mnd0TVQ1S0YwdU1IcTU1WXN2d3F6Rl8wRkluUDBKd2NSOGhmLWZsNnRNTS1BM3Z4OGpuMHgxeXRqckxxZ29VVmQ5QTNCOA?oc=5",
+   "titre": "Cac 40 : Avant une décision largement anticipée de la Fed sur ses taux, le CAC 40 progresse - BFM Bourse",
+   "source": "BFM Bourse",
+   "date": "Wed, 09 Dec 2026 11:43:09 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWlRFeGJhMXFTMkkxenNOUmVldzFMM0EzSFQ1ZzhVWHFqdHYwbk9sajAyTnItOUgzWFdWZlRxWHpmWHh0aHE1b3B1d0c2YW45cHAxS0QwZldVN2VmZlNaVW1nWU56VGJGUExNLUZBVGVEd0FEX1NWR0pTTGZ0OVk0MkV3aEN3XzUxaXFmNGNJcmxjVGVhWFE0Q2VfTmlKV01LUjZBMVU4VndodFlJODRRcjMwa3ZNbm5wa29vaE8zY0hBTzMzUGlZQXJQQlZmZEdjSnlvdnNfZENxRWlXekItQVNMR0ZNTHd1VnJFQjk4MEg?oc=5",
    "tag": "Fed taux",
    "categorie": "eco",
    "sentiment": "positive"
@@ -261,6 +342,15 @@
    "sentiment": "negative"
   },
   {
+   "titre": "« Magellan », une lecture interprétée par la comédienne Odile Frédeval, à la Véndéthèque de La Châtaigneraie - maville.com",
+   "source": "maville.com",
+   "date": "Mon, 16 Nov 2026 16:02:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOR1BWdi1fRndTYVB6MldZV2RHeW5JOVdlYVF4dkpjVmJOelZxZ0ZTV1FiSU4yengyZzN1V2dLMlgxWEhSeGd1ZHFzVnYxZ2JOeDdPNllkdmtjMkdnQTV5Nm1BcWZ6ck5IenlZTkNZdEs2UWtnSGZRMkRqMXdMVnJHbGw1M29jTkE5aWpvWUk3dTEwQzk0aTlFOHprUHA4YXY5R29jUVY2Y3otRVJCbE55NkxKT0ZTU0hOVFY2RVRKbWNrR0dYNGc5NnloNHpOYWhQTE1ndThzNWtmX1RZanI4bllxdkpWY0RuVmNMTFhyd1hzMGtMYUJBUHRQU3F4ZF9XckRyMg?oc=5",
+   "tag": "Magellan",
+   "categorie": "uc",
+   "sentiment": "neutre"
+  },
+  {
    "titre": "« Magellan », une lecture interprétée par la comédienne Odile Frédeval, à la Véndéthèque de La Châtaigneraie - Ouest-France",
    "source": "Ouest-France",
    "date": "Mon, 16 Nov 2026 08:00:00 GMT",
@@ -274,15 +364,6 @@
    "source": "TF1+",
    "date": "Wed, 11 Nov 2026 08:00:00 GMT",
    "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcFljVE8wb19obUNWUU9fLU8zR2RzRkpiSE5saTRZZ0pJWGVYQkM5dmNJVVNlYnVqQ3EyVnctaW9tNkJKVVN6MTVYVWpLSE9DcFhUQkk0eHVoc3RwNlNLcVpoMkl3Z3ZlcndiYWRwTG0xLXJQaGphTTBvZWtURklZUEx3OUJLNlVVU2N5a0dvTVJZU241S1FZMXN1VEMtQVBZSmotbW41NUFTVU1uU2ZNZ2pR?oc=5",
-   "tag": "Magellan",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "En Malaisie, la vérité sur le tour du monde de Magellan - ARTE.tv",
-   "source": "ARTE.tv",
-   "date": "Mon, 09 Nov 2026 08:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQkhFNzdXc2tVazB4SHpzc1RYMmRSVFFNa2x2RE8xYXE4Wk5WZDhDMFFVVDIzaDE5MGZnWDRUSk1PRFlaLVE5ejRMa05UNGljUTE3emJ2dHNiaUluNVF1Nmc3dFR4YkoyNXkyUkJnVktrUkk3Tmt3Q0l2SFlBX1dPcmFaODhXX1BEaWhjTjZVa0ZBYTlQQm5QWjhwSG1DMnM?oc=5",
    "tag": "Magellan",
    "categorie": "uc",
    "sentiment": "neutre"
@@ -306,29 +387,11 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "CONSERVATEUR HORIZON 2031 (FR001400PL02) - FranceTransactions.com",
-   "source": "FranceTransactions.com",
-   "date": "Mon, 26 Jan 2026 08:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQjNyZXhJbWxLaDZrZEthSGFKeEp0UFNUczVfZjNBN1RocWhNcmZ6YmpGeHRFWUtMMUc1Y01SMEVUOFI2cG53aVVmZkt5emI4WFg2SVJmNTNsMnBVdFlzOWpyUlFvVEhoZFRpTnNkRTVlc2xwbmtKRTliZWJKck90ZVZMRFBDMndaaEoyOTZCZmdNTE5zUF8wQUgweTFTYkFfMDZjcUl1WVB4Nm5wR29UQjI0Z3ZnUjQ?oc=5",
-   "tag": "Conservateur Horizon 2031",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
-  {
    "titre": "Point sur… Echiquier Artificial Intelligence ǀ Janvier 2026 - La Financière de l'Echiquier",
    "source": "La Financière de l'Echiquier",
    "date": "Thu, 15 Jan 2026 08:00:00 GMT",
    "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeF9ObU9hYmlReDZpSlRLYVUwMXZ5c3dnZUFWU0dzaUJ0bVVYUnl1Nnp4UnZUaGN0T2tFU3FaUE1hYkJpa2xWMUVha3lPNWxZMk5UNHBoRS1CNnZySENRTWNsVEVGcmVOWlVMRzV2UlJlMUVMblhScjVYWUg4ODNZOERoekhmZWdLREZ5dnRuLWV3VTJ0dnc?oc=5",
    "tag": "Echiquier Artificial Intelligence",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "4 raisons d'investir dans Carmignac Patrimoine pour les 3 prochaines années - Zoom Invest",
-   "source": "Zoom Invest",
-   "date": "Fri, 10 Oct 2025 07:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZUFvNEVac1pkenkxcDZGYzduRWp3eVNXbnpQSUlsQmRGRl9WUUlIYlkwVy1UV2JNRHd2YlBybzdBclVHSmFhbEtIa3Z3TV9mLTRzSUVzdndkVWQtVWg5MHFTY09CbnIzd3V1bjZGWmVyUmhOSXlydUctZDR6dEllMERBak1manJ0TlFUOG0xNUV5WVVXY19rNlYwT1V3bkNqNHktbXFYSHZEVG9OTzFEaGduQWZBN3VsVHlBa2JXSjlmLV9aVW9mSEZ4VVBpZw?oc=5",
-   "tag": "Carmignac Patrimoine",
    "categorie": "uc",
    "sentiment": "neutre"
   },
@@ -347,6 +410,24 @@
    "date": "Fri, 17 Jun 2022 01:42:12 GMT",
    "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRW9ZNld4a3I5Tk0wcm5JY05SUDdqSi1VeDBLWFptNzJoR3ktNWxzZ3FUYWVjQW1JMlBkdUVBRkdDUTRKaXZ5Z2dhVXFBc3hzck9KVzBUUElyX1V0QzVPRDZwRjdLMVNKZU8ta2JzLWFaN3pXSWNIeXQ1NFhpR01qdHRSSFU1S3dmRmZJRDdkM2d1cnJZc3V5UUNkZ0hJUk9LV0FYNHBJSnZVbi1TaWVjUm9Gc2NwX3Job25HenF2OXlTLWQ4Y1BnVThVVmREOTRUclFaQlpNN0hTRzRTZVE?oc=5",
    "tag": "Carmignac Patrimoine",
+   "categorie": "uc",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Fonds CPR Global Silver Age - Banque Populaire",
+   "source": "Banque Populaire",
+   "date": "Fri, 11 Feb 2022 08:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQXy01M0NVUTVPaVF3NFFraC1OazB2VUVlU3Y1TUhGWm1nc1E2RGdYdy1yaTBRdHVISVowVGFBZkpFY2RIZk0tREZYVnk1djIwOVRsU21sUk1ZX2NvOGhvS2tkeFBOZERPOUJ6VnB1elplQnRweU5LQkpBTHprTXAzOW8zNlYxYVd6VDQ5QWloUFg1WGFJOVkzTEQ4ZUM?oc=5",
+   "tag": "CPR Global Silver Age",
+   "categorie": "uc",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Le Point sur Echiquier Artificial Intelligence - Décembre 2021 - La Financière de l'Echiquier",
+   "source": "La Financière de l'Echiquier",
+   "date": "Mon, 13 Dec 2021 08:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV3hsOU5lQlNaVXd4c3lia2xxaE9lZVByaEp5MTVtVnJzQVNFTW5kb1JFUFd3enNEMmlXVmYwTDFBRkZTMXBfZ0xHVHlGLURUS0NacG9kbHdUM3JfakRoeE80N1MzeTVBMlNkZVZvUm1BREJRcUhHMnVIZGlnaGRqZlpKQUZpVl9nUHR1akVFb0FsVklkNXFNZm1B?oc=5",
+   "tag": "Echiquier Artificial Intelligence",
    "categorie": "uc",
    "sentiment": "neutre"
   }
