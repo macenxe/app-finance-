@@ -1,47 +1,47 @@
 {
  "isin": "FR0010871830",
  "alloc": {
-  "action": 39.2,
-  "obligation": 0.3,
-  "liquidite": 56.6,
-  "autre": 4
+  "action": 40,
+  "obligation": 0.6,
+  "liquidite": 55.6,
+  "autre": 3.9
  },
  "secteurs": [
   {
    "nom": "Industrie",
-   "pct": 28.5
+   "pct": 28.1
   },
   {
    "nom": "Santé",
-   "pct": 20.1
-  },
-  {
-   "nom": "Matériaux",
-   "pct": 13.1
-  },
-  {
-   "nom": "Finance",
-   "pct": 10.9
+   "pct": 19.7
   },
   {
    "nom": "Technologie",
-   "pct": 10.4
+   "pct": 11.3
+  },
+  {
+   "nom": "Finance",
+   "pct": 9.4
+  },
+  {
+   "nom": "Matériaux",
+   "pct": 9
   },
   {
    "nom": "Conso. cyclique",
-   "pct": 6.4
-  },
-  {
-   "nom": "Énergie",
-   "pct": 4.1
+   "pct": 7.4
   },
   {
    "nom": "Conso. de base",
-   "pct": 3.9
+   "pct": 7.2
+  },
+  {
+   "nom": "Énergie",
+   "pct": 4.3
   },
   {
    "nom": "Services collectifs",
-   "pct": 2.7
+   "pct": 3.6
   },
   {
    "nom": "Immobilier",
@@ -55,15 +55,15 @@
  "holdings": [
   {
    "nom": "UCB SA",
-   "pct": 2.9
+   "pct": 4
   },
   {
    "nom": "Rheinmetall AG",
-   "pct": 2.9
+   "pct": 3.5
   },
   {
-   "nom": "STMicroelectronics NV",
-   "pct": 2.6
+   "nom": "DSV AS",
+   "pct": 2.4
   }
  ]
 }

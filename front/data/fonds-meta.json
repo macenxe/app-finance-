@@ -1,9 +1,9 @@
 {
- "genere": "2026-12-07",
+ "genere": "2026-12-14",
  "fonds": {
   "LU1120766388": {
    "note": 5,
-   "risque": 2,
+   "risque": 3,
    "societe": "Candriam",
    "annuels": {
     "2016": -17.2,
@@ -184,7 +184,7 @@
    }
   },
   "LU1653748860": {
-   "note": 3,
+   "note": 4,
    "risque": 1,
    "societe": "CPR Asset Management",
    "annuels": {
@@ -199,7 +199,7 @@
    }
   },
   "LU1902443420": {
-   "note": 5,
+   "note": 4,
    "risque": 2,
    "societe": "CPR Asset Management",
    "annuels": {
@@ -233,8 +233,8 @@
    }
   },
   "LU1490785091": {
-   "note": 1,
-   "risque": 4,
+   "note": 2,
+   "risque": 3,
    "societe": "DNCA Finance",
    "annuels": {
     "2017": 15.7,
@@ -889,7 +889,7 @@
    }
   },
   "FR0007439666": {
-   "note": 4,
+   "note": 5,
    "risque": 3,
    "societe": "Conservateur Gestion Valor",
    "annuels": {
@@ -1260,7 +1260,7 @@
    "annuels": {}
   },
   "FR0013367265": {
-   "note": 3,
+   "note": 4,
    "risque": 3,
    "societe": "Rothschild & Co Asset Management",
    "annuels": {
@@ -1427,7 +1427,7 @@
    }
   },
   "FR0010380675": {
-   "note": 4,
+   "note": 5,
    "risque": 2,
    "societe": "Lazard Frères Gestion",
    "annuels": {

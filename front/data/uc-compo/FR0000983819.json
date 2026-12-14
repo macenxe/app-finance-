@@ -9,43 +9,43 @@
  "secteurs": [
   {
    "nom": "Finance",
-   "pct": 24.5
+   "pct": 22.8
   },
   {
    "nom": "Industrie",
-   "pct": 21.8
+   "pct": 21
   },
   {
    "nom": "Technologie",
-   "pct": 21.2
+   "pct": 20
   },
   {
    "nom": "Conso. cyclique",
-   "pct": 9.2
+   "pct": 9.4
   },
   {
    "nom": "Santé",
-   "pct": 6.1
+   "pct": 6.7
   },
   {
    "nom": "Conso. de base",
-   "pct": 5.1
+   "pct": 6.4
   },
   {
    "nom": "Services collectifs",
-   "pct": 5
+   "pct": 5.5
   },
   {
    "nom": "Matériaux",
-   "pct": 3.5
-  },
-  {
-   "nom": "Communication",
-   "pct": 2
+   "pct": 3.6
   },
   {
    "nom": "Énergie",
-   "pct": 1.2
+   "pct": 2.2
+  },
+  {
+   "nom": "Communication",
+   "pct": 1.8
   },
   {
    "nom": "Immobilier",
@@ -55,38 +55,38 @@
  "holdings": [
   {
    "nom": "ASML Holding NV",
-   "pct": 9.9
+   "pct": 8.8
   },
   {
    "nom": "Siemens AG",
-   "pct": 3.4
-  },
-  {
-   "nom": "Banco Santander SA",
    "pct": 3.3
   },
   {
-   "nom": "Schneider Electric SE",
-   "pct": 2.9
-  },
-  {
-   "nom": "Intesa Sanpaolo",
-   "pct": 2.8
-  },
-  {
    "nom": "SAP SE",
-   "pct": 2.8
+   "pct": 3
   },
   {
    "nom": "Allianz SE",
-   "pct": 2.7
+   "pct": 2.9
   },
   {
-   "nom": "Banco Bilbao Vizcaya Argentaria SA",
-   "pct": 2.5
+   "nom": "Banco Santander SA",
+   "pct": 2.8
   },
   {
    "nom": "Airbus SE",
+   "pct": 2.4
+  },
+  {
+   "nom": "Schneider Electric SE",
+   "pct": 2.4
+  },
+  {
+   "nom": "Banco Bilbao Vizcaya Argentaria SA",
+   "pct": 2.3
+  },
+  {
+   "nom": "Intesa Sanpaolo",
    "pct": 2.3
   }
  ]

@@ -1,93 +1,93 @@
 {
  "isin": "FR0010298596",
  "alloc": {
-  "action": 88.8,
-  "obligation": 0.8,
-  "liquidite": 9.9,
+  "action": 93.3,
+  "obligation": 0.5,
+  "liquidite": 5.7,
   "autre": 0.5
  },
  "secteurs": [
   {
    "nom": "Industrie",
-   "pct": 36.5
+   "pct": 34.6
   },
   {
    "nom": "Finance",
-   "pct": 19.3
-  },
-  {
-   "nom": "Technologie",
-   "pct": 9.1
+   "pct": 14.4
   },
   {
    "nom": "Santé",
-   "pct": 8.6
-  },
-  {
-   "nom": "Énergie",
-   "pct": 6.7
+   "pct": 11.1
   },
   {
    "nom": "Conso. cyclique",
-   "pct": 4.8
+   "pct": 7.4
   },
   {
-   "nom": "Services collectifs",
-   "pct": 4.3
+   "nom": "Technologie",
+   "pct": 7.4
+  },
+  {
+   "nom": "Énergie",
+   "pct": 6.5
   },
   {
    "nom": "Conso. de base",
-   "pct": 3.8
+   "pct": 5.9
   },
   {
    "nom": "Matériaux",
-   "pct": 3.1
+   "pct": 5.4
   },
   {
-   "nom": "Communication",
-   "pct": 2.4
+   "nom": "Services collectifs",
+   "pct": 4.5
   },
   {
    "nom": "Immobilier",
+   "pct": 1.4
+  },
+  {
+   "nom": "Communication",
    "pct": 1.4
   }
  ],
  "holdings": [
   {
+   "nom": "Danone SA",
+   "pct": 4.6
+  },
+  {
    "nom": "UCB SA",
-   "pct": 3.8
+   "pct": 4.4
   },
   {
    "nom": "TotalEnergies SE",
-   "pct": 3.7
-  },
-  {
-   "nom": "Schneider Electric SE",
-   "pct": 3.5
+   "pct": 4.4
   },
   {
    "nom": "DSV AS",
-   "pct": 3.3
+   "pct": 4
   },
   {
-   "nom": "Legrand SA",
-   "pct": 3.3
+   "nom": "Air Liquide SA",
+   "pct": 3.1
+  },
+  {
+   "nom": "Schneider Electric SE",
+   "pct": 3.1
   },
   {
    "nom": "Ayvens SA",
-   "pct": 3.2
-  },
-  {
-   "nom": "Safran SA",
    "pct": 3
   },
   {
    "nom": "Lvmh Moet Hennessy Louis Vuitton SE",
-   "pct": 2.8
+   "pct": 2.9
   },
   {
-   "nom": "Alten",
-   "pct": 2.6
+   "nom": "Legrand SA",
+   "pct": 2.8
   }
  ]
 }

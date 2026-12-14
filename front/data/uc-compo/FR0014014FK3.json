@@ -1,23 +1,23 @@
 {
  "isin": "FR0014014FK3",
  "alloc": {
-  "action": 99.4,
+  "action": 99.6,
   "obligation": 0,
-  "liquidite": 0.6,
+  "liquidite": 0.4,
   "autre": 0
  },
  "secteurs": [
   {
    "nom": "Industrie",
-   "pct": 43.1
+   "pct": 43.2
   },
   {
    "nom": "Technologie",
-   "pct": 17.1
+   "pct": 16.7
   },
   {
    "nom": "Services collectifs",
-   "pct": 9.7
+   "pct": 10.3
   },
   {
    "nom": "Matériaux",
@@ -29,15 +29,15 @@
   },
   {
    "nom": "Santé",
-   "pct": 6
+   "pct": 6.6
   },
   {
    "nom": "Finance",
-   "pct": 5
+   "pct": 4.6
   },
   {
    "nom": "Communication",
-   "pct": 3.6
+   "pct": 3.3
   },
   {
    "nom": "Conso. cyclique",
@@ -55,42 +55,42 @@
  "holdings": [
   {
    "nom": "ASML Holding NV",
-   "pct": 5.2
+   "pct": 4.7
   },
   {
    "nom": "TotalEnergies SE",
-   "pct": 4.5
+   "pct": 4.3
   },
   {
    "nom": "AstraZeneca PLC",
-   "pct": 3.3
+   "pct": 3.4
   },
   {
    "nom": "Air Liquide SA",
-   "pct": 3.3
-  },
-  {
-   "nom": "Deutsche Boerse AG",
    "pct": 2.8
   },
   {
-   "nom": "BAE Systems PLC",
+   "nom": "E.ON SE",
+   "pct": 2.8
+  },
+  {
+   "nom": "Safran SA",
    "pct": 2.7
   },
   {
-   "nom": "E.ON SE",
+   "nom": "Leonardo SpA Az nom Post raggruppamento",
+   "pct": 2.7
+  },
+  {
+   "nom": "Enel SpA",
    "pct": 2.6
   },
   {
-   "nom": "Leonardo SpA Az nom Post raggruppamento",
+   "nom": "BAE Systems PLC",
    "pct": 2.6
   },
   {
    "nom": "Kongsberg Gruppen ASA",
-   "pct": 2.5
-  },
-  {
-   "nom": "Saab AB Class B",
    "pct": 2.5
   }
  ]
