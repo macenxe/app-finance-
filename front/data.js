@@ -58,7 +58,7 @@ const HISTO_DERNIER = {
   // OAT 10 ans : plus d'entrée ici — la carte est servie en live par majOAT (app.js), qui lit
   // le dernier point de front/data/history/oat.json (append quotidien par Actions).
   'fred:IRLTLT01DEM156N':       { valeur:'3,30 %', var:'-12 pb', hausse:false, date:'novembre 2026' },
-  'fred:ECBESTRVOLWGTTRMDMNRT': { valeur:'2,44 %', var:'', hausse:null, date:'au 14/12' },
+  'fred:ECBESTRVOLWGTTRMDMNRT': { valeur:'2,44 %', var:'', hausse:null, date:'au 15/12' },
   'hicp:CP0000EZ19M086NEST':    { valeur:'4,0 %', var:'+0,3 pt', hausse:true, date:'octobre 2026' },
 };
 
