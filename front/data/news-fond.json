@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-17T17:52:37.686Z",
+ "genere": "2026-12-17T21:58:16.254Z",
  "globales": [
   {
    "titre": "Cac 40 : L’indice parisien a ouvert la séance en hausse de +0.46% - BFM Bourse",
@@ -76,8 +76,8 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "Dans un Cac 40 en baisse, STMicroelectronics gagne 6% et assure sa place de plus forte hausse de l'année - Les Echos",
-   "source": "Les Echos",
+   "titre": "Dans un Cac 40 en baisse, STMicroelectronics gagne 6% et assure sa place de plus forte hausse de l'année - Investir Les Echos",
+   "source": "Investir Les Echos",
    "date": "Wed, 16 Dec 2026 16:51:37 GMT",
    "lien": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQcFgyX2w3YVBjemw3c1YwNTVrVWtUTU1Wcnl2TUtYQ0s3dkdSX0JaTUYxTENZVnA5WmRUdnJ4UXJpN2k2ZlE3b3NhVHBxZUxtb3huRWFZMlRPdVE0M3dRSC1rZ1RVaFdiSnVGTGVCNFRkNkoyLVV2ekZoUEhTNS1Hc0FINXQ2X0xaY0tvaGd6elBVVzVJd0FmRE1jRjYzSDZxUW93MzZMVklkUDR1V1kyeElrYW0xZjJlNWVibGZVUlMzcUdKaWFydVljc2Y4NWdpd2IySnVKNXBVa0RDNzFEdV9MV3QyLUdhZ0I4YXlxUDY0MlQyejIweXR0c2FWczhPckE?oc=5",
    "tag": "CAC 40",
@@ -123,49 +123,40 @@
  ],
  "eco": [
   {
+   "titre": "Stellantis dément envisager une augmentation de capital après une chute de 72 % en Bourse - Le Revenu",
+   "source": "Le Revenu",
+   "date": "Thu, 17 Dec 2026 21:18:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQbmltbnFuMXlMVjBlcllla2xvNWQwT0EyTUFpN1kzRndVNVdsXzV3QXpXUzlTVXFJb0ZGWUFHUTNKSHd3d1IybG1XN0ExOHQ2T0luWWFhNlhRMHZKVVdxNzAxMFpzYzZpdkk4aE1VT0t4OFppTzA2TWpRMmdqUk5JS29IMmI4UjVBcjVyd21acFRfU3dqT01qQ3p3VHZYODVLNkJNWS1tMzdLOHljM1oycUlHcFJCeFNIWVprRDUtSkoxOUh1UFUxXzI4ejRpaVN0UDFScEkxNnV6ODJSdkNJOFQtNmhOWk04SWpz?oc=5",
+   "tag": "bourse",
+   "categorie": "eco",
+   "sentiment": "negative"
+  },
+  {
+   "titre": "La BCE remonte ses taux dans un climat d’incertitude - L'Agefi",
+   "source": "L'Agefi",
+   "date": "Thu, 17 Dec 2026 20:46:39 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUGdVcTFkaU5wQ3RpcHVqeUxZZ3RLcFFyRkhHWXM1TEV3TzhFaFJfTVV3YzBKbmhXQU1DSi1tS3o1XzM2dTVYUWdGNlNiODROT3E0dUlTVW5PRkdpa3dSOUJpX3dIMFlCZ2hqVHBtX0JjbzljX1RIdUhyN3dpX1A1TjNEekM1NUU3RFdzb2JvVGpVVzdHY1NiNzNR?oc=5",
+   "tag": "BCE taux",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
+  {
+   "titre": "La grande interview BFM la tribune, spéciale \"La BCE relève ses taux : la croissance oubliée ?\", du jeudi 17 décembre",
+   "source": "BFM Économie",
+   "date": "Thu, 17 Dec 2026 18:29:53 GMT",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/la-grande-interview-bfm-la-tribune/la-grande-interview-bfm-la-tribune-speciale-la-bce-releve-ses-taux-la-croissance-oubliee-du-jeudi-17-decembre_EN-202612170824.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
+  {
    "titre": "La BCE surprend en anticipant une inflation persistante - Les Echos",
    "source": "Les Echos",
    "date": "Thu, 17 Dec 2026 17:47:41 GMT",
    "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaEtjMHA0Y3dPOGZKVGVsbW5zcXhPVlBiVEJSOUFjNzQ0eHVlVWtxejctbXAwYVpFbkh0OHRlSjkzY2JFcUJTdTFxZGNOcVVNcTNlWko0MUxZVVhOS2plVjZkWnRPaXM4N185cnlPMHU1NndMNWpnN3FObndRTHVpRk0ySnE5a3JvTi1vUWNCWWMwSjhIdHpGYTBqSGh6UUVTZEROOGlUUjh5enNUVG0zbkhNUjVGdU1rcC0zX2pPaw?oc=5",
-   "tag": "CAC 40",
+   "tag": "BCE taux",
    "categorie": "eco",
    "sentiment": "neutre"
-  },
-  {
-   "titre": "La pause de la BoE et la hausse de la BCE ouvrent la voie à une possible divergence de politique monétaire avec la Fed - Zonebourse Suisse",
-   "source": "Zonebourse Suisse",
-   "date": "Thu, 17 Dec 2026 17:39:01 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNdEJvMUZLTEFWc1pBVXlZQl9FUHk5T1FVQlRPY0tfMGpZWXVlWVVzNFA4WWpiUnp5bkZ5b1NBb1NlclNFYzVqWGVMcThpQTBHM05nTnZuMVlPdXhQYXExXzV4UmUxMExlQVoxUGo4a2p3cmo5dXdCVmpEaUhpOU1paklPODlKZ1JfbVAzRTBkLXh2QS1nd01rc2c5MnJBbTFDMmRVT2NBRWxWN213akxqXzJIdFQzdU9FY04xbVB4SjltOHpJSlB3eWpYMkFxNEVHMldhUWdBR1YtSk04cUpWalBickZuamFkanBpRjc0aEJ2QQ?oc=5",
-   "tag": "CAC 40",
-   "categorie": "eco",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "La pause sur les taux de la Banque d'Angleterre et la hausse de la BCE ouvrent la voie à une possible divergen - Boursorama",
-   "source": "Boursorama",
-   "date": "Thu, 17 Dec 2026 17:31:06 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxNTldGblM3RV9aUFVXQ0cyaDJ1U1p1b0t4ZmNrTEdxRF80VFhqa1IzNTV4M1pzT3BNc3UxX2NFTUxxVkF3OHpyZmdlNjlDeldLRzdlZjJ6ZDNoclR1a1dVZU00VFQ0ZnBkYlR6YVJuU2FQd3I5dTByUHctYjhZNHIwS2JxU1JJN0s3VVJLSkJJbk8wRXgxQzZUS1p4d0Zod0FNQTNJejlyTXNla2t2S2NhWTlCeHZZUHBhVkhKc1p0TUJOUEtnRFFyY0p3dktfOFRYb3FBZFdheEZHUlc4YzRPSmdySU02V01lbXlFenlaS2dlbkQ5VGRBeGV5ajZkNEhLX0tQMG1LYWFDY0lpRWJxY0VTQWJHM1hyR3BRTnpZQlRaLThlZlhtUnY3RzJqX0NLX2E0eTlKb1ltNlctT3VLbEs3M2w4RGd30gHOAkFVX3lxTFBLcWR1cG9VVTN4bVYzUWNsZk9sX04zZ0E0dGZYWTJOTjJFX3c5SnI5bkVFc0xLTjhKdzVpUk5RZGFxRkRKSzAzMl9PVDZ4dkZyVkRoM0ZXR2RMRjI2VFlFaUpITFE2bnk2RlpCSEkzTXowb2tJT1pMZ2Z1dnF5U3dSZDNud2lJRmJ3T0F0R2pieVJLRnA5a253Y0o4djQ4Y0tydmxCQUszMmVuSkdoY3hiRVBDNl9sRHlSUTVOYU9IdDE2Ni11ZklFa2sxTlI4cjZvN0J6QmRqM1VHWmM4MkhuZExMb3BiczlRTjFEUk1yWFpDRkQ0WDBXVENRTDhaYkRQckdyTjFPV0gzUHhtdVBLZkVWRFZQemZDRF9QWE4xeng5Vk1XZnNpX0ZoVE53X3I4ZjB2TFpTa3MweDBpNVdMbGtndkpxUFlfRHZZQnc?oc=5",
-   "tag": "CAC 40",
-   "categorie": "eco",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "Wall Street : le Nasdaq bondit de près de 3 %, Nvidia s'envole - Le Revenu",
-   "source": "Le Revenu",
-   "date": "Thu, 17 Dec 2026 17:29:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV2JZd1IySm5RZ19CN3BPZGxXaFRhcGNfdExWb2pkOWZQQ0laVmNZbHpmT2h5N2xoOUx4ZTFGX1M2NnZLRUkySXp6a1BYTmZJR3lnQmw2a2RoZXNFemxtZWdvRkR2UUtQTUhrb200cWoxZm9qUVNGSnBHUTlwbXlDQ3pDR1VtYUpuTGRkcGd3ZlJUOHcyNE1iVW9jUExFQkw4Z1FUZU5PZV82WnJCSXBMUmp3?oc=5",
-   "tag": "bourse",
-   "categorie": "eco",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "CAC40 : Paris rebondit, Aubay et STMicroelectronics s'envolent - Le Revenu",
-   "source": "Le Revenu",
-   "date": "Thu, 17 Dec 2026 17:26:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMl9ZalFwOU9SNWZ5NDQwLXBRM1JzWWJLMFFKWHRzZHl2UVhfOHF4ZGxUTXpNWE5nM3NqTXJybm94UkJiN2JVb0NVYWlWUFJKTDEyTkp2TEE2RzV1VGlEenRZNTdWUzB2U3hXNnJJNlVwc0U4bFBLOEVFLTFLQjNNa2VZWE8zMktEVWVxQlBveEhDc3hFTkNKRmU2bHVFMExvQUR4NGZzVGR4MjA?oc=5",
-   "tag": "bourse",
-   "categorie": "eco",
-   "sentiment": "positive"
   },
   {
    "titre": "Le chômage au Chili est au plus haut depuis cinq ans (à 10%), le ministre du Travail démissionne",
@@ -186,29 +177,11 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "La BCE relève à nouveaux ses taux, évoque un climat d'incertitude - Boursorama",
-   "source": "Boursorama",
-   "date": "Thu, 17 Dec 2026 17:22:33 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTUg1Ul9mU0RVS2RRd1ZZRHJJUjBiSUlrSEFHeGJ6N3RIbm4wR3MyQkZNeFVRazRxZkNOLU1fRlB3Wlh4T2k4cTZ3ZGxhdU5keE1iei03U3Jqa3B4Z2JQbHNpUE9IQm1XRGtZUzcycUhnVU9Qbk1GbXNaUFJfLTFsd0l3QWVTWWNHbXRyb0RWMTFxSmVEWFV3bHo3UGFSTkVBcmlvejJ3QW0wVl84RnVJV0Z0eWg4T1puNUQ4V1BGREFLLXlhY05JSDNheGV4M0tzQmQtTGxGN3VDT2hKV29UMWZWVElVZ3NjRnpKcNIB8gFBVV95cUxQVk1adUJpazVfUS1mUU1uY1FTQktfbkFoeUEwVlppeFFma0pvTjZ0ajVzZmJ2a01VMFZtZXRINVJndHE1Ymc1azA1UzFBdW9SWHVKQzJBN2hwa0dIX2J1Z1paOWtpMi1oc2dlUXZ4UDg1cEJBNld3X1BBSnJGbFNjX0YwZ0tYM3VKanBibUpqYlo5dlVnNjNrSktkYUxNcU1HeDduN2twUVNSSjBFTURGMHJpT0VRWXBvbW5sVUZYdDR1TDg3RU5HYzQ2VFQzQ1Y1TUhQS1o4U2EwcGd2YmhIdUM5bUxWYjNMMHVSV3NJal9iZw?oc=5",
-   "tag": "BCE taux",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
    "titre": "Vers quel type de croissance se dirige-t-on ?",
    "source": "BFM Économie",
    "date": "Thu, 17 Dec 2026 17:21:49 GMT",
    "lien": "https://www.bfmtv.com/economie/video-vers-quel-type-de-croissance-se-dirige-t-on_VN-202612170739.html",
    "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "La Bourse de Paris finit en hausse, entre IA et BCE - TradingView",
-   "source": "TradingView",
-   "date": "Thu, 17 Dec 2026 17:19:25 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96Z1M5TXR4X2FlaWtLYnF1YjZLUEM5VmhSZWp2cFg4amR3RFlWVFRNZzF5aldDMS1TY1RsU29XZWQ1VTNCamxZa1A3VEt3STJVTjJSRkdrNVpmak80RC1sZjJB?oc=5",
-   "tag": "bourse",
    "categorie": "eco",
    "sentiment": "positive"
   },
@@ -229,87 +202,6 @@
    "tag": "BFM Économie",
    "categorie": "eco",
    "sentiment": "negative"
-  },
-  {
-   "titre": "L'Europe portée par Wall Street, la BCE relève ses taux - ABC Bourse",
-   "source": "ABC Bourse",
-   "date": "Thu, 17 Dec 2026 17:06:05 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc1g3cUdobkcwRFRMVWN3bzFVRHdyV0tRUG9uZ2lhOHdhVUFoZURpbzVIS1pFdEJqNkpOVVFWTG9BZUhnVTdDM2dBZG9uNGl5WWFLclg2bnoxNU51a2pJRW5yQkNLWGl4XzJpcDhZVUNWVWkwU240X21UV3lCa2xNVThvM3ZVd01DcnE0NjVkY2Y0Q3FCeW5kZDFxVQ?oc=5",
-   "tag": "CAC 40",
-   "categorie": "eco",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "TESLA Cours Action TSLA, Cotation Bourse NASDAQ - Boursorama",
-   "source": "Boursorama",
-   "date": "Thu, 17 Dec 2026 17:02:18 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kTGgwYk5pRXFadTRrWE55LXFBNVNmQUp2N2JxcTJJWnhpN2tteGg2NnVkT1gxWjBhVDRPNGFEbVJIdWxtVUFfZ3BUQmZtOEk?oc=5",
-   "tag": "bourse",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "France : la Chine se met à acheter notre dette",
-   "source": "BFM Économie",
-   "date": "Thu, 17 Dec 2026 16:59:48 GMT",
-   "lien": "https://www.bfmtv.com/economie/video-france-la-chine-se-met-a-acheter-notre-dette_VN-202612170702.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Les seuils techniques incontournables sur les marchés et les valeurs – 17/12",
-   "source": "BFM Économie",
-   "date": "Thu, 17 Dec 2026 16:56:42 GMT",
-   "lien": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/les-seuils-techniques-incontournables-sur-les-marches-et-les-valeurs-17-12_EN-202612170696.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Stellantis plombé par des problèmes de financement",
-   "source": "BFM Économie",
-   "date": "Thu, 17 Dec 2026 16:54:17 GMT",
-   "lien": "https://www.bfmtv.com/economie/video-stellantis-plombe-par-des-problemes-de-financement_VN-202612170698.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Les seuils techniques incontournables sur les marchés et les valeurs - 17/12",
-   "source": "BFM Économie",
-   "date": "Thu, 17 Dec 2026 16:52:43 GMT",
-   "lien": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/video-les-seuils-techniques-incontournables-sur-les-marches-et-les-valeurs-17-12_VN-202612170693.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Le Club : BCE, c'était la dernière hausse de taux ? – 17/12",
-   "source": "BFM Économie",
-   "date": "Thu, 17 Dec 2026 16:46:13 GMT",
-   "lien": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/le-club-bce-c-etait-la-derniere-hausse-de-taux-17-12_EN-202612170684.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "Le Club : BCE, c'était la dernière hausse de taux ? - 17/12",
-   "source": "BFM Économie",
-   "date": "Thu, 17 Dec 2026 16:45:32 GMT",
-   "lien": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/video-le-club-bce-c-etait-la-derniere-hausse-de-taux-17-12_VN-202612170695.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "Hausse des taux BCE : le dépôt passe à 2,75 % - Le Revenu",
-   "source": "Le Revenu",
-   "date": "Thu, 17 Dec 2026 14:05:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeDFVcldzU0dPTjhzVlVBa0FZM1JtZTNqaHJhUkhMR1RUNG94VHc3ZHBjQlJRRTloY3VtRWpHaGdkMzR4SzNkWFFjSDBaM2JHQ3NBR3RZYWpuNWRRYm0zMmhVOFB3SVQ0UU5seXY5blhQZ2piR1VCeFN3NThXMHZYdU9tc0lvSXhnREJTN3ZiY2txUDNMZWxVTXJNcmpkRm4teW1kSjhHQmVJZk9aVVhyWDhpdXFVejBqd2VEelNIcGpGei13RFpRNVpfMTV0V0Vq?oc=5",
-   "tag": "BCE taux",
-   "categorie": "eco",
-   "sentiment": "positive"
   },
   {
    "titre": "Crédit immobilier : ce que change la hausse des taux de la BCE - Capital.fr",
