@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-18T17:39:54.157Z",
+ "genere": "2026-12-18T21:52:16.043Z",
  "globales": [
   {
    "titre": "Le Cac 40 avance et la tech américaine s'apprête à consolider, Micron tempère l'enthousiasme après deux séances de rebond, Stellantis encore et toujours dans le rouge - Les Echos",
@@ -58,6 +58,15 @@
  ],
  "produits": [
   {
+   "titre": "Le Cac 40 finit en hausse de 1% en ce jour des « quatre sorcières » - Les Echos",
+   "source": "Les Echos",
+   "date": "Fri, 18 Dec 2026 17:02:50 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNGpESWtlY2tBYjMxdF9CSFNyUWpYZTRqdVhwM3ZuakdqcDkyYWZreVpxeXZnMk5ad3pYY19NVXVtS2huSHUtak9qM0Jad2tNUUxqSW5hQnpOd0xDTGNlancxMG9QYkE3MzhqOUd0bjVka3A5REw0Sjc1SXJRaG1hRWdHWHVOMFdnRGpvYXc2Ml85MlFtN3lHODRrSVlhdEJuanJieERobmNEci1rb3plXy1RbW1tTkRkUHFwNmtuenpxQmpzTGNRdE9zbnNEUQ?oc=5",
+   "tag": "CAC 40",
+   "categorie": "produits",
+   "sentiment": "positive"
+  },
+  {
    "titre": "Le Cac 40 monte mais pas assez pour sauver une semaine qui s'annonce à nouveau négative - Les Echos",
    "source": "Les Echos",
    "date": "Fri, 18 Dec 2026 13:37:25 GMT",
@@ -94,6 +103,15 @@
    "sentiment": "neutre"
   },
   {
+   "titre": "Stellantis s'effondre en Bourse et vaut désormais moins que Renault - ABC Bourse",
+   "source": "ABC Bourse",
+   "date": "Wed, 16 Dec 2026 16:26:42 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnR0ODZYTXBKeXdlelFrSGk1M0JXSHhQbXVaUFMwT1llMnVNVzZSM0NnNkRKeFFZOFBtZTRSZnVrYVNZd25YNnRRanhObWhKY195dWEtOUxOdVZVN1ZmdDJXMGoySFpvVXJyV1pRZkJRSURPZzF4b0RpUkcyUjZTNVJmQ1pudmNqWGRZN3FrSzI5RmJ6RXZOOEtJQThjckJPQ2kxWkhWdVJjeTY2?oc=5",
+   "tag": "Stellantis",
+   "categorie": "produits",
+   "sentiment": "negative"
+  },
+  {
    "titre": "Stellantis : Signe de sa déchéance boursière (-71% en 2026), Stellantis pèse désormais moins en Bourse que Renault alors qu'il vend plus du double d'automobiles - BFM Bourse",
    "source": "BFM Bourse",
    "date": "Wed, 16 Dec 2026 11:40:06 GMT",
@@ -101,42 +119,78 @@
    "tag": "Stellantis",
    "categorie": "produits",
    "sentiment": "negative"
-  },
-  {
-   "titre": "STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris - Boursorama",
-   "source": "Boursorama",
-   "date": "Wed, 16 Dec 2026 08:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NR0Rfci13d0ZjSVNlQXVlSU5WdG9HZTJmNTRzZ1BhWXhiQzlKa1diY25Ebi1KS0ZiN0NLWENYOTRFOUtLRjVvWmRsdk1NUS0zblRQeg?oc=5",
-   "tag": "Stellantis",
-   "categorie": "produits",
-   "sentiment": "neutre"
   }
  ],
  "eco": [
+  {
+   "titre": "Point marchés-Wall Street termine en hausse pour la troisième séance consécutive - Zonebourse Suisse",
+   "source": "Zonebourse Suisse",
+   "date": "Fri, 18 Dec 2026 21:47:24 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPS2MxU0dDTWZnemEteTJYQk4xdHh5MVNjb2dmUDF3NlhzWDJodnFWdWZ1eGxIUl9ndngxV3ZiS0ZxdWY0eF9uTmt3MlY3by1VdHNVUVduVndfUEZfbFdmWFIyQW1iOHpHbG9laXNVU3o3a3ZZZXA4b29aTkczMTY4ZGVmVnhNZEJpQ3c2Nm9XSTctQ29FZzhkZ1BGX0lGR1dkeEEwenZxcVpEMG9qRmhQT1RXQVJlZ2gwWV8tRndPMGhsSXQ0d0NJNVNTUEtYWThGd1dLSURPaw?oc=5",
+   "tag": "bourse",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
+  {
+   "titre": "Les marchés : la projection sur les indices boursiers en 2027 – 18/12",
+   "source": "BFM Économie",
+   "date": "Fri, 18 Dec 2026 21:43:48 GMT",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/c-est-votre-argent/les-marches-la-projection-sur-les-indices-boursiers-en-2027-18-12_EN-202612180877.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Les marchés actions américains terminent en hausse dans le cadre d’un vaste mouvement de progression - Zonebourse",
+   "source": "Zonebourse",
+   "date": "Fri, 18 Dec 2026 21:32:20 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPVHM3OVF2cFBwVXdsQVJXSzZONTM5bVp2WVR0RG9mTWdhYmF4S3VIcHFydlJPelI0Z1BnSGs4aHJobExncFJIbHRpWmZEeTRuRTNmVVpBQlY0eklPNjFLcGtZTnJNTTNFQWpCZVhPTUdvZG4ySmhqRW9mU29aeEsxZk9WT0RvdFVEanRUYWdMQl85X3RsV18zd3B0MVppVDdwVGtUOFB3OEI2SlVJdFNCdUI0Z0NjS3JpWWlRaXMtb05CWmpPNU1lMzBOVGNYQWMzQmVaVjA2TTVoX2pyc1J2N3JrMVgyZEg4a0F3elpTU0JpQQ?oc=5",
+   "tag": "bourse",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
+  {
+   "titre": "Abattement fiscal des retraités, allocations chômage, surtaxe des grandes entreprises... Voici ce qui va changer en 2027 avec l'adoption définitive des budgets de l'État et de la Sécurité sociale",
+   "source": "BFM Économie",
+   "date": "Fri, 18 Dec 2026 20:31:29 GMT",
+   "lien": "https://www.bfmtv.com/economie/economie-social/finances-publiques/abattement-fiscal-des-retraites-allocations-chomage-surtaxe-des-grandes-entreprises-voici-ce-qui-va-changer-en-2027-avec-l-adoption-definitive-des-budgets-de-l-etat-et-de-la-securite-sociale_AD-202612180844.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
+  {
+   "titre": "Un \"nouveau coup porté à la souveraineté industrielle\": le groupe agro-industriel Avril déplore le \"manque de fermeté\" de l'Europe qui n'a pas eu la main assez lourde sur les droits de douane visant la lysine chinoise",
+   "source": "BFM Économie",
+   "date": "Fri, 18 Dec 2026 19:44:24 GMT",
+   "lien": "https://www.bfmtv.com/economie/entreprises/agriculture/un-nouveau-coup-porte-a-la-souverainete-industrielle-le-groupe-agro-industriel-avril-deplore-le-manque-de-fermete-de-l-europe-qui-n-a-pas-eu-la-main-assez-lourde-sur-les-droits-de-douane-visant-la-lysine-chinoise_AD-202612180826.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "negative"
+  },
+  {
+   "titre": "Le gouverneur de la Banque de France estime que le taux du Livret A passera à 2,5% en février contre 1,7% aujourd'hui (mais il reste contre l'augmentation du plafond)",
+   "source": "BFM Économie",
+   "date": "Fri, 18 Dec 2026 17:54:30 GMT",
+   "lien": "https://www.bfmtv.com/economie/patrimoine/placements-epargne/le-gouverneur-de-la-banque-de-france-estime-que-le-taux-du-livret-a-passera-a-2-5-en-fevrier-contre-1-7-aujourd-hui-mais-reste-contre-l-augmentation-du-plafond_AD-202612180731.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
   {
    "titre": "Produits de taux et liquidités : la Fed resserre, les taux se détendent - Le Revenu",
    "source": "Le Revenu",
    "date": "Fri, 18 Dec 2026 17:33:00 GMT",
    "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUE96aEEtTWkwaWdtTC14NlF5SEY0ZGU2cVpNV3QwbUZGUHE0RkFmX3I3S3liM29LRFYxNmNfWXJobERnaVBDZGlUX19nQjhVMFppQmdSX1ZuT19zN1kzQzdqaU0wYUpfangySzh4RU02MFZKT1dsSm44bFJjZU1vZjg1dld1Sl9ndGpVMms2ZjMtM0xQOGVWdjV0cmR0cGJSRXBTTjVJbTdZaHUyWUdYUm1IX0pUa1NDQVJ1WlB0RUk5dG8?oc=5",
-   "tag": "bourse",
+   "tag": "Fed taux",
    "categorie": "eco",
    "sentiment": "neutre"
-  },
-  {
-   "titre": "L'Europe finit en hausse, assimilant les dernières données de l'année - Zonebourse Suisse",
-   "source": "Zonebourse Suisse",
-   "date": "Fri, 18 Dec 2026 17:26:25 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUGpiQ2ppY21PWmxxZ3pNOXdTS05vWVJlWlZvVjJHOWEyVWR0UDlMMVF1Zlg3bmo3Z1Y4bHZvZzJWQURJa1hFcXozeDZucklkUGZOalVyR053QkVyUUtOVFlnVEtDbGxwRExyTDg1U3FTcGUyVVptNEpaS2V6ZjdNMDRvU0FJcFYyYndGT2ZKQ0F5dTdyaU1JUmdwUEY4ejVVTUpRSGt6RDZSWWkzc0NZVDNXV2RoaG5vd1JUV0RSbTVibWxMYVZN?oc=5",
-   "tag": "CAC 40",
-   "categorie": "eco",
-   "sentiment": "positive"
   },
   {
    "titre": "Allemagne : la Bundesbank prévoit une nouvelle accélération de l'inflation en 2027 - Le Revenu",
    "source": "Le Revenu",
    "date": "Fri, 18 Dec 2026 17:26:00 GMT",
    "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdmtsVGwwb0g4ckxnMVlnM3o5Y0pIRE9pWnZucUdKRmRrUTlwWV9selpiTDRmM1h1WVVWWTFxSkJoTWhWVTJqUFBwLXZxTnRUeGg4b2J1SkdMTG11ZGh1VVhlcUktd1pTVm55cjdRZmdCdkhJOGh5eHR5NUVwdGhwXzgxcTkxNVBZS0NObDltalRSOHpac2xQcTdYRy16WkkzZlBfeURoTFpSTGFjSWFyaUExa0tqMmswRkxrem8xN0hobzJMMy1uUERzaXdsMXFxcGFDZ3NWMXJLcWtl?oc=5",
-   "tag": "bourse",
+   "tag": "inflation zone euro",
    "categorie": "eco",
    "sentiment": "positive"
   },
@@ -157,114 +211,6 @@
    "tag": "BFM Économie",
    "categorie": "eco",
    "sentiment": "negative"
-  },
-  {
-   "titre": "L'Europe clôture en hausse, les banques centrales ont rythmé la semaine - ABC Bourse",
-   "source": "ABC Bourse",
-   "date": "Fri, 18 Dec 2026 17:05:52 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVy1oZTkwMDQ4LTVUWlFKVThHV3RuSlVfNS0xbEU1d2lBbGxKUE5xM0tNQzNyNmV6NmZOUGhfaHhDZjdqQW9rWHFmZk1VazdERTRpVjVScjZmTmNMMktGNVpaV0Z6QnF0QjQ5amRaZG1tS040dmcwZzFaNEtTVUl3ZTFrOGVINDlSS0pwN2p3SFk1MWRhM2JMaXlqNXd4U0pYcnpqMW5nLUdmcFR2V21heQ?oc=5",
-   "tag": "CAC 40",
-   "categorie": "eco",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "Croissance : la Banque de France assombrit l'horizon",
-   "source": "BFM Économie",
-   "date": "Fri, 18 Dec 2026 17:04:48 GMT",
-   "lien": "https://www.bfmtv.com/economie/replay-emissions/le-18h-eco/video-croissance-la-banque-de-france-assombrit-l-horizon_VN-202612180670.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "Les seuils techniques incontournables sur les marchés et les valeurs – 18/12",
-   "source": "BFM Économie",
-   "date": "Fri, 18 Dec 2026 17:04:41 GMT",
-   "lien": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/les-seuils-techniques-incontournables-sur-les-marches-et-les-valeurs-18-12_EN-202612180666.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Les seuils techniques incontournables sur les marchés et les valeurs - 18/12",
-   "source": "BFM Économie",
-   "date": "Fri, 18 Dec 2026 17:04:23 GMT",
-   "lien": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/video-les-seuils-techniques-incontournables-sur-les-marches-et-les-valeurs-18-12_VN-202612180668.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Le Cac 40 finit en hausse de 1% en ce jour des « quatre sorcières » - Les Echos",
-   "source": "Les Echos",
-   "date": "Fri, 18 Dec 2026 17:02:50 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNGpESWtlY2tBYjMxdF9CSFNyUWpYZTRqdVhwM3ZuakdqcDkyYWZreVpxeXZnMk5ad3pYY19NVXVtS2huSHUtak9qM0Jad2tNUUxqSW5hQnpOd0xDTGNlancxMG9QYkE3MzhqOUd0bjVka3A5REw0Sjc1SXJRaG1hRWdHWHVOMFdnRGpvYXc2Ml85MlFtN3lHODRrSVlhdEJuanJieERobmNEci1rb3plXy1RbW1tTkRkUHFwNmtuenpxQmpzTGNRdE9zbnNEUQ?oc=5",
-   "tag": "bourse",
-   "categorie": "eco",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "Stellantis/Renault : le match de l'automobile",
-   "source": "BFM Économie",
-   "date": "Fri, 18 Dec 2026 16:58:15 GMT",
-   "lien": "https://www.bfmtv.com/economie/video-stellantis-renault-le-match-de-l-automobile_VN-202612180659.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "CAC 40 : La Bourse de Paris limite ses pertes hebdomadaires - Zonebourse Suisse",
-   "source": "Zonebourse Suisse",
-   "date": "Fri, 18 Dec 2026 16:48:34 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmw1bnZmR3c5OTN4a0VrQ3IwNExWVVZwRDRvY3FFc0k0N2ZXNjJjOGhZMjk2dS12YWpFZi1pU0VxUGlJUmoteVhJSkhEeFEtZk5oampBNGdSTG8zOWdEVExtTENSYTBqVjQtbWZFTUlHTnB6YXZnTkJqVC1JTDhEcHFqdmRrcmRpTmxPang4Z3dFcEZybjhLcE95RUVqN3pTYllEQ0l5NmtlUDdhTWh3aFRXSjFMYlZn?oc=5",
-   "tag": "bourse",
-   "categorie": "eco",
-   "sentiment": "negative"
-  },
-  {
-   "titre": "CAC 40: La Bourse de Paris limite ses pertes hebdomadaires - ABC Bourse",
-   "source": "ABC Bourse",
-   "date": "Fri, 18 Dec 2026 16:47:58 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNUVuaE9FQmxpdXlNNGxzRUlEOWdod0JYc2J5UE9Wd1d3UTVjaE5pdjFkV1BBNGtfWG82bkpQVEVUZTczMF9tVlZxYnduUDZwUzg2NlMzRHpSRVhHbFJRN1J0UEpLa3VZMVVWYjl0ZDBGYWJlSHlZVF9WZW4tWVFIcnQySmJGVVF0MmRwcHBtM1JTdVhyaldmNE5PRURlR3c?oc=5",
-   "tag": "bourse",
-   "categorie": "eco",
-   "sentiment": "negative"
-  },
-  {
-   "titre": "France : Le Budget (enfin) adopté, et maintenant ?",
-   "source": "BFM Économie",
-   "date": "Fri, 18 Dec 2026 16:13:46 GMT",
-   "lien": "https://www.bfmtv.com/economie/video-france-le-budget-enfin-adopte-et-maintenant_VN-202612180625.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Une récession encore plus sévère que pendant le Covid: sous pression accrue de Washington depuis un an, le PIB de Cuba devrait dégringoler de 12% en 2026 selon son ministre de l'Économie",
-   "source": "BFM Économie",
-   "date": "Fri, 18 Dec 2026 16:07:48 GMT",
-   "lien": "https://www.bfmtv.com/economie/une-recession-encore-plus-severe-que-pendant-le-covid-sous-pression-accrue-de-washington-depuis-un-an-le-pib-de-cuba-devrait-degringoler-de-12-en-2026-selon-son-ministre-de-l-economie_AD-202612180617.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "negative"
-  },
-  {
-   "titre": "Le budget 2027 rassure, mais ne règle pas tout",
-   "source": "BFM Économie",
-   "date": "Fri, 18 Dec 2026 15:44:17 GMT",
-   "lien": "https://www.bfmtv.com/economie/video-le-budget-2027-rassure-mais-ne-regle-pas-tout_VN-202612180600.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "L'éco du monde : Le Budget (enfin) adopté, et maintenant ? – 18/12",
-   "source": "BFM Économie",
-   "date": "Fri, 18 Dec 2026 15:40:20 GMT",
-   "lien": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/l-eco-du-monde-le-budget-enfin-adopte-et-maintenant-18-12_EN-202612180593.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
   },
   {
    "titre": "Taux en hausse et inflation en embuscade, la BCE joue les équilibristes - Les Echos",
@@ -387,15 +333,6 @@
    "sentiment": "negative"
   },
   {
-   "titre": "Carmignac Patrimoine : les moteurs du renouveau - investir.ch",
-   "source": "investir.ch",
-   "date": "Thu, 22 Oct 2026 07:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOVAxbHhRN2dUS1ZoNFR6ZUY2NUJ0VDhpdTJLUU1FT19mbXQ2VVRZUmNsYUExX05raFV6WlhCa0F2WEtLbURTUzEzVThjbnFVc3Zqa0Z0RFpPSjRKMUFBbC1nMUpSMldtRG9wMEdUdEJBMDFOSkNtdUJORkJfZGVEYnRoTDQ?oc=5",
-   "tag": "Carmignac Patrimoine",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
-  {
    "titre": "Echiquier Artificial Intelligence — Fiche Fonds OPCVM - Zoom Invest",
    "source": "Zoom Invest",
    "date": "Mon, 11 May 2026 13:09:36 GMT",
@@ -437,6 +374,15 @@
    "date": "Fri, 17 Jun 2022 01:42:12 GMT",
    "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRW9ZNld4a3I5Tk0wcm5JY05SUDdqSi1VeDBLWFptNzJoR3ktNWxzZ3FUYWVjQW1JMlBkdUVBRkdDUTRKaXZ5Z2dhVXFBc3hzck9KVzBUUElyX1V0QzVPRDZwRjdLMVNKZU8ta2JzLWFaN3pXSWNIeXQ1NFhpR01qdHRSSFU1S3dmRmZJRDdkM2d1cnJZc3V5UUNkZ0hJUk9LV0FYNHBJSnZVbi1TaWVjUm9Gc2NwX3Job25HenF2OXlTLWQ4Y1BnVThVVmREOTRUclFaQlpNN0hTRzRTZVE?oc=5",
    "tag": "Carmignac Patrimoine",
+   "categorie": "uc",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Fonds DNCA Invest SRI Norden Europe - Banque Populaire",
+   "source": "Banque Populaire",
+   "date": "Wed, 12 Jan 2022 16:36:39 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUXl0NjdwQl9jcU1lQ1ZRRElGUGFwVFVrYnhoVG0xYXV3MlNZeTlTQmtCdEFqYkVfcWdOdFJJbTFWd3VKbVdoZmF0NjJsZkdrQlJRT0xGQmVwZmtId2ozZXQyNnlFOXpuM2lHWmFZN3RxQ21pem9ySnFVVVJFdHJKY01ZcURYZGhGYkxJ?oc=5",
+   "tag": "DNCA Invest SRI Norden Europe",
    "categorie": "uc",
    "sentiment": "neutre"
   }
