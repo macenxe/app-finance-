@@ -1,15 +1,6 @@
 {
- "genere": "2026-12-20T10:44:34.346Z",
+ "genere": "2026-12-20T16:04:14.213Z",
  "globales": [
-  {
-   "titre": "Le Cac 40 avance et la tech américaine s'apprête à consolider, Micron tempère l'enthousiasme après deux séances de rebond, Stellantis encore et toujours dans le rouge - Les Echos",
-   "source": "Les Echos",
-   "date": "Fri, 18 Dec 2026 11:46:37 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQSG01aE9YNGlqN182TlNPVXBVc2s3dGs1OG9hbEFQQ3AzeWFZWVoyOGFNeHViQjFnN3E1T29wc3R0blFCaXNZajd2Wjd6blpwQ0RCUUctMU9zNlUzN0ZfYlVpS0E2TTBvbWo1YXlpa3BGZVRpR1RLMW9MZ201MlIxWXdmdk05WFZocVYxaTJjQk1XNThodUJnSk9QQjR2eWpvYmgtaFdhOWdXZTF2UU1vSndIeVMwQllJb1hlQnZYVmdPVnJncXRDZ3lpQnl2UkdqNmRfdnZfNkV6dEpRbzJsY3U2MUNxbWV0eWhHMWItSkw4TFJjVmFfeEVoQ1l4cG9CQS15RjdHSE9TaDdhSWVYc1R3YTk4TVZHNUI2OTlEd3dGQzBkYXc1VTc4SzJPM21ReG9ydVRvc19SZV9CWjFCWHU1MVI2eW5YaHFUdmxKT2J0LTg?oc=5",
-   "tag": "Marchés",
-   "categorie": "globale",
-   "sentiment": "positive"
-  },
   {
    "titre": "Le Figaro : « Nous avons relevé les taux de la BCE de manière très mesurée » - Banque de France",
    "source": "Banque de France",
@@ -36,6 +27,15 @@
    "tag": "Marchés",
    "categorie": "globale",
    "sentiment": "positive"
+  },
+  {
+   "titre": "Le capital des sociétés françaises du CAC 40 est détenu à plus de 50 % par des investisseurs établis à l‘étranger - Banque de France",
+   "source": "Banque de France",
+   "date": "Wed, 16 Dec 2026 09:12:40 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdS1PZ2Etbjk2UlRzM1dPY3VuY0ZDWno3U2dRY0l0RWhSSUE1aC1aT0FXNnZLejc5Qk9QbVNFeTlaaVZwei16OVlXSEJKQm9TcTlHczBvLUZtSFFRcWVLWDd5NTJNV3hlcl90N3g1aUhibWZVbl9OeG9zMGZzQ1djOUZ4MFcyUlVocGRjLVktTWQwYURjU0d4eGpOVHpNSm5yeEJ0YjdnQjlMUFZ5RWl1TGpUcWpqaXExZGVCOHEyS3pubWRpZFpVSkx1WWpESmFJZFAzb3VB?oc=5",
+   "tag": "Marchés",
+   "categorie": "globale",
+   "sentiment": "neutre"
   },
   {
    "titre": "Les fleurons du CAC 40 restent détenus pour moitié par des investisseurs étrangers - Les Echos",
@@ -94,6 +94,15 @@
    "sentiment": "neutre"
   },
   {
+   "titre": "Action Rheinmetall AG | Cours RHM Bourse Xetra - Zonebourse",
+   "source": "Zonebourse",
+   "date": "Fri, 18 Dec 2026 16:37:14 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oWEVwU0FKaW9rdmRUcVFlWTF2eVpIeHJra1NhSmR3ZE5pUW4tR2pZRWFLQl9INXlKTXd0YVdYUVhzT3hSQ2xBZDFEcEVrSE5FVmtFenR2TVpTajR3UlE3ejloQnAxV3l2Nm55R2ViQQ?oc=5",
+   "tag": "Rheinmetall",
+   "categorie": "produits",
+   "sentiment": "neutre"
+  },
+  {
    "titre": "Le Cac 40 monte mais pas assez pour sauver une semaine qui s'annonce à nouveau négative - Les Echos",
    "source": "Les Echos",
    "date": "Fri, 18 Dec 2026 13:37:31 GMT",
@@ -101,15 +110,6 @@
    "tag": "CAC 40",
    "categorie": "produits",
    "sentiment": "positive"
-  },
-  {
-   "titre": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris - Boursorama",
-   "source": "Boursorama",
-   "date": "Fri, 18 Dec 2026 08:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
-   "tag": "Capgemini",
-   "categorie": "produits",
-   "sentiment": "neutre"
   },
   {
    "titre": "Automobile : pourquoi la spirale infernale se poursuit pour Stellantis en Bourse - Les Echos",
@@ -121,10 +121,10 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "Stellantis s'effondre en Bourse et vaut désormais moins que Renault - ABC Bourse",
-   "source": "ABC Bourse",
-   "date": "Wed, 16 Dec 2026 16:26:42 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnR0ODZYTXBKeXdlelFrSGk1M0JXSHhQbXVaUFMwT1llMnVNVzZSM0NnNkRKeFFZOFBtZTRSZnVrYVNZd25YNnRRanhObWhKY195dWEtOUxOdVZVN1ZmdDJXMGoySFpvVXJyV1pRZkJRSURPZzF4b0RpUkcyUjZTNVJmQ1pudmNqWGRZN3FrSzI5RmJ6RXZOOEtJQThjckJPQ2kxWkhWdVJjeTY2?oc=5",
+   "titre": "Stellantis : Signe de sa déchéance boursière (-71% en 2026), Stellantis pèse désormais moins en Bourse que Renault alors qu'il vend plus du double d'automobiles - BFM Bourse",
+   "source": "BFM Bourse",
+   "date": "Wed, 16 Dec 2026 11:40:06 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOTEUwY1lQcTFmQS1JcmFPWUNPRi1MQUZfemZQWF9Wbk5DY3NfN1hoZDVmdDZnX0s0VzZtQjk2RFdHYWg3TW1OWW5lMVNYbG1jUVJvRE1PY0FkRlpPRnoyQ2d6azJkUUdoR3FIZm9ETGhWNlRpOWNGdmZMd3dmRkRSSndya3VPZ3lRaEFaUWZWSjVMMnViTWQtSEZFSmlQbGx0Z3FBMjJ6VzFSLVpZZG03VmoxYU1iUlRad3N6anF0UkVySmEwVnhlWDN2YUNNczZzM2EyeGdubjhSWUNYOGlvODZUMlVpQ1NnTGtOMEVIYmhOSFM0bERMaDBmc0FEUTlWVXBicWJEaE1VVnJTcGt5RzRLOHNQR1lSWF9fVGtkZHVsTEJvN2RIbEFZN3lrSHNUQW91dzJIajRCUkRBNXRhSXBJZmpILXdvWW5j?oc=5",
    "tag": "Stellantis",
    "categorie": "produits",
    "sentiment": "negative"
@@ -132,20 +132,29 @@
  ],
  "eco": [
   {
+   "titre": "«L'inflation, c'est comme le cholestérol !» : l'alerte de Marc Touati après la nouvelle hausse des taux - Capital.fr",
+   "source": "Capital.fr",
+   "date": "Sun, 20 Dec 2026 14:17:52 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNT3MwY21EX25lQ3FGalBxV2NyRUhIZ2ZDQ2ZfSzJNUUFqdkJrQ1doSDVaNUY5bDBDV1RZRGt6RjNPNVBPcS15eUNHWUhLY0VRWXlla09TRG04RFNKT05Ga3Z1eFRYOE95T002c0dLdVdleEMxcENLM1gtTWV2R1U2S3lzZWJDRjA2WjZmMXRkdzRHWllteVd3S1ZfZXVKWlpTeVFFQzBTREljLTV4RElLaVVubGMtZF9nNFU3b2FNc0phRGNrWGhjbnRfVFlHakw3U2FUZVFkZUVKc1NnVzdn?oc=5",
+   "tag": "inflation zone euro",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "\"Maintenant, c'est l'Inde qui sert de dépotoir\": l'Europe veut se débarrasser des polluants éternels des poêles antiadhésives, l'Inde en profite pour en faire un business",
+   "source": "BFM Économie",
+   "date": "Sun, 20 Dec 2026 11:24:54 GMT",
+   "lien": "https://www.bfmtv.com/economie/international/maintenant-c-est-l-inde-qui-sert-de-depotoir-l-europe-veut-se-debarrasser-des-polluants-eternels-des-poeles-antiadhesives-l-inde-en-profite-pour-en-faire-un-business_AD-202612200175.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
+  {
    "titre": "350.000 personnes pourraient être concernées par cet incident: le gouvernement de la province canadienne de l'Alberta touché par une cyberattaque",
    "source": "BFM Économie",
    "date": "Sun, 20 Dec 2026 10:29:04 GMT",
    "lien": "https://www.bfmtv.com/economie/international/350-000-personnes-pourraient-etre-concernees-par-cet-incident-le-gouvernement-de-la-province-canadienne-de-l-alberta-touche-par-une-cyberattaque_AD-202612200153.html",
    "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Micron-STMicroelectronics : dans ce match à enjeu planétaire, un seul de ces grands fabricants de puces doit être acheté en Bourse, l’autre est à vendre - Investir Les Echos",
-   "source": "Investir Les Echos",
-   "date": "Sun, 20 Dec 2026 10:01:02 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNNjRrNjNUN2xzUUtIVkdWUDFxLVpHWXI5QVBlU2JLSW1GY1NhVXFjQjVJX0xyQmFfN3VDMTNaUnJ5NTJZWlFSS0xNeXRyeXBvcFVVOUl3QUdyQUpzZlhqNjBWZ3dITGx4RndzZVdqWnpOc1BKMWotbjVzb1VmaUtodWttWU5zZ3M1YjZBM2tmWkFxVFVMZDNDUGN4UG1zZk92UDlqR0NNLUNxeWFwZ1JQVjhFc1JnQzlPWThvTFhYSXBpVGE3cExBSFlGNWJCWndiZ2lTeTVEcC1xaUtBWHVyMjhubFQtS0pNdHp5VzFTS2xGQkMwWlJ3cDBEeV9xc0YtMFhGQjV1ZFRUTzhoLVZpcmF2dmUtRHU3UFhQWnZNdl92MHFGZGJWUVJDY2hpYnRrNGE2WWpvUnFfLXl2YWdFc1Zn?oc=5",
-   "tag": "bourse",
    "categorie": "eco",
    "sentiment": "neutre"
   },
@@ -166,33 +175,6 @@
    "tag": "BFM Économie",
    "categorie": "eco",
    "sentiment": "positive"
-  },
-  {
-   "titre": "\"On réglera nos comptes à la rentrée\": le budget de l'État à peine adopté est une \"catastrophe\" selon le président des chambres de commerce et d'industrie, qui anticipe un \"raz-de-marée social\"",
-   "source": "BFM Économie",
-   "date": "Sat, 19 Dec 2026 10:56:48 GMT",
-   "lien": "https://www.bfmtv.com/economie/economie-social/on-reglera-nos-comptes-a-la-rentree-le-budget-de-l-etat-a-peine-adopte-est-une-catastrophe-selon-le-president-des-chambres-de-commerce-et-d-industrie-qui-anticipe-un-raz-de-maree-social_AD-202612190198.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Volkswagen : la dynastie Porsche-Piëch est sous pression - Le Revenu",
-   "source": "Le Revenu",
-   "date": "Sat, 19 Dec 2026 10:45:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNGMwWV92cEhCVEdWM1RJTjQ3ZTBtSnRfWUFyOE83MmZGWUVjODVnNFhESGZ1ZDVaWlVHaTdfbm1sbTBoQkdsZ0E2TTdDZXNKVnQ4RnVYVDM0b1h1U2VLemU5endGa19mdFJULWFta3dQcWVRZUlXdTJWV09lMU1nUHFldjBCTFo3bHFjdF9uUE52NUdUdDRQZW10MEVvczltc2czZWlydUU5WjZtcGZtZ1JkTQ?oc=5",
-   "tag": "BCE taux",
-   "categorie": "eco",
-   "sentiment": "negative"
-  },
-  {
-   "titre": "Des médicaments ne seront plus du tout pris en charge: le gouvernement publie son arrêté qui acte une vague de déremboursements de l'Assurance maladie à partir du 1er janvier 2027",
-   "source": "BFM Économie",
-   "date": "Sat, 19 Dec 2026 10:20:57 GMT",
-   "lien": "https://www.bfmtv.com/economie/economie-social/des-medicaments-ne-seront-plus-du-tout-pris-en-charge-le-gouvernement-publie-son-arrete-qui-acte-une-vague-de-deremboursements-de-l-assurance-maladie-a-partir-du-1er-janvier-2027_AV-202612190183.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
   }
  ],
  "fiscal": [],
@@ -210,7 +192,7 @@
    "titre": "Point sur… Echiquier Artificial Intelligence | Décembre 2026 - La Financière de l'Echiquier",
    "source": "La Financière de l'Echiquier",
    "date": "Mon, 14 Dec 2026 15:29:20 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcWhjSU5QT3VVMzBGZ1VlM2xMQjdHZl9oT1hOSHNCeXBSX3RZd0ZyMDJyNzE2VnFTNkptRkV2NzgxQ2xqUWZhRGlOeDJ5QzNZbk5SZ3FpRUU2ek1FekhrTXdYY2hwcGI4X2M5U0xqZGNmTWFnc0RLUDRlbHYxRWhLWkFncnlmMHE0ZFkwMlhWMVY1S2dsbFJRdVFTa3kzTDRCQzhid0QtNllpdlZXZ3c?oc=5",
+   "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa3hkWnB0c2NIV1R2QjV4bDQxMzhqQ1lzMFYtNHB1TFZyX3p1RHB0MWJ2ZnBVY05ROXJKQWFFZWNHWlFKUlVyT2ZLZk15b2VWSTRTMXhxYXU0NkZ0TG55TDVJeXFER2JuU012RjlzN19VR19JM1ZCQnFMSXFWNjJ3bmwxTGlrb05zZWJ4WUU2cVRJcTdoRTdFczVFTm5tc1lkd0NwdDJn?oc=5",
    "tag": "Echiquier Artificial Intelligence",
    "categorie": "uc",
    "sentiment": "neutre"
@@ -248,15 +230,6 @@
    "date": "Wed, 25 Nov 2026 08:00:00 GMT",
    "lien": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZDMxblhjMlA5OEhIb0ZhQmw1cktHdEFDdkZJZmZiODRrbDlmaEpQNlVPTHFrdnFwX1M0aGFhWFpkLWdpb3JIYjUtdU9BWXdaS1ZpcnFsQTJXX3NYcXV5VEY0cHYteGw2bmwxdWpoZFczZWlmZkpmbC1EQ1RjdUtzNDczUW9FSlVHQnhXTTFfQ3JrYk9tSUNxZTUwTS01RENNUkxINTBIb3ZMV0F0TGl2Q1ZaVE9OS2lPSVNJVGdCaHB3QQ?oc=5",
    "tag": "Magellan",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Fonds DNCA Invest SRI Europe Growth - Banque Populaire",
-   "source": "Banque Populaire",
-   "date": "Sat, 21 Nov 2026 08:17:03 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcm1jMDVaMlB2WGFwU2NoN1l4aGxfZ0pzQnNWc0ZSdGZfNDZvMW1GRjNsbWMyYkRjV1lIdjk4enV6N3RUYWJkWkhIbjlNMlhtNURYRk5mQnE4dlotYWtLYnF0dlN6YnJheUdCMXJ2U1RBVjgzX0N3ZFlRcm5KUHA5NTFOVnQ5TkpKUngw?oc=5",
-   "tag": "DNCA Invest SRI Europe Growth",
    "categorie": "uc",
    "sentiment": "neutre"
   },
@@ -320,6 +293,15 @@
    "date": "Wed, 12 Jan 2022 16:36:39 GMT",
    "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUXl0NjdwQl9jcU1lQ1ZRRElGUGFwVFVrYnhoVG0xYXV3MlNZeTlTQmtCdEFqYkVfcWdOdFJJbTFWd3VKbVdoZmF0NjJsZkdrQlJRT0xGQmVwZmtId2ozZXQyNnlFOXpuM2lHWmFZN3RxQ21pem9ySnFVVVJFdHJKY01ZcURYZGhGYkxJ?oc=5",
    "tag": "DNCA Invest SRI Norden Europe",
+   "categorie": "uc",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Fonds DNCA Invest SRI Europe Growth - Banque Populaire",
+   "source": "Banque Populaire",
+   "date": "Wed, 12 Jan 2022 08:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcm1jMDVaMlB2WGFwU2NoN1l4aGxfZ0pzQnNWc0ZSdGZfNDZvMW1GRjNsbWMyYkRjV1lIdjk4enV6N3RUYWJkWkhIbjlNMlhtNURYRk5mQnE4dlotYWtLYnF0dlN6YnJheUdCMXJ2U1RBVjgzX0N3ZFlRcm5KUHA5NTFOVnQ5TkpKUngw?oc=5",
+   "tag": "DNCA Invest SRI Europe Growth",
    "categorie": "uc",
    "sentiment": "neutre"
   },
