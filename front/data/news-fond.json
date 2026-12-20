@@ -1,15 +1,6 @@
 {
- "genere": "2026-12-19T22:57:20.030Z",
+ "genere": "2026-12-20T10:44:34.346Z",
  "globales": [
-  {
-   "titre": "Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse",
-   "source": "BFM Bourse",
-   "date": "Fri, 18 Dec 2026 18:32:07 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aTnc0Rjh1VDBYdE4taXhhQnBSV3BBZzd2UlhaMEVUWmJtQnBHYWlUMmpxWVB1Vm9YaWVxTnc3Qkg?oc=5",
-   "tag": "Marchés",
-   "categorie": "globale",
-   "sentiment": "neutre"
-  },
   {
    "titre": "Le Cac 40 avance et la tech américaine s'apprête à consolider, Micron tempère l'enthousiasme après deux séances de rebond, Stellantis encore et toujours dans le rouge - Les Echos",
    "source": "Les Echos",
@@ -34,6 +25,15 @@
    "date": "Thu, 17 Dec 2026 13:17:31 GMT",
    "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQVZkNjh4U2xDZTZ4cnBOUVNlcXM4N0xFMnlkek9BdGpCZUdtUnZablJhTjZ5Yi16dmFQY0o4ZkZxeUlIcnltOEdIWFlGdUpRM0Qwa0JoazRBSXZlNEE2elIwYTEzSFp1THlmNFltdVBMX2RTRjktVEVBMFRHOHgzQkZ6RFpLUmdKTEZ5RjhZeWFTQ2pxWmpQYkhCOWlSV2Q5V1B6eFE2ODN4VmptZEdjZnAyRzFOY2k3WlFRNTRmYw?oc=5",
    "tag": "BCE / Taux",
+   "categorie": "globale",
+   "sentiment": "positive"
+  },
+  {
+   "titre": "Cac 40 : L’indice parisien a ouvert la séance en hausse de +0.46% - BFM Bourse",
+   "source": "BFM Bourse",
+   "date": "Thu, 17 Dec 2026 08:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeUxIcV9QV3NVZmNucE52cjJiOU9IZHdudm5jekd0NWxjbzU2NEgza2psRlBDczI5X0hwd0RvOGFuaEJ2Y0JDZFZCZTJmYmxuU201TVpFX0ZvY2FTOENrMW55Q3lQYXkyRTc3STlROU1pR1ltU3hJOXVnZWJKeEJGZHRCeUdsOVNyNUdtZTFmQU1GV0pHNVdLTDd6aEt6X0lPV191aWRqbm9CeW0xeEg3aFlXRzQ1em5wUWtwMGZLMmVnX3M5ZUZSSHdR?oc=5",
+   "tag": "Marchés",
    "categorie": "globale",
    "sentiment": "positive"
   },
@@ -67,6 +67,15 @@
  ],
  "produits": [
   {
+   "titre": "CAC 40, Orange, Air France-KLM, Dassault Aviation… les actions en Bourse au programme de Momentum - Capital.fr",
+   "source": "Capital.fr",
+   "date": "Sat, 19 Dec 2026 07:30:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ3lhR2NEUkJoQnoxWVRRakNUbjdvSUM3WGRfUlE4aEE3YWZlMHdqUnBkM0RkZXlYb291MGpZdUkxU2I2UExpY3d6OGxoYXZPNWFHMDhLOE96M1lZeU56cFJKY2N3cHRqUE5rc2JhSFp2dklBSUctMEJud1NEWEZCakdvTVJYbXpOU0dSTXZfc05nWXd5Y0NSbFZKVkZHcGxOWWR5RzZBRjVJN2l5MUZ2WHJEZW5jWTNRTl9NY3hGeW1VcUxRNV9oUzlhOGJyYW9iUlpINzlLdF8wNEhw?oc=5",
+   "tag": "CAC 40",
+   "categorie": "produits",
+   "sentiment": "neutre"
+  },
+  {
    "titre": "Le Cac 40 finit en hausse de 1% en ce jour des « quatre sorcières » - Les Echos",
    "source": "Les Echos",
    "date": "Fri, 18 Dec 2026 16:58:30 GMT",
@@ -74,6 +83,15 @@
    "tag": "CAC 40",
    "categorie": "produits",
    "sentiment": "positive"
+  },
+  {
+   "titre": "STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris - Boursorama",
+   "source": "Boursorama",
+   "date": "Fri, 18 Dec 2026 16:39:09 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NR0Rfci13d0ZjSVNlQXVlSU5WdG9HZTJmNTRzZ1BhWXhiQzlKa1diY25Ebi1KS0ZiN0NLWENYOTRFOUtLRjVvWmRsdk1NUS0zblRQeg?oc=5",
+   "tag": "Stellantis",
+   "categorie": "produits",
+   "sentiment": "neutre"
   },
   {
    "titre": "Le Cac 40 monte mais pas assez pour sauver une semaine qui s'annonce à nouveau négative - Les Echos",
@@ -110,18 +128,27 @@
    "tag": "Stellantis",
    "categorie": "produits",
    "sentiment": "negative"
-  },
-  {
-   "titre": "Stellantis : Signe de sa déchéance boursière (-71% en 2026), Stellantis pèse désormais moins en Bourse que Renault alors qu'il vend plus du double d'automobiles - BFM Bourse",
-   "source": "BFM Bourse",
-   "date": "Wed, 16 Dec 2026 11:40:06 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOTEUwY1lQcTFmQS1JcmFPWUNPRi1MQUZfemZQWF9Wbk5DY3NfN1hoZDVmdDZnX0s0VzZtQjk2RFdHYWg3TW1OWW5lMVNYbG1jUVJvRE1PY0FkRlpPRnoyQ2d6azJkUUdoR3FIZm9ETGhWNlRpOWNGdmZMd3dmRkRSSndya3VPZ3lRaEFaUWZWSjVMMnViTWQtSEZFSmlQbGx0Z3FBMjJ6VzFSLVpZZG03VmoxYU1iUlRad3N6anF0UkVySmEwVnhlWDN2YUNNczZzM2EyeGdubjhSWUNYOGlvODZUMlVpQ1NnTGtOMEVIYmhOSFM0bERMaDBmc0FEUTlWVXBicWJEaE1VVnJTcGt5RzRLOHNQR1lSWF9fVGtkZHVsTEJvN2RIbEFZN3lrSHNUQW91dzJIajRCUkRBNXRhSXBJZmpILXdvWW5j?oc=5",
-   "tag": "Stellantis",
-   "categorie": "produits",
-   "sentiment": "negative"
   }
  ],
  "eco": [
+  {
+   "titre": "350.000 personnes pourraient être concernées par cet incident: le gouvernement de la province canadienne de l'Alberta touché par une cyberattaque",
+   "source": "BFM Économie",
+   "date": "Sun, 20 Dec 2026 10:29:04 GMT",
+   "lien": "https://www.bfmtv.com/economie/international/350-000-personnes-pourraient-etre-concernees-par-cet-incident-le-gouvernement-de-la-province-canadienne-de-l-alberta-touche-par-une-cyberattaque_AD-202612200153.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Micron-STMicroelectronics : dans ce match à enjeu planétaire, un seul de ces grands fabricants de puces doit être acheté en Bourse, l’autre est à vendre - Investir Les Echos",
+   "source": "Investir Les Echos",
+   "date": "Sun, 20 Dec 2026 10:01:02 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNNjRrNjNUN2xzUUtIVkdWUDFxLVpHWXI5QVBlU2JLSW1GY1NhVXFjQjVJX0xyQmFfN3VDMTNaUnJ5NTJZWlFSS0xNeXRyeXBvcFVVOUl3QUdyQUpzZlhqNjBWZ3dITGx4RndzZVdqWnpOc1BKMWotbjVzb1VmaUtodWttWU5zZ3M1YjZBM2tmWkFxVFVMZDNDUGN4UG1zZk92UDlqR0NNLUNxeWFwZ1JQVjhFc1JnQzlPWThvTFhYSXBpVGE3cExBSFlGNWJCWndiZ2lTeTVEcC1xaUtBWHVyMjhubFQtS0pNdHp5VzFTS2xGQkMwWlJ3cDBEeV9xc0YtMFhGQjV1ZFRUTzhoLVZpcmF2dmUtRHU3UFhQWnZNdl92MHFGZGJWUVJDY2hpYnRrNGE2WWpvUnFfLXl2YWdFc1Zn?oc=5",
+   "tag": "bourse",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
   {
    "titre": "Le ministre de l'Action et des Comptes publics annonce que le gouvernement pourrait geler les nouveaux crédits début 2027",
    "source": "BFM Économie",
@@ -150,46 +177,19 @@
    "sentiment": "neutre"
   },
   {
+   "titre": "Volkswagen : la dynastie Porsche-Piëch est sous pression - Le Revenu",
+   "source": "Le Revenu",
+   "date": "Sat, 19 Dec 2026 10:45:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNGMwWV92cEhCVEdWM1RJTjQ3ZTBtSnRfWUFyOE83MmZGWUVjODVnNFhESGZ1ZDVaWlVHaTdfbm1sbTBoQkdsZ0E2TTdDZXNKVnQ4RnVYVDM0b1h1U2VLemU5endGa19mdFJULWFta3dQcWVRZUlXdTJWV09lMU1nUHFldjBCTFo3bHFjdF9uUE52NUdUdDRQZW10MEVvczltc2czZWlydUU5WjZtcGZtZ1JkTQ?oc=5",
+   "tag": "BCE taux",
+   "categorie": "eco",
+   "sentiment": "negative"
+  },
+  {
    "titre": "Des médicaments ne seront plus du tout pris en charge: le gouvernement publie son arrêté qui acte une vague de déremboursements de l'Assurance maladie à partir du 1er janvier 2027",
    "source": "BFM Économie",
    "date": "Sat, 19 Dec 2026 10:20:57 GMT",
    "lien": "https://www.bfmtv.com/economie/economie-social/des-medicaments-ne-seront-plus-du-tout-pris-en-charge-le-gouvernement-publie-son-arrete-qui-acte-une-vague-de-deremboursements-de-l-assurance-maladie-a-partir-du-1er-janvier-2027_AV-202612190183.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Les mastodontes français Thales et Safran y ont contribué: pourquoi les transactions mondiales dans le secteur de la défense ont explosé de 86% en un an jusqu’à atteindre un niveau record en 2026",
-   "source": "BFM Économie",
-   "date": "Sat, 19 Dec 2026 09:45:36 GMT",
-   "lien": "https://www.bfmtv.com/economie/entreprises/defense/les-mastodontes-francais-thales-et-safran-y-ont-contribue-pourquoi-les-transactions-mondiales-dans-le-secteur-de-la-defense-ont-explose-de-86-en-un-an-jusqu-a-atteindre-un-niveau-record-en-2026_AV-202612190173.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "Taux du Livret A : au moins 2,5% au 1er février 2027, selon la formule de calcul - Capital.fr",
-   "source": "Capital.fr",
-   "date": "Sat, 19 Dec 2026 09:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRW4yUFpXVlBMd0FCQ3A1STBTSlA4U2xfZVdtcVF4REROcWx3VmwtcExmZGMtb0tGMzRuQ2NIblZlVjV5d1VGdWROZ0tPY0VoYmhWcXhmbXRLS28tYTVySVJrVG51YXZ0enJOSTBIb0lpdy1JbFhPNXZLdGI3YjJXTm44ZHc4cHpfUXo4NHVNbjlENTZvTndTTGM2U3JQSEItRnk4Ym95RjVfMzlhdXJsQldJa3NhN00za0pr?oc=5",
-   "tag": "BCE taux",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "CAC 40, Orange, Air France-KLM, Dassault Aviation… les actions en Bourse au programme de Momentum - Capital.fr",
-   "source": "Capital.fr",
-   "date": "Sat, 19 Dec 2026 07:30:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ3lhR2NEUkJoQnoxWVRRakNUbjdvSUM3WGRfUlE4aEE3YWZlMHdqUnBkM0RkZXlYb291MGpZdUkxU2I2UExpY3d6OGxoYXZPNWFHMDhLOE96M1lZeU56cFJKY2N3cHRqUE5rc2JhSFp2dklBSUctMEJud1NEWEZCakdvTVJYbXpOU0dSTXZfc05nWXd5Y0NSbFZKVkZHcGxOWWR5RzZBRjVJN2l5MUZ2WHJEZW5jWTNRTl9NY3hGeW1VcUxRNV9oUzlhOGJyYW9iUlpINzlLdF8wNEhw?oc=5",
-   "tag": "BCE taux",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Le prosecco détrône le champagne dans les supermarchés français",
-   "source": "BFM Économie",
-   "date": "Sat, 19 Dec 2026 05:59:17 GMT",
-   "lien": "https://www.bfmtv.com/economie/video-le-prosecco-detrone-le-champagne-dans-les-supermarches-francais_VN-202612190093.html",
    "tag": "BFM Économie",
    "categorie": "eco",
    "sentiment": "neutre"
@@ -270,15 +270,6 @@
    "sentiment": "negative"
   },
   {
-   "titre": "Echiquier Artificial Intelligence — Fiche Fonds OPCVM - Zoom Invest",
-   "source": "Zoom Invest",
-   "date": "Mon, 11 May 2026 13:09:36 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zVzZlSkhGZVR4ZWVwek9VSFFzWmRQR0R2Q255dXMwUEZ6T25feHVZeWQ1TWVGZ1FHV2pXMWRObkhTM1VTZnZvY0l5U19XWjV4dFM5QWJDenB0LTZCYzVPQjkzZDQ3LW1EVDE5TE93eVF0ZVQyTGtYc3R5Q0NuX00?oc=5",
-   "tag": "Echiquier Artificial Intelligence",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
-  {
    "titre": "« Carmignac Patrimoine : notre flexibilité nous a permis de capter le rebond des marchés » - Club Patrimoine",
    "source": "Club Patrimoine",
    "date": "Wed, 06 May 2026 07:00:00 GMT",
@@ -311,6 +302,15 @@
    "date": "Fri, 17 Jun 2022 01:42:12 GMT",
    "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRW9ZNld4a3I5Tk0wcm5JY05SUDdqSi1VeDBLWFptNzJoR3ktNWxzZ3FUYWVjQW1JMlBkdUVBRkdDUTRKaXZ5Z2dhVXFBc3hzck9KVzBUUElyX1V0QzVPRDZwRjdLMVNKZU8ta2JzLWFaN3pXSWNIeXQ1NFhpR01qdHRSSFU1S3dmRmZJRDdkM2d1cnJZc3V5UUNkZ0hJUk9LV0FYNHBJSnZVbi1TaWVjUm9Gc2NwX3Job25HenF2OXlTLWQ4Y1BnVThVVmREOTRUclFaQlpNN0hTRzRTZVE?oc=5",
    "tag": "Carmignac Patrimoine",
+   "categorie": "uc",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Fonds CPR Global Silver Age - Banque Populaire",
+   "source": "Banque Populaire",
+   "date": "Fri, 11 Feb 2022 08:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQXy01M0NVUTVPaVF3NFFraC1OazB2VUVlU3Y1TUhGWm1nc1E2RGdYdy1yaTBRdHVISVowVGFBZkpFY2RIZk0tREZYVnk1djIwOVRsU21sUk1ZX2NvOGhvS2tkeFBOZERPOUJ6VnB1elplQnRweU5LQkpBTHprTXAzOW8zNlYxYVd6VDQ5QWloUFg1WGFJOVkzTEQ4ZUM?oc=5",
+   "tag": "CPR Global Silver Age",
    "categorie": "uc",
    "sentiment": "neutre"
   },
