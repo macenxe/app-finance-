@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-20T19:58:30.021Z",
+ "genere": "2026-12-20T23:24:59.200Z",
  "globales": [
   {
    "titre": "Le Cac 40 monte mais pas assez pour sauver une semaine qui s'annonce à nouveau négative - Les Echos",
@@ -29,20 +29,20 @@
    "sentiment": "neutre"
   },
   {
+   "titre": "Cac 40 : L’indice parisien a ouvert la séance en baisse de -0.03% - BFM Bourse",
+   "source": "BFM Bourse",
+   "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOOFVrSkpuVE1NLXB0YmFCSmdxU0h3dE1tMWZ5TktHQmtFcWxBVXlHWkFPU2h1Y0dtUzg4MlNDMG9OLURuUHJKa0ZxWFRqcWU1cDVlTHBSeXBjNTF6QkN1MzY3U1NTWEllMXFmemJiVE9qVlQxSXlGWnpIN081cXN4bVVacl9YY0xoT2pNUS1GTXdYeEEyU21zTlhxOTdvSkQ5WkppdEZ0c1RoeDF0Z0Y0VFFEd29hQmIyQ0ZodnVJcWpGQkhXeDBySlh3?oc=5",
+   "tag": "Marchés",
+   "categorie": "globale",
+   "sentiment": "negative"
+  },
+  {
    "titre": "Inquiète de l'évolution de l'inflation, la BCE relève ses taux pour la troisième fois de l'année - Les Echos",
    "source": "Les Echos",
    "date": "Thu, 17 Dec 2026 13:17:31 GMT",
    "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQVZkNjh4U2xDZTZ4cnBOUVNlcXM4N0xFMnlkek9BdGpCZUdtUnZablJhTjZ5Yi16dmFQY0o4ZkZxeUlIcnltOEdIWFlGdUpRM0Qwa0JoazRBSXZlNEE2elIwYTEzSFp1THlmNFltdVBMX2RTRjktVEVBMFRHOHgzQkZ6RFpLUmdKTEZ5RjhZeWFTQ2pxWmpQYkhCOWlSV2Q5V1B6eFE2ODN4VmptZEdjZnAyRzFOY2k3WlFRNTRmYw?oc=5",
    "tag": "BCE / Taux",
-   "categorie": "globale",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "Cac 40 : L’indice parisien a ouvert la séance en hausse de +0.46% - BFM Bourse",
-   "source": "BFM Bourse",
-   "date": "Thu, 17 Dec 2026 08:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeUxIcV9QV3NVZmNucE52cjJiOU9IZHdudm5jekd0NWxjbzU2NEgza2psRlBDczI5X0hwd0RvOGFuaEJ2Y0JDZFZCZTJmYmxuU201TVpFX0ZvY2FTOENrMW55Q3lQYXkyRTc3STlROU1pR1ltU3hJOXVnZWJKeEJGZHRCeUdsOVNyNUdtZTFmQU1GV0pHNVdLTDd6aEt6X0lPV191aWRqbm9CeW0xeEg3aFlXRzQ1em5wUWtwMGZLMmVnX3M5ZUZSSHdR?oc=5",
-   "tag": "Marchés",
    "categorie": "globale",
    "sentiment": "positive"
   },
@@ -112,6 +112,15 @@
    "sentiment": "neutre"
   },
   {
+   "titre": "Cac 40 : L’indice parisien a ouvert la séance en hausse de +0.46% - BFM Bourse",
+   "source": "BFM Bourse",
+   "date": "Thu, 17 Dec 2026 08:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeUxIcV9QV3NVZmNucE52cjJiOU9IZHdudm5jekd0NWxjbzU2NEgza2psRlBDczI5X0hwd0RvOGFuaEJ2Y0JDZFZCZTJmYmxuU201TVpFX0ZvY2FTOENrMW55Q3lQYXkyRTc3STlROU1pR1ltU3hJOXVnZWJKeEJGZHRCeUdsOVNyNUdtZTFmQU1GV0pHNVdLTDd6aEt6X0lPV191aWRqbm9CeW0xeEg3aFlXRzQ1em5wUWtwMGZLMmVnX3M5ZUZSSHdR?oc=5",
+   "tag": "CAC 40",
+   "categorie": "produits",
+   "sentiment": "positive"
+  },
+  {
    "titre": "Automobile : pourquoi la spirale infernale se poursuit pour Stellantis en Bourse - Les Echos",
    "source": "Les Echos",
    "date": "Wed, 16 Dec 2026 17:01:15 GMT",
@@ -132,10 +141,19 @@
  ],
  "eco": [
   {
-   "titre": "Alphabet verse 362 millions de dollars d'impôts dans l'UE hors Irlande, malgré 100 milliards de dollars de ven - Boursorama",
-   "source": "Boursorama",
-   "date": "Sun, 20 Dec 2026 19:05:27 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPTW1ScDdhVVN0bkNhem9vVXpqTlpJaG5BMk0yck5Lcm9aVnJuT0J3WkVwcUFfWW9zaC1GcmRQcUd1X0NmRXNpYU1mNTI1TE5uVWw3OVR6Wk9vMFcxX0lIc0tLN0lkbFdvR2Y0S2t1MWVSa2JUMEVCSjdaUm0wNnhaa1hDQ3RvMVZlSzF6cVQxU0Q1RW9QLWlkZlA3ZUtzLURRMWpTVFdtQXltbWNYd2h4anExVUdvSldRMWsyWWZzQ19hZ0tfMFlxWVdPNVdXM1ZmX1Nwdnk5UjVwNEdiOVFxcVJLWktVTlAyQjNrZEFzYkpEUm4wSjVmUEoxMlVBajRqSWtOUmlGZmwyU19JR09jcmdEV1ZjMkQxdGgtQTF4RFhfd0c0X29J0gGsAkFVX3lxTE5MNWRONW1GSHRHcVctclhwbEFZLUtZeE04WVRGNXR1cUdyUW12NV9ucjZzWlRGbkFpT2F1bmRjM3l1TGJ3d1FDVHBxWWM2NFJJYkRsTkM4bzByOVRxRlNaLWQ1Y2J5M0hWNU94X0dSTnZ4SldZcHBRRDRtVHRUMGIwUnNNMWltbEU0WmZCcnpsTEd5X0wzQ1JHT1F4S09oTDRzcjRNRHVmS0JyazFqTVB5eTRwQXJmdmlaSkNPdlEtaVdEb19kSEtQdEwzVzcxRy1LR0RBZGI4SG1venBfLTNNSVFCWUdoSU8xTm1fQnlGNWZra2c2enE1M0NadHQ3RC1GZF9yYU5aLWEzMG9XT2VGTU9PVGtGTlVUQUFBRTFEMTFCYzc0dFNKX3VjYQ?oc=5",
+   "titre": "Pernod Ricard India dépose confidentiellement son dossier en vue d’une introduction en bourse (IPO) - Zonebourse Suisse",
+   "source": "Zonebourse Suisse",
+   "date": "Sun, 20 Dec 2026 23:17:27 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNenFDZEJZTW41cjItOWd2SzZUWVZ5SzhfUEVPMUVjZEhoVUN6eDJ1RVlaVkZfeTFlZWNhUnMyYmUtcVdoZXQ0TTJNOWZOS1NrMVIzN3EzZktGRldzdUI1Y01EQzNmU21EVnQ4VmpoUDRnMkx5Y0NTS2p4X3hjMTJCb3dodVdpSG0yUzZibENyYVl2WjdacTJ5QTY2TEVRY3gwVktyYTZ3M3NoVlc4X0ViMHk1NTNmVW1yR1QwSTNiak05SkpweTMxN3BkYXJpRmZuNHhkczNtNGdkV25kRC1JZmw3X3pTbjNPQzBhWHhLWQ?oc=5",
+   "tag": "bourse",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Avant-Bourse de l’Australian Securities Exchange (ASX) : les actions australiennes devraient progresser, portées par la flambée du pétrole ; Pro Medicus décroche un contrat de 288 millions de dollars australiens avec Advocate Health - Zonebourse Suisse",
+   "source": "Zonebourse Suisse",
+   "date": "Sun, 20 Dec 2026 22:56:14 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNYWpIWnBRdllyeFRLeF9WLVVtMmZkZWg0R0NxN0d0Qnkyd05fUkRvbTZ4a2xfZWQ3Q3pFdjc5WUJKbkMtcjVmLUJNd3VydkxlNGlqS0RERW52c19lTlVON1FoeVMySUQ4UlQ5RjhHVVVDeWxuREJtME1CNXd2X3dQVS1OME9fRXU3cGVEQWJOVTRTSGs3SnBvVl9XQU5MTTBNenNYYTFlaE50QjZlcEh1emZkZUlDNmtZWU1KTDVpcEUwZnhUUkV4Q0I2V3J4Q3FYUXJOVE9vaF9pZ0tuWWJnQjU3MDlKMk1mT1VZ?oc=5",
    "tag": "bourse",
    "categorie": "eco",
    "sentiment": "neutre"
@@ -252,6 +270,15 @@
    "sentiment": "neutre"
   },
   {
+   "titre": "Fonds DNCA Invest SRI Europe Growth - Banque Populaire",
+   "source": "Banque Populaire",
+   "date": "Sat, 21 Nov 2026 08:17:03 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcm1jMDVaMlB2WGFwU2NoN1l4aGxfZ0pzQnNWc0ZSdGZfNDZvMW1GRjNsbWMyYkRjV1lIdjk4enV6N3RUYWJkWkhIbjlNMlhtNURYRk5mQnE4dlotYWtLYnF0dlN6YnJheUdCMXJ2U1RBVjgzX0N3ZFlRcm5KUHA5NTFOVnQ5TkpKUngw?oc=5",
+   "tag": "DNCA Invest SRI Europe Growth",
+   "categorie": "uc",
+   "sentiment": "neutre"
+  },
+  {
    "titre": "Au MotoPark, le restaurant \"Le R\" se réinvente et devient \"Magellan\" - Midi Libre",
    "source": "Midi Libre",
    "date": "Sat, 21 Nov 2026 08:00:00 GMT",
@@ -311,15 +338,6 @@
    "date": "Wed, 12 Jan 2022 16:36:39 GMT",
    "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUXl0NjdwQl9jcU1lQ1ZRRElGUGFwVFVrYnhoVG0xYXV3MlNZeTlTQmtCdEFqYkVfcWdOdFJJbTFWd3VKbVdoZmF0NjJsZkdrQlJRT0xGQmVwZmtId2ozZXQyNnlFOXpuM2lHWmFZN3RxQ21pem9ySnFVVVJFdHJKY01ZcURYZGhGYkxJ?oc=5",
    "tag": "DNCA Invest SRI Norden Europe",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Fonds DNCA Invest SRI Europe Growth - Banque Populaire",
-   "source": "Banque Populaire",
-   "date": "Wed, 12 Jan 2022 08:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcm1jMDVaMlB2WGFwU2NoN1l4aGxfZ0pzQnNWc0ZSdGZfNDZvMW1GRjNsbWMyYkRjV1lIdjk4enV6N3RUYWJkWkhIbjlNMlhtNURYRk5mQnE4dlotYWtLYnF0dlN6YnJheUdCMXJ2U1RBVjgzX0N3ZFlRcm5KUHA5NTFOVnQ5TkpKUngw?oc=5",
-   "tag": "DNCA Invest SRI Europe Growth",
    "categorie": "uc",
    "sentiment": "neutre"
   },
