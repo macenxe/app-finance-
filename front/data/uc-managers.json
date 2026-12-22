@@ -831,7 +831,7 @@
    "note": 4,
    "risque": 4
   },
-  "FR0010286013": {
+  "LU3355967061": {
    "gerants": [
     {
      "nom": "Louis D'Arvieu",
@@ -841,8 +841,8 @@
    "fraisCourants": 1.7,
    "societe": "Amiral Gestion",
    "structure": "SICAV",
-   "note": 1,
-   "risque": 2
+   "note": null,
+   "risque": null
   },
   "LU2147879543": {
    "gerants": [
@@ -915,31 +915,6 @@
    "structure": "SICAV",
    "note": 3,
    "risque": 2
-  },
-  "LU3129990134": {
-   "gerants": [
-    {
-     "nom": "Janis Heck",
-     "depuis": "2025-08-04"
-    },
-    {
-     "nom": "Haiyan Ding",
-     "depuis": "2025-08-04"
-    },
-    {
-     "nom": "Daniel Hagemann",
-     "depuis": "2025-08-04"
-    },
-    {
-     "nom": "Alexis Renault",
-     "depuis": "2025-08-04"
-    }
-   ],
-   "fraisCourants": null,
-   "societe": "ODDO BHF Asset Management SAS",
-   "structure": "SICAV",
-   "note": null,
-   "risque": null
   },
   "FR0013367265": {
    "gerants": [

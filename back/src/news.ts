@@ -45,7 +45,7 @@ const MOTS_IMPACT = [
   'hausse','baisse','chute','rebond','record','correction','volatilité','spread',
   'obligation','dette','souverain','swap','irs','liquidité','crédit',
   'secteur bancaire','banques','énergie','défense','technologie',
-  'capgemini','stellantis','rheinmetall',
+  'capgemini','stellantis','rheinmetall','pernod',
   // Régulation & produits structurés
   'régulation','réglementation','amf','esma','mifid','directive','prospectus',
   'produit structuré','produits structurés','structuré','structurés','autocall','commercialisation',
@@ -142,9 +142,9 @@ const fluxGlobaux = (max: number): Flux[] => FLUX_GLOBAUX_DEFS.map(({ q, tag, ta
 
 // Flux par sous-jacent — requêtes orientées bourse et résultats
 const FLUX_PRODUITS_DEFS: { q: string; tag: string; tagParMot?: Record<string, string> }[] = [
-  { q: 'Stellantis OR Capgemini OR Rheinmetall bourse', tag: 'Sous-jacents',
+  { q: 'Stellantis OR Capgemini OR Rheinmetall OR "Pernod Ricard" bourse', tag: 'Sous-jacents',
     tagParMot: { stellantis: 'Stellantis',
-                 capgemini: 'Capgemini', rheinmetall: 'Rheinmetall' } },
+                 capgemini: 'Capgemini', rheinmetall: 'Rheinmetall', pernod: 'Pernod Ricard' } },
   { q: '"CAC 40" OR "Stoxx Banks" analyse', tag: 'CAC 40',
     tagParMot: { 'stoxx banks': 'ES Banks', 'secteur bancaire': 'ES Banks' } },
 ];
@@ -233,7 +233,6 @@ const FLUX_UC_FONDS = [
   'Conservateur Rendement Flexible', 'Conservateur Reverso', 'CPR Croissance Réactive', 'DNCA Invest Convertibles',
   'Eurose', 'R-co Valor', 'Sextant Grand Large', 'Tikehau International Cross Assets',
   'Conservateur Obligations Court Terme', 'Palatine Monétaire Court Terme', 'Tikehau Short Duration',
-  'ODDO BHF Global Target 2031',
   'R-co Valor Balanced', 'Moneta Long Short', 'Lazard Japanese Strategic Equity', 'Lazard Sovereignty Europe',
   'Carmignac Long-Short European Equities', 'ODDO BHF US Equity Trend', 'Pictet Asian Equities Ex Japan', 'Pictet Security',
   'Pictet Water', 'Lazard Actions Emergentes',

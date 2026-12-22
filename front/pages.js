@@ -668,7 +668,7 @@ const RSS_TAG_CAT = {
   'BCE / Taux':'TAUX', 'Fed / Taux':'TAUX', 'Obligataire':'TAUX', 'Inflation':'INFLATION',
   'Marchés':'MARCHÉS', 'CAC 40':'MARCHÉS', 'Régulation':'RÉGULATION', 'International':'INTERNATIONAL',
   'Stellantis':'MARCHÉS', 'Capgemini':'MARCHÉS',
-  'Rheinmetall':'MARCHÉS', 'ES Banks':'MARCHÉS',
+  'Rheinmetall':'MARCHÉS', 'Pernod Ricard':'MARCHÉS', 'ES Banks':'MARCHÉS',
   // Tags du canal éco (requêtes Google News et flux de place, cf. FLUX_ECO côté Worker).
   'bourse':'MARCHÉS', 'marchés financiers':'MARCHÉS', 'ABC Bourse':'MARCHÉS',
   'banque centrale':'TAUX', 'BCE taux':'TAUX', 'Fed taux':'TAUX', 'BCE presse':'TAUX',
