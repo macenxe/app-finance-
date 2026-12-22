@@ -1,97 +1,97 @@
 {
  "isin": "LU0528228074",
  "alloc": {
-  "action": 99.2,
-  "obligation": 0.2,
-  "liquidite": 0.6,
+  "action": 97.6,
+  "obligation": 0.1,
+  "liquidite": 2.3,
   "autre": 0
  },
  "secteurs": [
   {
    "nom": "Technologie",
-   "pct": 33.5
+   "pct": 31.8
   },
   {
    "nom": "Santé",
-   "pct": 15
-  },
-  {
-   "nom": "Industrie",
-   "pct": 12.7
+   "pct": 16.7
   },
   {
    "nom": "Conso. cyclique",
-   "pct": 10.6
+   "pct": 10.8
+  },
+  {
+   "nom": "Industrie",
+   "pct": 10
   },
   {
    "nom": "Communication",
-   "pct": 10.2
+   "pct": 9.8
   },
   {
    "nom": "Finance",
-   "pct": 6.8
+   "pct": 8.8
   },
   {
    "nom": "Matériaux",
-   "pct": 3.6
+   "pct": 3.7
   },
   {
    "nom": "Conso. de base",
-   "pct": 3.1
+   "pct": 3.4
   },
   {
    "nom": "Énergie",
-   "pct": 2.1
+   "pct": 2.4
   },
   {
    "nom": "Services collectifs",
-   "pct": 1.2
+   "pct": 1.4
   },
   {
    "nom": "Immobilier",
-   "pct": 1.1
+   "pct": 1.2
   }
  ],
  "holdings": [
   {
-   "nom": "NVIDIA Corp",
-   "pct": 6.5
-  },
-  {
-   "nom": "Alphabet Inc Class A",
-   "pct": 6.1
-  },
-  {
    "nom": "Apple Inc",
-   "pct": 5.8
+   "pct": 6.2
+  },
+  {
+   "nom": "NVIDIA Corp",
+   "pct": 6
   },
   {
    "nom": "Taiwan Semiconductor Manufacturing Co Ltd",
-   "pct": 5.5
+   "pct": 5.2
   },
   {
    "nom": "Amazon.com Inc",
-   "pct": 5.3
+   "pct": 5.1
+  },
+  {
+   "nom": "Alphabet Inc Class A",
+   "pct": 4.9
   },
   {
    "nom": "Microsoft Corp",
-   "pct": 4.4
+   "pct": 4.6
   },
   {
    "nom": "Roche Holding AG Ordinary Shares new",
-   "pct": 3
+   "pct": 3.7
   },
   {
    "nom": "Meta Platforms Inc Class A",
-   "pct": 2.8
+   "pct": 3.6
   },
   {
-   "nom": "Westinghouse Air Brake Technologies Corp",
-   "pct": 2.8
+   "nom": "AbbVie Inc",
+   "pct": 3
   },
   {
-   "nom": "Keyence Corp",
-   "pct": 2.6
+   "nom": "Compagnie Financiere Richemont SA Class A",
+   "pct": 2.5
   }
  ]
 }

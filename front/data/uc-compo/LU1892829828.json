@@ -3,33 +3,33 @@
  "alloc": {
   "action": 99.6,
   "obligation": 0,
-  "liquidite": 0.1,
+  "liquidite": 0,
   "autre": 0.3
  },
  "secteurs": [
   {
    "nom": "Industrie",
-   "pct": 64.3
+   "pct": 63.2
   },
   {
    "nom": "Services collectifs",
-   "pct": 19.2
+   "pct": 19.7
   },
   {
    "nom": "Conso. cyclique",
-   "pct": 6
+   "pct": 6.6
   },
   {
    "nom": "Matériaux",
-   "pct": 4.4
+   "pct": 4.6
   },
   {
    "nom": "Santé",
-   "pct": 3.3
+   "pct": 3.5
   },
   {
    "nom": "Technologie",
-   "pct": 2.7
+   "pct": 2.4
   },
   {
    "nom": "Immobilier",
@@ -55,14 +55,18 @@
  "holdings": [
   {
    "nom": "Severn Trent PLC",
-   "pct": 5.9
+   "pct": 6.7
   },
   {
    "nom": "Veralto Corp",
-   "pct": 4.5
+   "pct": 5.2
   },
   {
    "nom": "Tetra Tech Inc",
+   "pct": 4.9
+  },
+  {
+   "nom": "Ball Corp",
    "pct": 4.4
   },
   {
@@ -70,28 +74,24 @@
    "pct": 4.3
   },
   {
-   "nom": "Ball Corp",
-   "pct": 3.9
-  },
-  {
-   "nom": "Companhia De Saneamento Basico Do Estado De Sao Paulo",
-   "pct": 3.8
-  },
-  {
-   "nom": "Interpump Group SpA",
+   "nom": "Ferguson Enterprises Inc",
    "pct": 3.5
   },
   {
-   "nom": "Ferguson Enterprises Inc",
-   "pct": 3.4
+   "nom": "Essential Utilities Inc",
+   "pct": 3.5
   },
   {
    "nom": "Steris PLC",
-   "pct": 3.3
+   "pct": 3.5
   },
   {
-   "nom": "Clean Harbors Inc",
-   "pct": 3.3
+   "nom": "Interpump Group SpA",
+   "pct": 3.4
+  },
+  {
+   "nom": "IDEX Corp",
+   "pct": 3.2
   }
  ]
 }
