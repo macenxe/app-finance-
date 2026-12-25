@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-25T18:40:17.116Z",
+ "genere": "2026-12-25T23:23:54.599Z",
  "globales": [
   {
    "titre": "La BCE doit marquer une pause dans ses hausses de taux - Stournaras - Zonebourse Suisse",
@@ -69,7 +69,7 @@
   {
    "titre": "Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse",
    "source": "BFM Bourse",
-   "date": "Thu, 24 Dec 2026 15:51:06 GMT",
+   "date": "Thu, 24 Dec 2026 20:41:56 GMT",
    "lien": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aTnc0Rjh1VDBYdE4taXhhQnBSV3BBZzd2UlhaMEVUWmJtQnBHYWlUMmpxWVB1Vm9YaWVxTnc3Qkg?oc=5",
    "tag": "CAC 40",
    "categorie": "produits",
@@ -132,11 +132,20 @@
  ],
  "eco": [
   {
-   "titre": "Le marché américain du crédit privé aborde 2027 avec des signaux contradictoires - Le Revenu",
-   "source": "Le Revenu",
-   "date": "Fri, 25 Dec 2026 09:38:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZnZpUi12dlQ0a2lkWDNLYlRQdnppSW1aMGs2SHlqX1RDMlMyS01id1FERmd1bzk0N1pXSFhjdm80OWJVSlVfWXBIYmktUG1TcDlSSmRNTGh6RzB2djVwVWtvaTlLSVJxc3hNSmlyYzJQNGtmR3JkNXE4OGc2NHl6OEdNaU1Ecm1jZ1lnUlVmYXVLTG9rUlhKWjBoNE03akJrVlRNdzlMb2hYRmF0emNVZUN1ZVlReldGRVFhOTNUMzhiOG5lUDFUVkM4bWlUZw?oc=5",
-   "tag": "BCE taux",
+   "titre": "Argentine: Javier Milei prédit une \"fin inévitable\" de l’inflation et défend son bilan économique à dix mois des élections présidentielles de 2027",
+   "source": "BFM Économie",
+   "date": "Fri, 25 Dec 2026 19:18:47 GMT",
+   "lien": "https://www.bfmtv.com/economie/international/argentine-javier-milei-predit-une-fin-inevitable-de-l-inflation-et-defend-son-bilan-economique-a-dix-mois-des-elections-presidentielles-de-2027_AD-202612250275.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Milei prédit la \" fin inévitable \" de l'inflation en Argentine - TradingView",
+   "source": "TradingView",
+   "date": "Fri, 25 Dec 2026 18:39:53 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NZ1BleWN5Rm5wRWFKbzZSMnduUW5VY0o3SUtlTmQ1OUVyYW11dHlicV9xemFRXzVfOXBuTGFHVEdNSy1JYlVDSTV4UlpuZjhCTnc3QUl5ZmNlRklSaG1OLTFR?oc=5",
+   "tag": "inflation zone euro",
    "categorie": "eco",
    "sentiment": "neutre"
   },
@@ -202,15 +211,6 @@
    "tag": "inflation zone euro",
    "categorie": "eco",
    "sentiment": "neutre"
-  },
-  {
-   "titre": "Gold heads for third straight weekly loss on Fed rate hike concerns - TradingView",
-   "source": "TradingView",
-   "date": "Thu, 24 Dec 2026 20:31:45 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWDd1Qy1RU3NqR1Z6YlBrb0pNSmlqTkVLTGJTeW5BR3gxZWFIb1ByWjNwbzI5MkJ0NWhja2NSYjIycGx2MjlnYlVWR0hNNkNwMFI0VEEtUTBySGpQLXpEY1BJZGFpOU9zY2NubTVwRWRVVGpsT3hIVFFaOHB1bVphWjROMk1CRW1MbW9HMmZFdVJYQ3lHZUd4ZFo0NlRqQXllM2hkamJRd3p5V3k1NC1zWmRScHZWNVZ2SjEwMXItZFQ4V1kzNjN1amRtU0hJMFNBZ3c?oc=5",
-   "tag": "Fed taux",
-   "categorie": "eco",
-   "sentiment": "negative"
   }
  ],
  "fiscal": [],
@@ -315,10 +315,10 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "Point sur… Echiquier Artificial Intelligence ǀ Mai 2025 - La Financière de l'Echiquier",
+   "titre": "Point sur... Echiquier Artificial Intelligence | Septembre 2024 - La Financière de l'Echiquier",
    "source": "La Financière de l'Echiquier",
-   "date": "Fri, 23 May 2025 07:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRER2d2xjNml6RF8xWGdMT19ZM2xtcUtaRG5WZWtjWUNnOEF5M21QS21wZU9rTEZKVTh4eUI3R2o0UklWZnJjTV9HY0dPd3pmbHFmVENQekZ1VDNaZGlwTnRadFdJVDUwZEZJUm92cmFFbXFXX1JQMkNXc055TVNaWnB1d0tSdE1uaUJxNmdTQXdxWThnUlJHMUpQOGxSV09hckl6cUlidUo?oc=5",
+   "date": "Tue, 17 Sep 2024 07:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ09OcTNVV0laZjhKQUhnSlNac1ItUVNSRUlvVUdoVU1GcHlLMGxxRFh2VHJCNnVubHlQYy1RVXRyb0tvY185UWJJS1FlaGNXejNYZ3FwNFdFTU5iRms2QU5JcDFzTW1QcUZOaUFVeGtlbVZiQ0FON0lDZk1tMWxzaV9NUndNOWN5Sk5ZRWhHYTJUMllXa09GNDhxZzBERC14QlNuOGVUYw?oc=5",
    "tag": "Echiquier Artificial Intelligence",
    "categorie": "uc",
    "sentiment": "neutre"
