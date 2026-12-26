@@ -1,15 +1,6 @@
 {
- "genere": "2026-12-25T23:23:54.599Z",
+ "genere": "2026-12-26T11:36:58.727Z",
  "globales": [
-  {
-   "titre": "La BCE doit marquer une pause dans ses hausses de taux - Stournaras - Zonebourse Suisse",
-   "source": "Zonebourse Suisse",
-   "date": "Thu, 24 Dec 2026 12:18:13 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTVZsRy1IWmNFeHk5Y1BidGRwU2lkOGp6cTEyTkUtVVU3ZjZQYWhWdmd4RkhXSHlsbHoweTVZelJ0S01kblJvRnJXMzhJSXNlNWVTM0tjRlZrSlhtcVU3QkhsdkR1NEJMQlV6VHNYYkh3cFNRZV91ZVlSaGY5UHg1a3Y5M1VMQ1JsaDFlNTIxcThod084bndLRDRCdzNMUUZxRzRZX01va2poWFk1SGxfdmZ3OEdxa2ttelZQLUlSMFRKVGc?oc=5",
-   "tag": "International",
-   "categorie": "globale",
-   "sentiment": "positive"
-  },
   {
    "titre": "Pas de trêve à la hausse du Cac 40, Washington et Pékin offrent six mois de trêve commerciale supplémentaires aux marchés avant Noël - Investir Les Echos",
    "source": "Investir Les Echos",
@@ -67,11 +58,20 @@
  ],
  "produits": [
   {
-   "titre": "Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse - BFM Bourse",
-   "source": "BFM Bourse",
-   "date": "Thu, 24 Dec 2026 20:41:56 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE9aTnc0Rjh1VDBYdE4taXhhQnBSV3BBZzd2UlhaMEVUWmJtQnBHYWlUMmpxWVB1Vm9YaWVxTnc3Qkg?oc=5",
-   "tag": "CAC 40",
+   "titre": "STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris - Boursorama",
+   "source": "Boursorama",
+   "date": "Sat, 26 Dec 2026 07:17:23 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NR0Rfci13d0ZjSVNlQXVlSU5WdG9HZTJmNTRzZ1BhWXhiQzlKa1diY25Ebi1KS0ZiN0NLWENYOTRFOUtLRjVvWmRsdk1NUS0zblRQeg?oc=5",
+   "tag": "Stellantis",
+   "categorie": "produits",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris - Boursorama",
+   "source": "Boursorama",
+   "date": "Thu, 24 Dec 2026 13:00:08 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ta1FZdnY5UVUzYUVtX2hTeFJrVEtVcjlFVTl4MVVwQjA0REFoWk9GdjQwQi1vOXRBVTVLSDZXOW12d1RXR0Z3WXNEV0c0WUxO?oc=5",
+   "tag": "Pernod Ricard",
    "categorie": "produits",
    "sentiment": "neutre"
   },
@@ -85,15 +85,6 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris - Boursorama",
-   "source": "Boursorama",
-   "date": "Wed, 23 Dec 2026 17:26:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NR0Rfci13d0ZjSVNlQXVlSU5WdG9HZTJmNTRzZ1BhWXhiQzlKa1diY25Ebi1KS0ZiN0NLWENYOTRFOUtLRjVvWmRsdk1NUS0zblRQeg?oc=5",
-   "tag": "Stellantis",
-   "categorie": "produits",
-   "sentiment": "neutre"
-  },
-  {
    "titre": "Action Rheinmetall AG | Cours RHM Bourse Xetra - Zonebourse",
    "source": "Zonebourse",
    "date": "Wed, 23 Dec 2026 16:35:54 GMT",
@@ -103,34 +94,70 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris - Boursorama",
-   "source": "Boursorama",
+   "titre": "Cac 40 : L’indice parisien a ouvert la séance en hausse de +0.68% - BFM Bourse",
+   "source": "BFM Bourse",
    "date": "Wed, 23 Dec 2026 08:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ta1FZdnY5UVUzYUVtX2hTeFJrVEtVcjlFVTl4MVVwQjA0REFoWk9GdjQwQi1vOXRBVTVLSDZXOW12d1RXR0Z3WXNEV0c0WUxO?oc=5",
-   "tag": "Pernod Ricard",
-   "categorie": "produits",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "CAC 40, Orange, Air France-KLM, Dassault Aviation… les actions en Bourse au programme de Momentum - Capital.fr",
-   "source": "Capital.fr",
-   "date": "Sat, 19 Dec 2026 07:30:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZ3lhR2NEUkJoQnoxWVRRakNUbjdvSUM3WGRfUlE4aEE3YWZlMHdqUnBkM0RkZXlYb291MGpZdUkxU2I2UExpY3d6OGxoYXZPNWFHMDhLOE96M1lZeU56cFJKY2N3cHRqUE5rc2JhSFp2dklBSUctMEJud1NEWEZCakdvTVJYbXpOU0dSTXZfc05nWXd5Y0NSbFZKVkZHcGxOWWR5RzZBRjVJN2l5MUZ2WHJEZW5jWTNRTl9NY3hGeW1VcUxRNV9oUzlhOGJyYW9iUlpINzlLdF8wNEhw?oc=5",
+   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONGdRSEluN3NHNTRxdTZuLTRGX1M4V1NJdDhMU0M4X3hhX0ZEeXhKSzVoY1lQZ1R4ektvTF9oRGQ1WF9HeXI2Smg3ekJEQ2cyb2dJdlYzMlFxdUVRNlBHUjF2aTA3ZWVXVmR5QVRIcl94U29LamVudFZESGpHajJaNTB6M2k1aXpzdkx6VmM1TmhSZFhkNzc5MDZ4TlIwc2VTdUZKOE9aTkpWM2JHZ2MxYUxxcUpRQndDT1JKZV93U0JZRGtDaDVFUXBR?oc=5",
    "tag": "CAC 40",
    "categorie": "produits",
-   "sentiment": "neutre"
+   "sentiment": "positive"
   },
   {
-   "titre": "CAC 40 : une année pour rien - Le Revenu",
+   "titre": "CAC40 : Paris repasse les 8.300 points, Safran progresse - Le Revenu",
    "source": "Le Revenu",
-   "date": "Sat, 19 Dec 2026 07:19:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQ2gzMmZ4elBleV9HMnFjQndpYXc1a2RaN0NsRmhITEVUMmx3RFBMVVE4NkpJeDNxN0FndS1vZG1KUWljTnpBZjBfeVh3R0Izb1JoSV91bjNLNG9lR05XQlRjaFJpVGNmX3FoN0NPV0lKdlFHaDk3VEdnbTlQSk5fVnpLWnlTdw?oc=5",
+   "date": "Tue, 22 Dec 2026 09:04:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa291b1MwNVFWRDg3SllaX0NaSUlNTXd4U0xuZ3p2MkV2YlNjTjFjZENxeS1Bb0ZoSGlVd0stRHNrSDhrVjNVVHdNejNZVDhqQl9xdm9TUE1VTHhyaXB3XzhxRGNubUlzOWVxcUN2X241bjZQTF9nbUJWQ2xNbW1kUHlyUGpSTmM1VFBONmtSd3RBNzRsTHItb1J3N3UtOVozU0NaeE9CVnlzU19ZS1hlNmRfQQ?oc=5",
+   "tag": "CAC 40",
+   "categorie": "produits",
+   "sentiment": "positive"
+  },
+  {
+   "titre": "Bourse : dividende, potentiel, avantages… Faut-il acheter l’action Orange, qui rapporte bien plus que le CAC 40 - Capital.fr",
+   "source": "Capital.fr",
+   "date": "Mon, 21 Dec 2026 18:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNUVvX2todlVhQ1pKS19NQlZZY1BiS0E2ZEJwMnJWMTdHMkJJQW9qMkp4bkJOTjV0RGFwaVRkQTdMaVhxeFk0d25mVXpIUWsyRWdGbXFsWkVCd0ZqTmxFM0syTEhmSkZTQ0ROa0IyNXRwX09fSU1vcWpnWEhxdjFCSGcwM0ltQWIyX0g3NlVZQnZ2dkp6YXRxMlNRZktNbDd5NEx5dHVRamxOMnNxNXVJUHowR1RrOF9DNVZhMmVDQVprOFJmRFRJRmtxcF9KODlBMFhXNUdZcVFhb0ZUSjNOR0tVczdnNXRac0xF?oc=5",
    "tag": "CAC 40",
    "categorie": "produits",
    "sentiment": "neutre"
   }
  ],
  "eco": [
+  {
+   "titre": "Renault immobilise plus de 1.100 voitures Alpine pour risque d'incendie - Boursorama",
+   "source": "Boursorama",
+   "date": "Sat, 26 Dec 2026 11:01:08 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYkFCZ29xcFFUdTZWSWpLaUJqenhKOHB5dmgxV2ZxVkNuRlNJZnZaeVdxSDl1aXdHY2tHRWVtTlZyRVZzdDNQb0EtVGZ5ZkhldUtaeTdvdTV1a0tMMmxLNWtycllXUDNEN1pGcW1pQzJabnlHOHpfR25wMnZvWGttcjAxR1FtV2RwOF9jQS1rQnJfam5ReU5iMThwa2dSS0xVNjB5bkJweGV3WE5neVVKVDY3d3NCUFVpMGUxZWIySlhvbFROXzFJM2Y3MklpdV91cjZSMDBBZ3ZsYmJzU2NoZERjVdIB6AFBVV95cUxOMnBXLUhZZkp5TU5PQ3NReG4ybUIzVnpjdGpSSFJOUmxEZC1qZ0hFczdUVEUzRWxTczRQM1R3WnJRMHREbTc2WC1aMEgwNlVYU280ZG4wckROV3V0WEFKZWY2ZTZaNFVYdjZ0QmtOTENfX1RPNEQySWtVNUo2N2ZQLTkxeWVzbmRsZlpUSk84TW9VbnNvbGVIYzV6eFMyTmFFa0hyWmJEUkEtM3RMazBBaEVFeEFXQWpMS1U2WkpzS3VBLUtBWWZ0SXF6cGhwTWZNX2VlclZzTmQ4Nmwxb0s5ZFpNQVktcXY0?oc=5",
+   "tag": "bourse",
+   "categorie": "eco",
+   "sentiment": "negative"
+  },
+  {
+   "titre": "La croissance slovène frôle les 4% en 2026: le petit pays de 2 millions d'habitants est sacré \"économie de l'année\" par The Economist tandis que la France dégringole de 23 places au classement",
+   "source": "BFM Économie",
+   "date": "Sat, 26 Dec 2026 09:01:48 GMT",
+   "lien": "https://www.bfmtv.com/economie/la-croissance-slovene-frole-les-4-en-2026-le-petit-pays-de-2-millions-d-habitants-est-sacre-economie-de-l-annee-par-the-economist-tandis-que-la-france-degringole-de-23-places-au-classement_AV-202612260082.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
+  {
+   "titre": "L’Europe paie 100 milliards de dollars de plus, les États-Unis en gagnent 72: les tensions géopolitiques font exploser la facture énergétique mondiale à 680 milliards de dollars en 2026",
+   "source": "BFM Économie",
+   "date": "Sat, 26 Dec 2026 08:12:57 GMT",
+   "lien": "https://www.bfmtv.com/economie/international/l-europe-paie-100-milliards-de-dollars-de-plus-les-etats-unis-en-gagnent-72-les-tensions-geopolitiques-font-exploser-la-facture-energetique-mondiale-a-680-milliards-de-dollars-en-2026_AV-202612260071.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "negative"
+  },
+  {
+   "titre": "Fed : Le marché parie à 85 % sur une nouvelle hausse des taux en janvier - TradingView",
+   "source": "TradingView",
+   "date": "Sat, 26 Dec 2026 07:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9IczNhQmpWOU84VC1xTl9FZ2xIWGZUakcwNnB0MG5Obzh0d0p0OFB0UjlYUV9qZmxvTFB4S3hqZ2hoVVZqRDNUTUxuZ28xcU03NWt5OXppSExaNk5tS1pKaVNiQ1BOaUU2aTRhVlhR?oc=5",
+   "tag": "Fed taux",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
   {
    "titre": "Argentine: Javier Milei prédit une \"fin inévitable\" de l’inflation et défend son bilan économique à dix mois des élections présidentielles de 2027",
    "source": "BFM Économie",
@@ -145,6 +172,15 @@
    "source": "TradingView",
    "date": "Fri, 25 Dec 2026 18:39:53 GMT",
    "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NZ1BleWN5Rm5wRWFKbzZSMnduUW5VY0o3SUtlTmQ1OUVyYW11dHlicV9xemFRXzVfOXBuTGFHVEdNSy1JYlVDSTV4UlpuZjhCTnc3QUl5ZmNlRklSaG1OLTFR?oc=5",
+   "tag": "inflation zone euro",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Milei prédit la \" fin inévitable \" de l'inflation en Argentine - TradingView",
+   "source": "TradingView",
+   "date": "Fri, 25 Dec 2026 18:39:53 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Jb01zSUlnd1JTcFdaLWVYOU5EUVlDbGE0ZEFXX3RlOUVzSWxuOXJFdnRUNVhydVU2ZGNqMW54cjlaeklpVENOVGp6cXc1SDBsQy1xeWJ1VEV6dDRMNlRmdFNJSQ?oc=5",
    "tag": "inflation zone euro",
    "categorie": "eco",
    "sentiment": "neutre"
@@ -173,42 +209,6 @@
    "date": "Fri, 25 Dec 2026 05:28:50 GMT",
    "lien": "https://www.bfmtv.com/economie/entreprises/defense/plus-de-77-milliards-d-euros-sont-consacres-a-la-defense-le-japon-adopte-le-plus-important-budget-initial-jamais-presente_AD-202612250035.html",
    "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "L’inflation sous-jacente s’accélère au Japon en décembre - Zonebourse Suisse",
-   "source": "Zonebourse Suisse",
-   "date": "Fri, 25 Dec 2026 02:37:10 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa01qNDJLUnFaaTRIMjNyQzFtX3daWlZYc2ktMXowR0l3aHRkUzl1UE1TblFGY21GOVEyUFZiSTRMb3RtOGV4SFRVMTZKNEtGY0lxOFNSVmgxdGxveGdacjFWdl9hVXp1S3FFVGJ6RXVUaDd0LUtaai1VSm82Nlc1cGlrcEVGUEJDbFZoVzBMVGUwUENYMlBjR0tKZS01T1AtclViT2dvR3duSlA0ck0yZmtFRmNERWpIR0E?oc=5",
-   "tag": "inflation zone euro",
-   "categorie": "eco",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "L’inflation sous-jacente dans la capitale japonaise atteint son plus haut niveau depuis un an et demi, renforçant les arguments en faveur de nouvelles hausses de taux de la Banque du Japon - Zonebourse Suisse",
-   "source": "Zonebourse Suisse",
-   "date": "Fri, 25 Dec 2026 00:39:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPQl9BVkRJS0dWSEk1Tkc4QmduV3c2YVI0YmplSXJxNVlRZDA4cVBkV3FDM29LZ09LVE5SbXUtVWpjbThfNnhmdVAtQTBfdWM0aXgwLThPTEtnMFN0U1p6TnZIVDBQU3c3Rk9PalRVZ3JtcGF5ZjlsOEVLRTFCdmIwa1Z4U3ljVjFaVVdJWXEya1k0cVh3dkp6QXdiZDFjMEp3RkFBS1dZR2ZuUVhXZHotalZIcUxFMGhuczBod3VxRURIRmhtcUtRM21XUThxMHRrWDQxcGtXZWl0XzQ4WFE2cjlnbS1GQjZVRWlOQmJkV3k?oc=5",
-   "tag": "inflation zone euro",
-   "categorie": "eco",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "L’inflation sous-jacente s’accélère dans la capitale japonaise, renforçant le scénario de nouvelles hausses de taux de la Banque du Japon - Zonebourse Suisse",
-   "source": "Zonebourse Suisse",
-   "date": "Thu, 24 Dec 2026 23:38:11 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZnpTNjVpMGwzVHVUWGJJUWNLdmFXYmVMZ05zdFBScThqM2NhQ0hCQ253YWJKaWVmOWkwVUkwMVRLeHRUdEZPcS1NMWFJeW52NXlBUndaTTZVV0Y5SEczdzRFeEd6RTB6YnRUakJNeFpjZW5seTRpaU9hOUh6SzZHajhveUtjdW5PUXY1SjBmWE85VVpDdHVuSWZCc0V1Nm5ZYnR2SU1ZQ2dqeTI5Z21xNEJ1ZjZ0VkdiTk9tM2hKTnlWdmZJbTVLb2ViN1Y3NFBsWDVDQ0dfY21XUGx4R0lwZWVBNmRsZHh0SmkwaUVn?oc=5",
-   "tag": "inflation zone euro",
-   "categorie": "eco",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "JAPAN DEC TOKYO INFLATION RISES FURTHER AS NATIONAL FUEL SUBSIDIES SCALED BACK, UTILITIES UP AFTER TOKYO’S SUMMER WATER SUBSIDES END - TradingView",
-   "source": "TradingView",
-   "date": "Thu, 24 Dec 2026 23:37:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOM2VMVjhzWGdpRkxOVjdBWHdrT2NpVGdBdjY0UllsTHRqRl9jc1JkVlZMSWxtUTdsRUhKQi1nTlRmdUQzUERDcVNZaVl1aF9hRmlUelVmbHptSkY1U04xbTBwYm9EQ3FTSkk0OVpzZmNfWlloMlpobFJScEF6VVdLQjQ5ZlJmT090U0RWc2dKU1V6d1J5b25pRWRHeVVQZll4MmtHM190V1VHbElfNnpVR2R1dGJadmViSkloXzdJMGExbXE2aGM1ZzhHc3dGdjhHaU9tNkt3TVFPZ0xXUU50OTVYRVJfOGY5ampuTEVWaUhuVGdGZjhhT3pDS1RqdFc0U2pIV284X0lxSWtUNmVDVTkwMzZjMXps?oc=5",
-   "tag": "inflation zone euro",
    "categorie": "eco",
    "sentiment": "neutre"
   }
