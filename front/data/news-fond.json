@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-26T17:37:28.572Z",
+ "genere": "2026-12-26T21:41:31.175Z",
  "globales": [
   {
    "titre": "Pas de trêve à la hausse du Cac 40, Washington et Pékin offrent six mois de trêve commerciale supplémentaires aux marchés avant Noël - Investir Les Echos",
@@ -85,15 +85,6 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "Pernod ricard : Pourquoi les débuts tonitruants de Carlsberg India (+18,5%) à la Bourse de Bombay ont de quoi réjouir Pernod Ricard - BFM Bourse",
-   "source": "BFM Bourse",
-   "date": "Thu, 24 Dec 2026 11:46:51 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOcTRHOEowX29fTlJDTUxmQWdTay1Rd0p6R0VLMElLaVJNRHBfMkRjU1k0WjVKNWtOS1VTUzk1LUpRSWNLLVEzTWxweVVjZHlSU3U5RG1zR3A0VkxXMjMzeHFrYlhycnlSZzFadVFYMGRjT3lvWTBQMmNqZF9IWWdiOFlwb003QzM0UkJNSFAyTG11dlRZc1l6OEtEcWxMd1ZXbzZtWTVqUkpuSC1sdUZfTTJlQ2xLZHQ0cFRuRTNVNDB6WVpZX3p6aWFDRWV3QzdNRVF2RTNoQnRoYU5XUGYxWXBjLTRFNHdvWUw4LVM4aVJwejZ1Mlp3cXRWZDEwV2V4QmJ4ZWFxT0I3MEg3WXF4S2VDMlZPZWR5N3M2cjVnMXBnZDhjWmc0OUxB?oc=5",
-   "tag": "Pernod Ricard",
-   "categorie": "produits",
-   "sentiment": "neutre"
-  },
-  {
    "titre": "Action Rheinmetall AG | Cours RHM Bourse Xetra - Zonebourse",
    "source": "Zonebourse",
    "date": "Wed, 23 Dec 2026 16:35:54 GMT",
@@ -101,6 +92,15 @@
    "tag": "Rheinmetall",
    "categorie": "produits",
    "sentiment": "neutre"
+  },
+  {
+   "titre": "Stellantis : Un analyste de plus conseille de vendre l'action Stellantis (-68% en 2026), Alphavalue voit le titre chuter de plus de 30% - BFM Bourse",
+   "source": "BFM Bourse",
+   "date": "Wed, 23 Dec 2026 15:13:03 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxON1JoR2RVTnpuUUxiT0UzMDkzMXdObnJ4WjRZWVB6RE54eEFEMm5NS3VvX1I3VGdtTm14S2haM2kyOWhoTTlNLWRzVTNHamhBdnJJckJPdkgzYUJObHJyZnNrSzJlNHdIWFh6SWxZMHkxaGZzMk1waFBrTzRmeERLdWVtZzdXcnk3dnBlNFBnekpPUElCcTRZZDBUdjdRelJtTU55RFg1SW9rcDN3bnNQQjZzZ1dTbUFaX3k2MWhYSGRPd2pqOUxKRDZES3NpQkYxanRud0hzWTdNN3hVMU1pMk1DRkU1M1FTSkJ2OWJUM0RFMklrU0ZPdFVfMWZKOFZFX2UwUjJ4U2JpQ0RkdndCOU1xVERaU1RoX1dNdTB0R0RPWnlCdlJMZV9n?oc=5",
+   "tag": "Stellantis",
+   "categorie": "produits",
+   "sentiment": "negative"
   },
   {
    "titre": "CAC40 : Paris repasse les 8.300 points, Safran progresse - Le Revenu",
@@ -150,6 +150,15 @@
    "sentiment": "negative"
   },
   {
+   "titre": "Immobilier américain : les ventes s’effondrent face aux taux élevés - Le Revenu",
+   "source": "Le Revenu",
+   "date": "Sat, 26 Dec 2026 08:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQSkYzY21Xcm81aUVnc3JMenBVV3hoeDREcF95RnNTcV9rbTE2azZxSE9pQmhMQVJDTjNTb19FUzAxZzhJejNMX1hRcXk3NFRHaUlJNzMzQVhfN3E5YTA0NTIyRklRb2p4WWxiTzhyR1N2Q0QwNkVUMzV4VkhZcTd6WExBTi0tc2lJNTlFNThrT0NHOURqNkxZVXNsZ3pXakRZMFBIWmFiRXRKVlVNcDF4bkg5dlByb2hGLU83YjIybE10Z2EyRllaUF9rNlhILXlVb0xNVjRIVzdlOTFlRmZObTd3?oc=5",
+   "tag": "BCE taux",
+   "categorie": "eco",
+   "sentiment": "negative"
+  },
+  {
    "titre": "Fed : Le marché parie à 85 % sur une nouvelle hausse des taux en janvier - TradingView",
    "source": "TradingView",
    "date": "Sat, 26 Dec 2026 07:00:00 GMT",
@@ -164,24 +173,6 @@
    "date": "Fri, 25 Dec 2026 19:18:47 GMT",
    "lien": "https://www.bfmtv.com/economie/international/argentine-javier-milei-predit-une-fin-inevitable-de-l-inflation-et-defend-son-bilan-economique-a-dix-mois-des-elections-presidentielles-de-2027_AD-202612250275.html",
    "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Milei prédit la \" fin inévitable \" de l'inflation en Argentine - TradingView",
-   "source": "TradingView",
-   "date": "Fri, 25 Dec 2026 18:39:53 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1NZ1BleWN5Rm5wRWFKbzZSMnduUW5VY0o3SUtlTmQ1OUVyYW11dHlicV9xemFRXzVfOXBuTGFHVEdNSy1JYlVDSTV4UlpuZjhCTnc3QUl5ZmNlRklSaG1OLTFR?oc=5",
-   "tag": "inflation zone euro",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Milei prédit la \" fin inévitable \" de l'inflation en Argentine - TradingView",
-   "source": "TradingView",
-   "date": "Fri, 25 Dec 2026 18:39:53 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Jb01zSUlnd1JTcFdaLWVYOU5EUVlDbGE0ZEFXX3RlOUVzSWxuOXJFdnRUNVhydVU2ZGNqMW54cjlaeklpVENOVGp6cXc1SDBsQy1xeWJ1VEV6dDRMNlRmdFNJSQ?oc=5",
-   "tag": "inflation zone euro",
    "categorie": "eco",
    "sentiment": "neutre"
   },
@@ -216,19 +207,19 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "C'est qui Magellan ? en replay - 1 jour, 1 question - France TV",
-   "source": "France TV",
-   "date": "Thu, 17 Dec 2026 23:09:33 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMlVMS01WWmF4U0otYVRMRlF1YTdjSDM5WVUtY3BLczMxeGQwS29LSmo0cHhtaml5VThoV2xwT2QyOVVQbnRFUjFoS08ya2pLTUtwT2xQdFliY3JRR2VYRExCWGl3NnZ2QnFTZGM0cDBsaWVzTGZKZUxqU1BWbFJ5WC1uZHZqQQ?oc=5",
+   "titre": "C’est qui Magellan ? - 1jour1actu.com",
+   "source": "1jour1actu.com",
+   "date": "Fri, 18 Dec 2026 08:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yOGJ5MUJFZFR2NlFHOGZVWnVrV1luY0hLUmdtYjJDTE5xaXFTMnl4TkpCVE1YYkd5TG5ZTS1uWUFKYldiVjliQ0wxWVY4eFcxNmR0RDhfMndPMzNPR0lJM3Nn?oc=5",
    "tag": "Magellan",
    "categorie": "uc",
    "sentiment": "neutre"
   },
   {
-   "titre": "C’est qui Magellan ? - 1jour1actu.com",
-   "source": "1jour1actu.com",
-   "date": "Thu, 17 Dec 2026 23:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yOGJ5MUJFZFR2NlFHOGZVWnVrV1luY0hLUmdtYjJDTE5xaXFTMnl4TkpCVE1YYkd5TG5ZTS1uWUFKYldiVjliQ0wxWVY4eFcxNmR0RDhfMndPMzNPR0lJM3Nn?oc=5",
+   "titre": "C'est qui Magellan ? en replay - 1 jour, 1 question - France TV",
+   "source": "France TV",
+   "date": "Thu, 17 Dec 2026 23:09:33 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMlVMS01WWmF4U0otYVRMRlF1YTdjSDM5WVUtY3BLczMxeGQwS29LSmo0cHhtaml5VThoV2xwT2QyOVVQbnRFUjFoS08ya2pLTUtwT2xQdFliY3JRR2VYRExCWGl3NnZ2QnFTZGM0cDBsaWVzTGZKZUxqU1BWbFJ5WC1uZHZqQQ?oc=5",
    "tag": "Magellan",
    "categorie": "uc",
    "sentiment": "neutre"
