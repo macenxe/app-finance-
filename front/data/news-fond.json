@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-26T11:36:58.727Z",
+ "genere": "2026-12-26T17:37:28.572Z",
  "globales": [
   {
    "titre": "Pas de trêve à la hausse du Cac 40, Washington et Pékin offrent six mois de trêve commerciale supplémentaires aux marchés avant Noël - Investir Les Echos",
@@ -9,6 +9,15 @@
    "tag": "Marchés",
    "categorie": "globale",
    "sentiment": "positive"
+  },
+  {
+   "titre": "L'inflation américaine pourrait encourager le rally de Noël... ou le ruiner - Investir Les Echos",
+   "source": "Investir Les Echos",
+   "date": "Wed, 23 Dec 2026 10:47:02 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPelo4UmFZRVV6RTJGRGphX0FNU1M3TUszNUNRWVpxNGE0WXhvUHZ3MTlRUUVrc3RoRzZYN3FTR3ptS3ozcU5nczBGM1p6NU0wbmVMalo0eTN4YWpPT2JvR3liSGgtbkVWbG9QZjhybEI3VmhJUlhjWGxLcDBaQVA5dE9LTTM5MVJNTElFT2ZMRE1oYmNmNU9FVVJkQWQ0VEp0aXJrdUF1TUVpM2t6WE9DQlhDUmU2eUlaUHpINks1RkkxMkUtTFFDSWVUbUNpdFV3ZXo3NVZPVDgzQQ?oc=5",
+   "tag": "BCE / Taux",
+   "categorie": "globale",
+   "sentiment": "neutre"
   },
   {
    "titre": "Cac 40 : Les nouvelles restrictions américaines sur les semi-conducteurs ont beau inquiéter le marché, le CAC 40 poursuit sa remontée - BFM Bourse",
@@ -38,15 +47,6 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "Hausse, baisse ou pause des taux d’intérêt ? À quoi faut-il s’attendre de la Fed en 2027 ? - Morningstar",
-   "source": "Morningstar",
-   "date": "Mon, 21 Dec 2026 09:42:28 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUEpTeEVOUXBRZUxadnFFb20wd29sNDRmd0FXTW9GRmZMM1hWYjdtcVprXzFWYnpkNTVnYXhnQ0lTLUZUY2VWd1FlZHZFLXNqZE5FRU1XaFNPdldlM3o2cEJlek5DcUQ2WlRJX2lxT2xvT2VVQVlvSTR3OTVTQVZLQVlKbDVNdElQQzRaeHlEVjJLRjJDQ2kxOWEwYkl6cTFHdUlkUXJ3MG5EV05MZXhuQWdMbEtqT0F4MnB1MkxZYw?oc=5",
-   "tag": "Fed / Taux",
-   "categorie": "globale",
-   "sentiment": "neutre"
-  },
-  {
    "titre": "Taux à 3 % en 2027 ? la bce prépare déjà les marchés à un nouveau tour de vis - ABC Bourse",
    "source": "ABC Bourse",
    "date": "Mon, 21 Dec 2026 08:33:03 GMT",
@@ -58,9 +58,18 @@
  ],
  "produits": [
   {
+   "titre": "Bourse : Conseils boursiers, Analyse technique, Cours de bourse et CAC 40 en direct - BFM Bourse",
+   "source": "BFM Bourse",
+   "date": "Thu, 24 Dec 2026 20:10:51 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02dF91TE1xOFNlQmVwTlBmc0dLVW9MZmhlckNsYUExN0dMTk95MTE5M3VsdjlRZnhkTENSU1c5Y1lWQ3FmM2hSQ0Jnc28?oc=5",
+   "tag": "CAC 40",
+   "categorie": "produits",
+   "sentiment": "neutre"
+  },
+  {
    "titre": "STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris - Boursorama",
    "source": "Boursorama",
-   "date": "Sat, 26 Dec 2026 07:17:23 GMT",
+   "date": "Thu, 24 Dec 2026 13:00:16 GMT",
    "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NR0Rfci13d0ZjSVNlQXVlSU5WdG9HZTJmNTRzZ1BhWXhiQzlKa1diY25Ebi1KS0ZiN0NLWENYOTRFOUtLRjVvWmRsdk1NUS0zblRQeg?oc=5",
    "tag": "Stellantis",
    "categorie": "produits",
@@ -94,15 +103,6 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "Cac 40 : L’indice parisien a ouvert la séance en hausse de +0.68% - BFM Bourse",
-   "source": "BFM Bourse",
-   "date": "Wed, 23 Dec 2026 08:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONGdRSEluN3NHNTRxdTZuLTRGX1M4V1NJdDhMU0M4X3hhX0ZEeXhKSzVoY1lQZ1R4ektvTF9oRGQ1WF9HeXI2Smg3ekJEQ2cyb2dJdlYzMlFxdUVRNlBHUjF2aTA3ZWVXVmR5QVRIcl94U29LamVudFZESGpHajJaNTB6M2k1aXpzdkx6VmM1TmhSZFhkNzc5MDZ4TlIwc2VTdUZKOE9aTkpWM2JHZ2MxYUxxcUpRQndDT1JKZV93U0JZRGtDaDVFUXBR?oc=5",
-   "tag": "CAC 40",
-   "categorie": "produits",
-   "sentiment": "positive"
-  },
-  {
    "titre": "CAC40 : Paris repasse les 8.300 points, Safran progresse - Le Revenu",
    "source": "Le Revenu",
    "date": "Tue, 22 Dec 2026 09:04:00 GMT",
@@ -123,13 +123,13 @@
  ],
  "eco": [
   {
-   "titre": "Renault immobilise plus de 1.100 voitures Alpine pour risque d'incendie - Boursorama",
-   "source": "Boursorama",
-   "date": "Sat, 26 Dec 2026 11:01:08 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYkFCZ29xcFFUdTZWSWpLaUJqenhKOHB5dmgxV2ZxVkNuRlNJZnZaeVdxSDl1aXdHY2tHRWVtTlZyRVZzdDNQb0EtVGZ5ZkhldUtaeTdvdTV1a0tMMmxLNWtycllXUDNEN1pGcW1pQzJabnlHOHpfR25wMnZvWGttcjAxR1FtV2RwOF9jQS1rQnJfam5ReU5iMThwa2dSS0xVNjB5bkJweGV3WE5neVVKVDY3d3NCUFVpMGUxZWIySlhvbFROXzFJM2Y3MklpdV91cjZSMDBBZ3ZsYmJzU2NoZERjVdIB6AFBVV95cUxOMnBXLUhZZkp5TU5PQ3NReG4ybUIzVnpjdGpSSFJOUmxEZC1qZ0hFczdUVEUzRWxTczRQM1R3WnJRMHREbTc2WC1aMEgwNlVYU280ZG4wckROV3V0WEFKZWY2ZTZaNFVYdjZ0QmtOTENfX1RPNEQySWtVNUo2N2ZQLTkxeWVzbmRsZlpUSk84TW9VbnNvbGVIYzV6eFMyTmFFa0hyWmJEUkEtM3RMazBBaEVFeEFXQWpMS1U2WkpzS3VBLUtBWWZ0SXF6cGhwTWZNX2VlclZzTmQ4Nmwxb0s5ZFpNQVktcXY0?oc=5",
-   "tag": "bourse",
+   "titre": "Une banque suisse identifie 10 scénarios susceptibles de bouleverser les marchés financiers en 2027 et s’inquiète d’une cyberattaque contre une grande banque centrale via l’intelligence artificielle",
+   "source": "BFM Économie",
+   "date": "Sat, 26 Dec 2026 15:24:04 GMT",
+   "lien": "https://www.bfmtv.com/economie/une-banque-suisse-identifie-10-scenarios-susceptibles-de-bouleverser-les-marches-financiers-en-2027-et-s-inquiete-d-une-cyberattaque-contre-une-grande-banque-centrale-via-l-intelligence-artificielle_AV-202612260170.html",
+   "tag": "BFM Économie",
    "categorie": "eco",
-   "sentiment": "negative"
+   "sentiment": "neutre"
   },
   {
    "titre": "La croissance slovène frôle les 4% en 2026: le petit pays de 2 millions d'habitants est sacré \"économie de l'année\" par The Economist tandis que la France dégringole de 23 places au classement",
@@ -193,24 +193,6 @@
    "tag": "BFM Économie",
    "categorie": "eco",
    "sentiment": "positive"
-  },
-  {
-   "titre": "Les investissements s'effondrent et pèsent sur sa croissance: la Chine s'engage à accélérer ses dépenses budgétaires en 2027 pour soutenir l'économie",
-   "source": "BFM Économie",
-   "date": "Fri, 25 Dec 2026 07:24:23 GMT",
-   "lien": "https://www.bfmtv.com/economie/international/les-investissements-s-effondrent-et-pesent-sur-sa-croissance-la-chine-s-engage-a-accelerer-ses-depenses-budgetaires-en-2027-pour-soutenir-l-economie_AN-202612250094.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "negative"
-  },
-  {
-   "titre": "Plus de 77 milliards d'euros sont consacrés à la défense: le Japon adopte le plus important budget initial jamais présenté",
-   "source": "BFM Économie",
-   "date": "Fri, 25 Dec 2026 05:28:50 GMT",
-   "lien": "https://www.bfmtv.com/economie/entreprises/defense/plus-de-77-milliards-d-euros-sont-consacres-a-la-defense-le-japon-adopte-le-plus-important-budget-initial-jamais-presente_AD-202612250035.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
   }
  ],
  "fiscal": [],
@@ -288,6 +270,15 @@
    "sentiment": "neutre"
   },
   {
+   "titre": "« Carmignac Patrimoine : notre flexibilité nous a permis de capter le rebond des marchés » - Club Patrimoine",
+   "source": "Club Patrimoine",
+   "date": "Wed, 06 May 2026 07:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUSHR4aTk2N3c4OC0xYmtkMVZTaUJwcWlqM1NBeWMzZDdkMEE1TnRMeUdKOGZOS3M2M2JGNkowaUZ4MW84QmZ1YXhaQVBseWxKaXpocDdRTFNzNjJ6UGx2c1RXc05JbG94Q2d1WQ?oc=5",
+   "tag": "Carmignac Patrimoine",
+   "categorie": "uc",
+   "sentiment": "positive"
+  },
+  {
    "titre": "CONSERVATEUR HORIZON 2031 (FR001400PL02) - FranceTransactions.com",
    "source": "FranceTransactions.com",
    "date": "Mon, 26 Jan 2026 08:00:00 GMT",
@@ -338,15 +329,6 @@
    "date": "Wed, 12 Jan 2022 16:36:39 GMT",
    "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUXl0NjdwQl9jcU1lQ1ZRRElGUGFwVFVrYnhoVG0xYXV3MlNZeTlTQmtCdEFqYkVfcWdOdFJJbTFWd3VKbVdoZmF0NjJsZkdrQlJRT0xGQmVwZmtId2ozZXQyNnlFOXpuM2lHWmFZN3RxQ21pem9ySnFVVVJFdHJKY01ZcURYZGhGYkxJ?oc=5",
    "tag": "DNCA Invest SRI Norden Europe",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Carmignac Patrimoine renforce son équipe de gestion - Profession CGP",
-   "source": "Profession CGP",
-   "date": "Thu, 15 Apr 2021 07:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdkJWVkVvQ3R1cTZJUzB6OUQ3OVp5cHhqbm0tVEtqTURwNzNjRUc1RG5sWVNQVlRaVTVkOTh6SmNlTkFQWUJvYlptZzROdldLMml6RzFNNkxTWEtsWkpoRlM4U0xyLTlEcVIxYXVzTjNUTGNUT0tDaVZLTDN3NzVwSVY4VWlGVU9oQzhDUTFMLTFpUWhtdXp3cjNhQmVMbU4xZHNzZDdTZmsxZUhFS0ZXSFlXdXBac2tyTFE?oc=5",
-   "tag": "Carmignac Patrimoine",
    "categorie": "uc",
    "sentiment": "neutre"
   }
