@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-27T17:59:18.435Z",
+ "genere": "2026-12-27T22:07:11.627Z",
  "globales": [
   {
    "titre": "Le Cac 40 s'offre une sixième hausse avant Noël, la détente commerciale l'emporte sur les tensions autour des puces - Investir Les Echos",
@@ -9,6 +9,15 @@
    "tag": "Marchés",
    "categorie": "globale",
    "sentiment": "neutre"
+  },
+  {
+   "titre": "La BCE doit marquer une pause dans ses hausses de taux - Stournaras - Zonebourse Suisse",
+   "source": "Zonebourse Suisse",
+   "date": "Thu, 24 Dec 2026 12:18:13 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTVZsRy1IWmNFeHk5Y1BidGRwU2lkOGp6cTEyTkUtVVU3ZjZQYWhWdmd4RkhXSHlsbHoweTVZelJ0S01kblJvRnJXMzhJSXNlNWVTM0tjRlZrSlhtcVU3QkhsdkR1NEJMQlV6VHNYYkh3cFNRZV91ZVlSaGY5UHg1a3Y5M1VMQ1JsaDFlNTIxcThod084bndLRDRCdzNMUUZxRzRZX01va2poWFk1SGxfdmZ3OEdxa2ttelZQLUlSMFRKVGc?oc=5",
+   "tag": "International",
+   "categorie": "globale",
+   "sentiment": "positive"
   },
   {
    "titre": "Pas de trêve à la hausse du Cac 40, Washington et Pékin offrent six mois de trêve commerciale supplémentaires aux marchés avant Noël - Investir Les Echos",
@@ -122,6 +131,15 @@
   }
  ],
  "eco": [
+  {
+   "titre": "Google déploie des garde-fous pour Gemini afin de limiter les risques cryptographiques - Zonebourse Suisse",
+   "source": "Zonebourse Suisse",
+   "date": "Sun, 27 Dec 2026 21:34:10 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOUFpWbm1SZUhpX1EyUW9YZlVkRFZTZVFFbUtvVlB2em4yUTlhMkZZV1YxOU9zX1QwTjZXdlZfUTM2dHZReDJHd1g1NXJTbFA3SzdfRndzSTFnYVVvcTBJbm5vTDZrZG53eElTZHJfS3JGSDdVN2ZDdHg0M3FwOTVfVXJwSS1DcUhCRDBVd01TRWtrRWc2bU1selBWOVhwVFF1dHRpVER4bkRuUW5xTkltUUo3MTBHRkdNT0ppeTN5OXNtVzJCWWNRRHdpOWdZa3RrY3AzY3BqZ1ZOODhyVEc4?oc=5",
+   "tag": "bourse",
+   "categorie": "eco",
+   "sentiment": "negative"
+  },
   {
    "titre": "Il quitte une économie en forte croissance: le gouverneur de la banque d'Israël démissionne de son mandat et recommande de recruter plus de soldats",
    "source": "BFM Économie",
