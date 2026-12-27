@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-27T11:43:16.256Z",
+ "genere": "2026-12-27T17:59:18.435Z",
  "globales": [
   {
    "titre": "Le Cac 40 s'offre une sixième hausse avant Noël, la détente commerciale l'emporte sur les tensions autour des puces - Investir Les Echos",
@@ -123,11 +123,65 @@
  ],
  "eco": [
   {
-   "titre": "SMBC prévoit de racheter la banque indienne Yes Bank, rapporte Nikkei - Zonebourse",
-   "source": "Zonebourse",
-   "date": "Sun, 27 Dec 2026 11:37:11 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQb003MmlpUGhQR3laV1hESGptMXMxNDJpeUVONDBIdkNpWFEwSWpKa2ZhSjE1cFljNmNxVDhQeTBoWEZXR2xMc3ZZVXNPUXRyMEh0Qkh5emRieURjY3d0OTFEcml4em9wU3J1NjEzLURUUjVhVTBXSGtKNUszSjhBeGVIREJjVWo2TzN2bVNtSm9kSDI0c0JsT0paMW5TQWZTQ1BsYjFLdVBtd3RGYmJ5akRXMDVNQ2NQbUw1LVdidmQ4MFRDVFRsNg?oc=5",
-   "tag": "bourse",
+   "titre": "Il quitte une économie en forte croissance: le gouverneur de la banque d'Israël démissionne de son mandat et recommande de recruter plus de soldats",
+   "source": "BFM Économie",
+   "date": "Sun, 27 Dec 2026 17:56:31 GMT",
+   "lien": "https://www.bfmtv.com/economie/international/il-quitte-une-economie-en-forte-croissance-le-gouverneur-de-la-banque-d-israel-demissionne-de-son-mandat-et-recommande-de-recruter-plus-de-soldats_AD-202612270211.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
+  {
+   "titre": "La BCE conseille de garder 70 à 100 euros en espèces par personne dans un foyer: les cyberattaques à répétition pourraient finalement enrayer le déclin du cash",
+   "source": "BFM Économie",
+   "date": "Sun, 27 Dec 2026 15:01:52 GMT",
+   "lien": "https://www.bfmtv.com/economie/economie-social/france/la-bce-conseille-de-garder-70-a-100-euros-en-especes-par-personne-dans-un-foyer-les-cyberattaques-a-repetition-pourraient-finalement-enrayer-le-declin-du-cash_AD-202612270156.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Wall Street : les investisseurs attendent le compte rendu de la Fed pour clôturer une année mouvementée pour les actions américaines - Zonebourse Suisse",
+   "source": "Zonebourse Suisse",
+   "date": "Sun, 27 Dec 2026 14:03:36 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPLTFkdkNVTnZFbmEtRGFhcXpXV0JoOGlZV3BsRFBoZzYzcWxFNEpVcllKcUNsdXc4QkVCUC1MbjhvY1BQTlJoZGIxT1BOamZfYmdLcUZWSXF1TlhpNkFqaHY4SEFwSkl2ZWw1SFhQOHJsdWpQQzVEb1k0VkIwOUJIX05STS1UT1F6SWxRaERrN0haMTVGWGpzNjlzZHpFa1VjdzJwSWd1S1JrS3RIUjV3WkdRZ3JnVEx4YXA0bmVKeTZvYjdTZjVDWHc4dGc0T2RVVWdnVEFrX3NaZHBMRXFEU1pKTDZzeHZSTTFUVDdkTQ?oc=5",
+   "tag": "Fed taux",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Les investisseurs attendent le compte-rendu de la Fed pour clôturer une année marquée par la volatilité des actions américaines - TradingView",
+   "source": "TradingView",
+   "date": "Sun, 27 Dec 2026 14:00:39 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sVUJ0SHl6SFJRcWNRY1E4Z3VDclpSYjBWNmxmTkdmSHJvd19SZm9IMlMxWVZkcm5zQ0xfaERMXzlEZmdMbklXZXVLZG5fRDFSMWY3M0d6SzR3Tmx1LVpkazQzb0liQTk1bjRYWk5rMDVWN0ZPZXpz?oc=5",
+   "tag": "Fed taux",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "La semaine à venir à Wall Street-Les investisseurs attendent le compte-rendu de la Fed pour clôturer une année - Boursorama",
+   "source": "Boursorama",
+   "date": "Sun, 27 Dec 2026 14:00:39 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxNUHIyclJQNzZwb28tTkRmS25FdUxOcVhNal9nTUhvZ2hVYnlnazdYbnFfQkZZRUlxb1lhMEdWX25PUnpHb1NQTFRJdnNjd0hWM01RWjY2b1k3YU9WX1l1QjFoYXdRaVp3clJ0TkNhZFd2bFF0blR3a3g4VE94NVYyOHRDYlFEbURwc2xZZ1JFVV9ZajZwU3lvWEg2RlFUd3EtREYxMkJXMGI0X0FEbEpoZFlZS0JBc1l4Q0RiTnExYUZPMDNOMmNPd3kzd0l4WGp5NU91VTZfZktmRzZMejVDRlMycVBGZTI5RFpVZjlnUFN3UWtjQlRCWkJKZmlIWVBnU21BT3h5Njd1aVhyX08zcGI5aFdWQUxUNkhacXREU0JOdDZHaHlWS1lJdy1YVGZUXzRuc0JNeVBsVUgzR1FKWnBCMEhxc3VCTU1oZUJUSUlDNHdGbWZpZGhR0gHfAkFVX3lxTE5sWEE2dFpZTTR3ODlfUXdzVkhSRGp4MWdVMjM1VGRNZENTQ25abU5wdkQ2eTJUQXVOZlQ0eUpBanZMUkQyVmtTUWtWOG00Y0c1YkxwczNJTDQwbjVVM2NHNHJTVDljMnhDSXk5ZUtFSzlFend3N25CMHZhZmJ5RGJoem9wbk1vbTlHWUJwdEQtT0o2SG5GcDd4QUVTbUh2eGVwemJzbGRUcVhDRk9jRFBXX0VVNWFMNkUtX0FHMkQxZmozcS1SalRIeUswZ3RvMzMyWDZkTG5CMXNNaWNrNnNsU1B6N2JyMHNsSUdIN0ZqUlJ3cXRkVnJQcVRhLUhmdkNtTnM1dVlHRkc5NGF2ZzJYNEF2bFNuSGpzZko2M1Z6UjdGMThsMW5YTWVreXlpYUUwellTNlRlM3ZyeDBnUGd0S0xjVkRwREl1OGpVR2JkZERfcUNWaGZYVXlOR2Z6SQ?oc=5",
+   "tag": "Fed taux",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Bientôt des camemberts et du brie américains: le gouvernement appelle à une \"réponse européenne\" (les agriculteurs français réclament déjà des surtaxes)",
+   "source": "BFM Économie",
+   "date": "Sun, 27 Dec 2026 13:52:37 GMT",
+   "lien": "https://www.bfmtv.com/economie/entreprises/agriculture/bientot-des-camemberts-et-du-brie-americains-le-gouvernement-appelle-a-une-reponse-europeenne-les-agriculteurs-francais-reclament-deja-des-surtaxes_AD-202612270144.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Crédit immobilier : jusqu’à 6 800 euros de capacité d’emprunt en moins - Le Revenu",
+   "source": "Le Revenu",
+   "date": "Sun, 27 Dec 2026 13:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNENZSC1sV0Z2eFRNclhqQkdpOTBZSmppOERQY3JWRlpZTWdNRmNUUUNUVWdCODliakJ4eldtZW5TLS0taUFzUTF6MW1NcGJDOW9GSEtMT3RaWU1VQjJjV2drMFVVSmNJU3I0SHdsVFhNcGVpOG1KZmhoQUVFSGo1UURGNzM4SGhEUEFIV3pYSFlMb3RDTlhvbEM5WHNtUF9GZS1aVXVMaE9vVVZxSEpHQkZQOWs0SGUwb3FoVlZ0OUFsSUtKX0pkbW4wOW1kVGdrZmdpdW82S2hvZ3dSRzJIcUtEQQ?oc=5",
+   "tag": "BCE taux",
    "categorie": "eco",
    "sentiment": "neutre"
   },
@@ -157,24 +211,15 @@
    "tag": "BFM Économie",
    "categorie": "eco",
    "sentiment": "negative"
-  },
-  {
-   "titre": "Argentine: Javier Milei prédit une \"fin inévitable\" de l’inflation et défend son bilan économique à dix mois des élections présidentielles de 2027",
-   "source": "BFM Économie",
-   "date": "Fri, 25 Dec 2026 19:18:47 GMT",
-   "lien": "https://www.bfmtv.com/economie/international/argentine-javier-milei-predit-une-fin-inevitable-de-l-inflation-et-defend-son-bilan-economique-a-dix-mois-des-elections-presidentielles-de-2027_AD-202612250275.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
   }
  ],
  "fiscal": [],
  "uc": [
   {
-   "titre": "Magellan Copper & Gold adquirirá el 50% de Royal Copper por $55,000 - TradingView",
+   "titre": "Magellan Copper and Gold Corporation (MAGE) Reports Blue Queen Samples Up to 8.93 g/t Gold - TradingView",
    "source": "TradingView",
-   "date": "Tue, 22 Dec 2026 17:38:03 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iVDUyS3hHSThQVUZxWjVFMWtyWkJ6MGJwWjhpNWI3QW1oMG82Q2hVUEFVNVN0a1N0TWFobnhqejlkaXQ4MDdqVlgwVnhQdlp3NXExMVZuSW9sbGkxTjdhRmtqZ2pWUUZTYnVhMQ?oc=5",
+   "date": "Mon, 21 Dec 2026 11:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbjRlWk5UZGNReFZ4T1pYMExNWUI5U1BPdk5lbVlOZGFpY01ESlZXSkdqUl9XV2czOWZidkZnckF1WmM3aDNNTjB5VHdPc0FKS29NUnFyRU9SMGFfTzJjdVJ2djJnZGprVzBYZm9VY1YwbFA3aGl3WFgtOGRYVUtqUDBSaERJMVMxY3JQN1VGRXd2anc1T2JySnJSYVdTUTNOTDNJeFZ4LXA2Vi1VRXlsZl9TUlNZRDUtTmtOSVpqcFA5d3hxVU1sUVhYOXJaX04zVXlOOWRwaDMwcFpEbG5mMHFEZw?oc=5",
    "tag": "Magellan",
    "categorie": "uc",
    "sentiment": "neutre"
@@ -198,19 +243,19 @@
    "sentiment": "neutre"
   },
   {
+   "titre": "PARIS : Conseil et Tech - Magellan finalise l'acquisition d'une division de Worldline et se réinvente à l'ère de l'IA - Presse Agence",
+   "source": "Presse Agence",
+   "date": "Fri, 18 Dec 2026 00:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYUpUU3BvQ19nZFNLZU0wV25SVlgzVGhPc2FTdm51VG5YdnlKNzM2MHVyU0lNelNBX3FaT0FtdVotTGtCOFpNNGtpRUZjSjQ3RV9DMmZtZk52VzRnYjRlUnlrY2p5SWJOazB5UHJaTS1TV05lZy04M2NkYW42cC1iS3pBT1dSNnZCYUR5ZGd3MXV6ekhLcEdCX1FDbnh4T3ZWRC1YVExpX0czTlBRMHRRRWxrcG8yQ1ppRS0xaXlsNm5vYzQ2Z2RILTdOamdiNzQ?oc=5",
+   "tag": "Magellan",
+   "categorie": "uc",
+   "sentiment": "negative"
+  },
+  {
    "titre": "C'est qui Magellan ? en replay - 1 jour, 1 question - France TV",
    "source": "France TV",
    "date": "Thu, 17 Dec 2026 23:09:33 GMT",
    "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMlVMS01WWmF4U0otYVRMRlF1YTdjSDM5WVUtY3BLczMxeGQwS29LSmo0cHhtaml5VThoV2xwT2QyOVVQbnRFUjFoS08ya2pLTUtwT2xQdFliY3JRR2VYRExCWGl3NnZ2QnFTZGM0cDBsaWVzTGZKZUxqU1BWbFJ5WC1uZHZqQQ?oc=5",
-   "tag": "Magellan",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "« Pour une fois, je ne me suis pas inspiré du Périgord » : pour son spectacle « Pigafetta, la mémoire de Magellan », Jean Bonnefon fait « le tour du monde en 80 minutes à Périgueux - Dordogne Libre",
-   "source": "Dordogne Libre",
-   "date": "Mon, 14 Dec 2026 05:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNYzg3OE9HQUtpSUMyYkVCcmxybXl0cTVlZzB1T1YzU1diMlNQMnZpSG14cC1XYlNWcF9Gb2tMTGZtS013WGZSNUxlZnp0emllNTF2bWdfUVlkcENZT3p5N0E0OWpvMU91T3VuY3lIcUhvVkpad1hYdlZkczFFeUJsSTVQUXdnS2Y0RDNmU0NwaDlIbTRYbXJJXzRnN3kwV3lTVE9hRWlwOXJyVmhLQ3kzQVk1c3c0TGlta2FNazJhdGZ3YXlHQkh5bG84NHdKU3B6ZFNYZ01GQTJYS0ZmV0ZQMnhCSUNXQW1ZLW5DZDVwMnUyRUJZSzFmclh1Y25NQnp3ZWdUVlc1RFowVk1ZSVZQZlhraVh2c2lVRXVMTXdieXMzRmE1emN5WXRZYlpHZHJzQUZZQU9jR21zeVhqSU9LQVBXbUhQNXpjZ1E?oc=5",
    "tag": "Magellan",
    "categorie": "uc",
    "sentiment": "neutre"
