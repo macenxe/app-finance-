@@ -1,48 +1,48 @@
 {
-  "genere": "2026-12-22T08:53:41.806Z",
+  "genere": "2026-12-28T14:24:31.659Z",
   "indices": [
     {
       "sousJacent": "^STOXX50E",
-      "dernierCours": 6194.98,
-      "heureCours": "2026-12-22T08:38:30.000Z",
-      "variationPct": 0.5635612,
+      "dernierCours": 6261.47,
+      "heureCours": "2026-12-28T14:09:30.000Z",
+      "variationPct": 0.06840033,
       "nom": "Euro Stoxx 50"
     },
     {
       "sousJacent": "^GSPC",
-      "dernierCours": 7349.16,
-      "heureCours": "2026-12-21T21:43:54.000Z",
-      "variationPct": 0.6550872,
+      "dernierCours": 7430.93,
+      "heureCours": "2026-12-24T18:41:06.000Z",
+      "variationPct": 0.71140015,
       "nom": "S&P 500"
     },
     {
       "sousJacent": "^IXIC",
-      "dernierCours": 25017.283,
-      "heureCours": "2026-12-21T22:15:59.000Z",
-      "variationPct": 0.5187343,
+      "dernierCours": 25187.15,
+      "heureCours": "2026-12-24T19:15:59.000Z",
+      "variationPct": 0.6318686,
       "nom": "Nasdaq"
     },
     {
       "sousJacent": "^FCHI",
-      "dernierCours": 8302.73,
-      "heureCours": "2026-12-22T08:38:30.000Z",
-      "variationPct": 0.98717314,
+      "dernierCours": 8389.34,
+      "heureCours": "2026-12-28T14:09:30.000Z",
+      "variationPct": 0.08516879,
       "nom": "CAC 40"
     },
     {
       "sousJacent": "SX7E.PA",
-      "dernierCours": 280.34,
-      "heureCours": "2026-12-22T08:38:30.000Z",
-      "variationPct": 1.4842166232261678,
+      "dernierCours": 282.72,
+      "heureCours": "2026-12-28T14:09:30.000Z",
+      "variationPct": 0.1665190434012497,
       "nom": "Euro Stoxx Banks"
     }
   ],
   "taux": [
     {
       "sousJacent": "^TNX",
-      "dernierCours": 5.0099998,
-      "heureCours": "2026-12-21T19:59:52.000Z",
-      "variationPct": 0.6226081,
+      "dernierCours": 5.024,
+      "heureCours": "2026-12-28T14:09:23.000Z",
+      "variationPct": -0.07954873,
       "nom": "US 10 ans"
     },
     {
@@ -63,9 +63,9 @@
       "nom": "CMS 10 ans",
       "sousJacent": "CMS10",
       "dernierCours": 3.04,
-      "heureCours": "2026-12-22T08:53:41.806Z",
+      "heureCours": "2026-12-28T14:24:31.659Z",
       "manuel": true,
-      "dateMaj": "22/12/2026"
+      "dateMaj": "28/12/2026"
     }
   ],
   "produits": [
@@ -86,14 +86,14 @@
       "id": 1,
       "cours": {
         "sousJacent": "SX7E.PA",
-        "dernierCours": 280.34,
-        "heureCours": "2026-12-22T08:38:30.000Z",
-        "variationPct": 1.4842166232261678,
+        "dernierCours": 282.72,
+        "heureCours": "2026-12-28T14:09:30.000Z",
+        "variationPct": 0.1665190434012497,
         "nom": "Euro Stoxx Banks"
       },
       "indicateurs": {
         "produitId": 1,
-        "pctStrike": 102.639768608355,
+        "pctStrike": 103.51114853732656,
         "zoneAutocall": true
       }
     },
@@ -114,14 +114,14 @@
       "id": 2,
       "cours": {
         "sousJacent": "SX7E.PA",
-        "dernierCours": 280.34,
-        "heureCours": "2026-12-22T08:38:30.000Z",
-        "variationPct": 1.4842166232261678,
+        "dernierCours": 282.72,
+        "heureCours": "2026-12-28T14:09:30.000Z",
+        "variationPct": 0.1665190434012497,
         "nom": "Euro Stoxx Banks"
       },
       "indicateurs": {
         "produitId": 2,
-        "pctStrike": 102.639768608355,
+        "pctStrike": 103.51114853732656,
         "zoneAutocall": true
       }
     },
@@ -142,14 +142,14 @@
       "id": 3,
       "cours": {
         "sousJacent": "SX7E.PA",
-        "dernierCours": 280.34,
-        "heureCours": "2026-12-22T08:38:30.000Z",
-        "variationPct": 1.4842166232261678,
+        "dernierCours": 282.72,
+        "heureCours": "2026-12-28T14:09:30.000Z",
+        "variationPct": 0.1665190434012497,
         "nom": "Euro Stoxx Banks"
       },
       "indicateurs": {
         "produitId": 3,
-        "pctStrike": 102.639768608355,
+        "pctStrike": 103.51114853732656,
         "zoneAutocall": true
       }
     },
@@ -170,14 +170,14 @@
       "id": 4,
       "cours": {
         "sousJacent": "SX7E.PA",
-        "dernierCours": 280.34,
-        "heureCours": "2026-12-22T08:38:30.000Z",
-        "variationPct": 1.4842166232261678,
+        "dernierCours": 282.72,
+        "heureCours": "2026-12-28T14:09:30.000Z",
+        "variationPct": 0.1665190434012497,
         "nom": "Euro Stoxx Banks"
       },
       "indicateurs": {
         "produitId": 4,
-        "pctStrike": 108.77696725128044,
+        "pctStrike": 109.70045010088467,
         "zoneAutocall": true
       }
     },
@@ -198,14 +198,14 @@
       "id": 5,
       "cours": {
         "sousJacent": "SX7E.PA",
-        "dernierCours": 280.34,
-        "heureCours": "2026-12-22T08:38:30.000Z",
-        "variationPct": 1.4842166232261678,
+        "dernierCours": 282.72,
+        "heureCours": "2026-12-28T14:09:30.000Z",
+        "variationPct": 0.1665190434012497,
         "nom": "Euro Stoxx Banks"
       },
       "indicateurs": {
         "produitId": 5,
-        "pctStrike": 108.77696725128044,
+        "pctStrike": 109.70045010088467,
         "zoneAutocall": true
       }
     },
@@ -226,14 +226,14 @@
       "id": 6,
       "cours": {
         "sousJacent": "SX7E.PA",
-        "dernierCours": 280.34,
-        "heureCours": "2026-12-22T08:38:30.000Z",
-        "variationPct": 1.4842166232261678,
+        "dernierCours": 282.72,
+        "heureCours": "2026-12-28T14:09:30.000Z",
+        "variationPct": 0.1665190434012497,
         "nom": "Euro Stoxx Banks"
       },
       "indicateurs": {
         "produitId": 6,
-        "pctStrike": 108.77696725128044,
+        "pctStrike": 109.70045010088467,
         "zoneAutocall": true
       }
     },
@@ -254,14 +254,14 @@
       "id": 7,
       "cours": {
         "sousJacent": "SX7E.PA",
-        "dernierCours": 280.34,
-        "heureCours": "2026-12-22T08:38:30.000Z",
-        "variationPct": 1.4842166232261678,
+        "dernierCours": 282.72,
+        "heureCours": "2026-12-28T14:09:30.000Z",
+        "variationPct": 0.1665190434012497,
         "nom": "Euro Stoxx Banks"
       },
       "indicateurs": {
         "produitId": 7,
-        "pctStrike": 94.43826848576721,
+        "pctStrike": 95.2400202122284,
         "zoneAutocall": false
       }
     },
@@ -282,14 +282,14 @@
       "id": 8,
       "cours": {
         "sousJacent": "SX7E.PA",
-        "dernierCours": 280.34,
-        "heureCours": "2026-12-22T08:38:30.000Z",
-        "variationPct": 1.4842166232261678,
+        "dernierCours": 282.72,
+        "heureCours": "2026-12-28T14:09:30.000Z",
+        "variationPct": 0.1665190434012497,
         "nom": "Euro Stoxx Banks"
       },
       "indicateurs": {
         "produitId": 8,
-        "pctStrike": 94.43826848576721,
+        "pctStrike": 95.2400202122284,
         "zoneAutocall": false
       }
     },
@@ -310,14 +310,14 @@
       "id": 9,
       "cours": {
         "sousJacent": "SX7E.PA",
-        "dernierCours": 280.34,
-        "heureCours": "2026-12-22T08:38:30.000Z",
-        "variationPct": 1.4842166232261678,
+        "dernierCours": 282.72,
+        "heureCours": "2026-12-28T14:09:30.000Z",
+        "variationPct": 0.1665190434012497,
         "nom": "Euro Stoxx Banks"
       },
       "indicateurs": {
         "produitId": 9,
-        "pctStrike": 94.43826848576721,
+        "pctStrike": 95.2400202122284,
         "zoneAutocall": false
       }
     },
@@ -338,14 +338,14 @@
       "id": 10,
       "cours": {
         "sousJacent": "SX7E.PA",
-        "dernierCours": 280.34,
-        "heureCours": "2026-12-22T08:38:30.000Z",
-        "variationPct": 1.4842166232261678,
+        "dernierCours": 282.72,
+        "heureCours": "2026-12-28T14:09:30.000Z",
+        "variationPct": 0.1665190434012497,
         "nom": "Euro Stoxx Banks"
       },
       "indicateurs": {
         "produitId": 10,
-        "pctStrike": 98.3131685078029,
+        "pctStrike": 99.14781693845346,
         "zoneAutocall": false
       }
     },
@@ -366,14 +366,14 @@
       "id": 11,
       "cours": {
         "sousJacent": "SX7E.PA",
-        "dernierCours": 280.34,
-        "heureCours": "2026-12-22T08:38:30.000Z",
-        "variationPct": 1.4842166232261678,
+        "dernierCours": 282.72,
+        "heureCours": "2026-12-28T14:09:30.000Z",
+        "variationPct": 0.1665190434012497,
         "nom": "Euro Stoxx Banks"
       },
       "indicateurs": {
         "produitId": 11,
-        "pctStrike": 98.3131685078029,
+        "pctStrike": 99.14781693845346,
         "zoneAutocall": false
       }
     },
@@ -394,14 +394,14 @@
       "id": 12,
       "cours": {
         "sousJacent": "SX7E.PA",
-        "dernierCours": 280.34,
-        "heureCours": "2026-12-22T08:38:30.000Z",
-        "variationPct": 1.4842166232261678,
+        "dernierCours": 282.72,
+        "heureCours": "2026-12-28T14:09:30.000Z",
+        "variationPct": 0.1665190434012497,
         "nom": "Euro Stoxx Banks"
       },
       "indicateurs": {
         "produitId": 12,
-        "pctStrike": 98.3131685078029,
+        "pctStrike": 99.14781693845346,
         "zoneAutocall": false
       }
     },
@@ -423,7 +423,7 @@
       "cours": {
         "sousJacent": "CMS10",
         "dernierCours": 3.04,
-        "heureCours": "2026-12-22T08:53:41.806Z"
+        "heureCours": "2026-12-28T14:24:31.659Z"
       },
       "indicateurs": {
         "produitId": 13,
@@ -449,7 +449,7 @@
       "cours": {
         "sousJacent": "CMS10",
         "dernierCours": 3.04,
-        "heureCours": "2026-12-22T08:53:41.806Z"
+        "heureCours": "2026-12-28T14:24:31.659Z"
       },
       "indicateurs": {
         "produitId": 14,
@@ -475,7 +475,7 @@
       "cours": {
         "sousJacent": "CMS10",
         "dernierCours": 3.04,
-        "heureCours": "2026-12-22T08:53:41.806Z"
+        "heureCours": "2026-12-28T14:24:31.659Z"
       },
       "indicateurs": {
         "produitId": 15,
@@ -501,7 +501,7 @@
       "cours": {
         "sousJacent": "CMS10",
         "dernierCours": 3.04,
-        "heureCours": "2026-12-22T08:53:41.806Z"
+        "heureCours": "2026-12-28T14:24:31.659Z"
       },
       "indicateurs": {
         "produitId": 16,
@@ -526,13 +526,13 @@
       "id": 17,
       "cours": {
         "sousJacent": "STLAM.MI",
-        "dernierCours": 2.9505,
-        "heureCours": "2026-12-22T08:38:37.000Z",
-        "variationPct": 3.9450507
+        "dernierCours": 2.962,
+        "heureCours": "2026-12-28T14:09:25.000Z",
+        "variationPct": 1.1266642
       },
       "indicateurs": {
         "produitId": 17,
-        "pctStrike": 34.91715976331361,
+        "pctStrike": 35.05325443786983,
         "zoneAutocall": false
       }
     },
@@ -553,13 +553,13 @@
       "id": 18,
       "cours": {
         "sousJacent": "CAP.PA",
-        "dernierCours": 128.7,
-        "heureCours": "2026-12-22T08:36:28.000Z",
-        "variationPct": 0.8225581
+        "dernierCours": 130,
+        "heureCours": "2026-12-28T14:09:11.000Z",
+        "variationPct": 0.19267823
       },
       "indicateurs": {
         "produitId": 18,
-        "pctStrike": 121.30065975494814,
+        "pctStrike": 122.52591894439209,
         "zoneAutocall": true
       }
     },
@@ -580,13 +580,13 @@
       "id": 19,
       "cours": {
         "sousJacent": "RHM.DE",
-        "dernierCours": 800.5,
-        "heureCours": "2026-12-22T08:38:17.000Z",
-        "variationPct": 1.1370815
+        "dernierCours": 856,
+        "heureCours": "2026-12-28T14:09:22.000Z",
+        "variationPct": 3.8456888
       },
       "indicateurs": {
         "produitId": 19,
-        "pctStrike": 69.59659189706137,
+        "pctStrike": 74.42183968005564,
         "zoneAutocall": false
       }
     },
@@ -607,13 +607,13 @@
       "id": 20,
       "cours": {
         "sousJacent": "RI.PA",
-        "dernierCours": 68.02,
-        "heureCours": "2026-12-22T08:37:16.000Z",
-        "variationPct": 1.099878
+        "dernierCours": 67.88,
+        "heureCours": "2026-12-28T14:07:21.000Z",
+        "variationPct": -0.29377875
       },
       "indicateurs": {
         "produitId": 20,
-        "pctStrike": 95.88384550324217,
+        "pctStrike": 95.68649563010995,
         "zoneAutocall": false
       }
     }

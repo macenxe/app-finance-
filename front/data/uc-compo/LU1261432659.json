@@ -1,51 +1,51 @@
 {
  "isin": "LU1261432659",
  "alloc": {
-  "action": 99.2,
-  "obligation": 0.1,
-  "liquidite": 0.8,
+  "action": 96.8,
+  "obligation": 0.4,
+  "liquidite": 2.8,
   "autre": 0
  },
  "secteurs": [
   {
    "nom": "Technologie",
-   "pct": 29.8
+   "pct": 27.2
   },
   {
    "nom": "Industrie",
-   "pct": 15.3
+   "pct": 16.8
   },
   {
    "nom": "Finance",
-   "pct": 14.1
+   "pct": 14.6
   },
   {
    "nom": "Santé",
-   "pct": 10.5
-  },
-  {
-   "nom": "Communication",
-   "pct": 10.3
+   "pct": 10.8
   },
   {
    "nom": "Conso. cyclique",
-   "pct": 9.6
+   "pct": 9.9
   },
   {
-   "nom": "Services collectifs",
-   "pct": 3.3
+   "nom": "Communication",
+   "pct": 8.8
   },
   {
    "nom": "Énergie",
-   "pct": 3.3
+   "pct": 4.1
   },
   {
    "nom": "Matériaux",
-   "pct": 2.8
+   "pct": 3.5
+  },
+  {
+   "nom": "Services collectifs",
+   "pct": 3.4
   },
   {
    "nom": "Conso. de base",
-   "pct": 1
+   "pct": 0.9
   },
   {
    "nom": "Immobilier",
@@ -55,43 +55,39 @@
  "holdings": [
   {
    "nom": "Microsoft Corp",
-   "pct": 5.5
+   "pct": 5.7
   },
   {
    "nom": "Alphabet Inc Class A",
-   "pct": 5.2
+   "pct": 4.2
   },
   {
    "nom": "NVIDIA Corp",
-   "pct": 4.5
+   "pct": 4.1
   },
   {
    "nom": "Amazon.com Inc",
-   "pct": 3.9
-  },
-  {
-   "nom": "Meta Platforms Inc Class A",
-   "pct": 3.1
+   "pct": 3.8
   },
   {
    "nom": "JPMorgan Chase & Co",
-   "pct": 2.8
+   "pct": 2.9
   },
   {
-   "nom": "Marvell Technology Inc",
-   "pct": 2.5
+   "nom": "Meta Platforms Inc Class A",
+   "pct": 2.7
   },
   {
    "nom": "Apple Inc",
-   "pct": 2.3
+   "pct": 2.4
   },
   {
-   "nom": "ASML Holding NV",
+   "nom": "Mastercard Inc Class A",
    "pct": 2
   },
   {
-   "nom": "KBC Groupe NV",
-   "pct": 1.9
+   "nom": "ASML Holding NV",
+   "pct": 1.8
   }
  ]
 }
