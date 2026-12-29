@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-29T13:27:09.723Z",
+ "genere": "2026-12-29T21:09:03.069Z",
  "globales": [
   {
    "titre": "Cac 40 : L’indice parisien a ouvert la séance en hausse de +0.02% - BFM Bourse",
@@ -49,29 +49,20 @@
  ],
  "produits": [
   {
+   "titre": "Stellantis rebondit en Bourse, la piste Dongfeng en France se précise - Le Revenu",
+   "source": "Le Revenu",
+   "date": "Mon, 28 Dec 2026 13:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTUdHRjNhQ3VrS0hleHBQamtnOVdtaTcxMjlLazhRNGNYdjIyZ2xmSEFXMmVxaFNVdnVlTHZXNnpJRUpDZmxJQWdIRGVUVFJ6emFhS0F0WnNkTUNOY2pMX0Q5Ym5NeExzOFN3OVRXQVF6Rkc1X094VDFFSTJGalE5UzR3eGF4dUJRMDkyZUxXOFh5dXBIeXUyQi01SVp2ZXM5VzluXzRuRG94aXFiV3BHNlJ3bFE0TGstSTJVWk44c2JaQ3l4VWdLY1NucDZZa0F4MG1KQjJfNVFhdWdla2dBVTNidw?oc=5",
+   "tag": "Stellantis",
+   "categorie": "produits",
+   "sentiment": "positive"
+  },
+  {
    "titre": "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris - Boursorama",
    "source": "Boursorama",
-   "date": "Tue, 29 Dec 2026 09:58:30 GMT",
+   "date": "Mon, 28 Dec 2026 08:00:00 GMT",
    "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ta1FZdnY5UVUzYUVtX2hTeFJrVEtVcjlFVTl4MVVwQjA0REFoWk9GdjQwQi1vOXRBVTVLSDZXOW12d1RXR0Z3WXNEV0c0WUxO?oc=5",
    "tag": "Pernod Ricard",
-   "categorie": "produits",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Cac 40 : L’indice parisien a ouvert la séance en baisse de -0.11% - BFM Bourse",
-   "source": "BFM Bourse",
-   "date": "Mon, 28 Dec 2026 08:06:50 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbjhGTUpkX2VaZHZPaENPX1NkN0hMWXRhc2FJaU5oV0ZNZXk5SWxYd2tNOXcyM3lLWTI0bGlEc0tzZlEyc0RTb2NuR0VxRUN1M09xd2tGdWVWQUtudkN0TnFiM0Z4Qk5lUmFSaUhwUWwwVmlWQ2NneTlDZWthd2NXeWpvOExMbkJrY1dXbDJYNkludGhseVVnZDJMOGZ3dWlSdDcwMEZReGR3M3AtM0hSZ2xBaExZYXN1ZHZZRThrLV9KZ2szUkhPWDN3?oc=5",
-   "tag": "CAC 40",
-   "categorie": "produits",
-   "sentiment": "negative"
-  },
-  {
-   "titre": "STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris - Boursorama",
-   "source": "Boursorama",
-   "date": "Sun, 27 Dec 2026 21:25:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NR0Rfci13d0ZjSVNlQXVlSU5WdG9HZTJmNTRzZ1BhWXhiQzlKa1diY25Ebi1KS0ZiN0NLWENYOTRFOUtLRjVvWmRsdk1NUS0zblRQeg?oc=5",
-   "tag": "Stellantis",
    "categorie": "produits",
    "sentiment": "neutre"
   },
@@ -81,6 +72,15 @@
    "date": "Thu, 24 Dec 2026 13:19:44 GMT",
    "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOVk1aWXJtTTZVSU5wdENZQTB3X3MxaFBhSDZuekN0ZEc1SmluOWJwRnNEYVZhSGtweG9wbEdLa3Rvd3hMTHRlVzFFRWdPZDhzeTZBUnBGNFZQdUY4N2JEQ21qVDVWNHRQVkdHaVRua3BRTEFyeGlFei13aFBXWmlObkpjYkxJR3JiN1d6bHU0Slg3SG1WbktsUGUxeGZwN2dwbkxEM0JkOEQ5ZW96c0VFUHdTYXl4Nl9fS0h4Nk9VdmJkNVlmZ2pSNVRMWEtqcWhDakZrRnFLOXZVLWd5V3NScGlFTWRUMjdDN0dTaGRZM0dkQ2wxVGszbnVnaVpfTlpSamZadkVlNE16Yld1YkhfeQ?oc=5",
    "tag": "CAC 40",
+   "categorie": "produits",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Pernod ricard : Pourquoi les débuts tonitruants de Carlsberg India (+18,5%) à la Bourse de Bombay ont de quoi réjouir Pernod Ricard - BFM Bourse",
+   "source": "BFM Bourse",
+   "date": "Thu, 24 Dec 2026 11:46:51 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOcTRHOEowX29fTlJDTUxmQWdTay1Rd0p6R0VLMElLaVJNRHBfMkRjU1k0WjVKNWtOS1VTUzk1LUpRSWNLLVEzTWxweVVjZHlSU3U5RG1zR3A0VkxXMjMzeHFrYlhycnlSZzFadVFYMGRjT3lvWTBQMmNqZF9IWWdiOFlwb003QzM0UkJNSFAyTG11dlRZc1l6OEtEcWxMd1ZXbzZtWTVqUkpuSC1sdUZfTTJlQ2xLZHQ0cFRuRTNVNDB6WVpZX3p6aWFDRWV3QzdNRVF2RTNoQnRoYU5XUGYxWXBjLTRFNHdvWUw4LVM4aVJwejZ1Mlp3cXRWZDEwV2V4QmJ4ZWFxT0I3MEg3WXF4S2VDMlZPZWR5N3M2cjVnMXBnZDhjWmc0OUxB?oc=5",
+   "tag": "Pernod Ricard",
    "categorie": "produits",
    "sentiment": "neutre"
   },
@@ -101,18 +101,99 @@
    "tag": "Stellantis",
    "categorie": "produits",
    "sentiment": "neutre"
-  },
-  {
-   "titre": "Stellantis : Un analyste de plus conseille de vendre l'action Stellantis (-68% en 2026), Alphavalue voit le titre chuter de plus de 30% - BFM Bourse",
-   "source": "BFM Bourse",
-   "date": "Wed, 23 Dec 2026 15:13:03 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxON1JoR2RVTnpuUUxiT0UzMDkzMXdObnJ4WjRZWVB6RE54eEFEMm5NS3VvX1I3VGdtTm14S2haM2kyOWhoTTlNLWRzVTNHamhBdnJJckJPdkgzYUJObHJyZnNrSzJlNHdIWFh6SWxZMHkxaGZzMk1waFBrTzRmeERLdWVtZzdXcnk3dnBlNFBnekpPUElCcTRZZDBUdjdRelJtTU55RFg1SW9rcDN3bnNQQjZzZ1dTbUFaX3k2MWhYSGRPd2pqOUxKRDZES3NpQkYxanRud0hzWTdNN3hVMU1pMk1DRkU1M1FTSkJ2OWJUM0RFMklrU0ZPdFVfMWZKOFZFX2UwUjJ4U2JpQ0RkdndCOU1xVERaU1RoX1dNdTB0R0RPWnlCdlJMZV9n?oc=5",
-   "tag": "Stellantis",
-   "categorie": "produits",
-   "sentiment": "negative"
   }
  ],
  "eco": [
+  {
+   "titre": "Le dollar atteint son plus haut niveau en 22 mois à l’approche du compte rendu de la Fed - Zonebourse Suisse",
+   "source": "Zonebourse Suisse",
+   "date": "Tue, 29 Dec 2026 19:31:24 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYy1jb1FQazhUUjJHdUpoQXFNZEoyVjN5R1ZnUWRDTlhHN0dEcVE1VUFOamQxMzFEcW9rV0o2R0x6S2pGc0VnUC1OYTU2cXRaelVnZ0NjZzN5YzBoVGtDYzFHenA4S0F1c3BHX1dXajRjOVFTLXpNOUozdW1OYU9NcWpXU2ZVMXFlTk9ZQnpwUXUyVDhpWlRDaVhkbWNGdERPUVFNdmdVczZIaVRXZDE4R1g0bEN2UlJtbjhlWG1fNy1iMUVGOER6cjBobGRrTUM0Y0psd3B1eDd5aHNNWGNXTkF0UQ?oc=5",
+   "tag": "Fed taux",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Etats-Unis : Les marchés anticipent deux hausses des taux de la Fed au premier trimestre - Zonebourse Suisse",
+   "source": "Zonebourse Suisse",
+   "date": "Tue, 29 Dec 2026 18:17:12 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQREloQkFwNTFLcW5mbWV0UWhEQVktRm1NSlNfN2JtTHIxTjEtT0hxMWtoMEdsdXRxZnUyMkJaVjN4WjJPMXU4d01oNnNiQXFlLXJHMTI1U3k4S0JBbDNCam8zcDlxZUpLS25SZG9MME5ORXp4MXh3cjdsbC1YTTFYVGdmSkRiUWJsQ2NNcHVWRWkzWFRJNnJIS2lmeFNtTUFJNmhmR1JqUGVYOVhfTlE5V1hXTmdjczlyS2k0RjJ0QXlLWWJSS3EzWUtFUGRsTWhLVnlnaFRuVklzRExCR2ln?oc=5",
+   "tag": "Fed taux",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
+  {
+   "titre": "Cuba n’est pas qu’une île touristique: son sous-sol est également riche en nickel, en cobalt et en pétrole, des ressources susceptibles d’intéresser les États-Unis",
+   "source": "BFM Économie",
+   "date": "Tue, 29 Dec 2026 17:27:34 GMT",
+   "lien": "https://www.bfmtv.com/economie/international/cuba-n-est-pas-qu-une-ile-communiste-et-touristique-son-sous-sol-est-egalement-riche-en-nickel-cobalt-et-petrole-des-ressources-susceptibles-d-interesser-les-etats-unis_AN-202612290410.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "On clôture la séance : le CAC 40 se réveille en cette fin d'année - 29/12",
+   "source": "BFM Économie",
+   "date": "Tue, 29 Dec 2026 17:23:44 GMT",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/video-on-cloture-la-seance-le-cac-40-se-reveille-en-cette-fin-d-annee-29-12_VN-202612290418.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "On clôture la séance : le CAC 40 se réveille en cette fin d'année – 29/12",
+   "source": "BFM Économie",
+   "date": "Tue, 29 Dec 2026 17:17:41 GMT",
+   "lien": "https://www.bfmtv.com/economie/replay-emissions/bfm-bourse/on-cloture-la-seance-le-cac-40-se-reveille-en-cette-fin-d-annee-29-12_EN-202612290402.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Donald Trump misait sur ses droits de douane pour arrêter l'hémorragie mais le déficit commercial américain n'a jamais été aussi élevé et atteint un nouveau record de 163 milliards de dollars",
+   "source": "BFM Économie",
+   "date": "Tue, 29 Dec 2026 16:12:58 GMT",
+   "lien": "https://www.bfmtv.com/economie/international/donald-trump-misait-sur-ses-droits-de-douane-pour-arreter-l-hemorragie-mais-le-deficit-commercial-americain-n-a-jamais-ete-aussi-eleve-et-atteint-un-nouveau-record-de-163-milliards-de-dollars_AV-202612290358.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Les minutes de la Fed préciseront le débat sur les prochaines hausses de taux en 2027 - Investir Les Echos",
+   "source": "Investir Les Echos",
+   "date": "Tue, 29 Dec 2026 14:55:24 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNTV9yNS1ZWl8wRHF3a282UFpQcXkzUml3dVhJbXlXM0ZFVHhzSGRZdWc2UEtEdHBkd0p4dVpfS01Xdl9LcGlRbGo0aVhBVjBhQkNBRmZUcW0wMDZNZnVhcjN2cEU3TzZNQy04cEw2dXFpRElXcDB6dTBMM283ZENaVzM1aGh6Yks1bVJaX05PMENNdjdZVW1JTFRxOGxvalhwOWpyNHNLV1FDS0JHamhNeHlwdm0xYkVVdy1HR3NpQ0VDNmZVMW9RdS1Ybjd2Y0EzNXVYTzZsMkNHb3hRMmdxNGJ1NFFJQ0M0RmxMQQ?oc=5",
+   "tag": "Fed taux",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
+  {
+   "titre": "Le dollar recule dans des échanges peu nourris avant la publication des minutes de la Fed - Zonebourse Suisse",
+   "source": "Zonebourse Suisse",
+   "date": "Tue, 29 Dec 2026 14:44:44 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQnhOOWlXSHUwR2lEVnV3bDFBRkZicjNQSGJqc3lLeGZGOG1pbDNZbmx1a3VGT01EWlBhd1dUYnNRbXY0MEpPV1NmbG5odHozQXg1U3B0VDdpVl91S29RR3hZNzlvZW5oY3Y1dEoyQWpLeDJTbEloNGdOQ3daT2cxMUVRbFd6djkwTUxiNWlBbjI0ZTQxQkk4a1B0VlIzdEVNSDhIbmR5a08zenY2bUlUSGF5VG9lREZ6VUE2eVFzQWVoR2U2QkVTLTNKOHVhaEtZQnZ2ZlhkVWNWZ2xOc3FWak1lNA?oc=5",
+   "tag": "Fed taux",
+   "categorie": "eco",
+   "sentiment": "negative"
+  },
+  {
+   "titre": "À 5%, le taux de chômage du Brésil est au plus bas depuis 2012, à quelques jours de l'investiture de Lula",
+   "source": "BFM Économie",
+   "date": "Tue, 29 Dec 2026 14:43:01 GMT",
+   "lien": "https://www.bfmtv.com/economie/international/a-5-le-taux-de-chomage-du-bresil-est-au-plus-bas-depuis-2012-a-quelques-jours-de-l-investiture-de-lula_AD-202612290327.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "L’or stable, les traders se tournant vers les minutes de la Fed ; le dollar ferme et les rendements plafonnent les gains - Zonebourse Suisse",
+   "source": "Zonebourse Suisse",
+   "date": "Tue, 29 Dec 2026 14:29:12 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPakxWQ0pfNjlCWnotZEdXQ3Zndlp2OUtNU1M5LUFUcGNXbTVodEZ6UWZSblktWWdPaGxncEJyaFRvRUE3ZXd6V2FJUFVTMzhkMzlHNFVmT2dsYmpOdWtrWnhWNk5ja3NJM3A4VVVLZUdsc09POUlwLXhPbVlDRW9MNkxHLUdpaHgyWTNnbEJIdXhWXzNLV2tTak12MjBHaWxKY0VhQV9wM0FRbjJtaUhuSVBGM2Y1SUdGZFdSSnR5VDZ1M2JSU3U2YzRsSVBrNmZid1JGQXJlYi1ZOFJBMHNLNjlUNzZDSFNiM1AySw?oc=5",
+   "tag": "Fed taux",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
   {
    "titre": "ROI-La Fed remporte la guerre d'indépendance, mais les critiques ne cessent de pleuvoir : Mike Dolan - Boursorama",
    "source": "Boursorama",
@@ -121,136 +202,10 @@
    "tag": "Fed taux",
    "categorie": "eco",
    "sentiment": "neutre"
-  },
-  {
-   "titre": "La Fed remporte la guerre d'indépendance, mais les critiques ne cessent de pleuvoir : Mike Dolan - TradingView",
-   "source": "TradingView",
-   "date": "Tue, 29 Dec 2026 11:00:45 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HN0NsTmhQRG9pek1XREd0U0RPWEN0SWFfS2ZBcTZBRVNYYTZSRlNjeXpfdHhhZS1YX1g1VXF5dW9KLUtqWmR6VEx3SFBGQXhjenFOYjV6dUFvb1ZoVlUydXFJMHlWalh5NTBJNF9tM0YyOFRwQjJj?oc=5",
-   "tag": "Fed taux",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "L’or stable dans l’attente des minutes de la Réserve fédérale (Fed) - Zonebourse",
-   "source": "Zonebourse",
-   "date": "Tue, 29 Dec 2026 08:47:13 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbHFqdzRXVmd5YV9pN0RKMTRUZE0yUGRDRlhRQ0IycDhsU3M1dkRRR1RPSDZpN3R1NjhPSzhhdEQxenlSeXZRaDFQOG83NTlmMEtQZjFyc3NENXI3dU9CY3FWcVBBRGdLdGxieDRCUUo3eDJPRkhOOUtUNDlVZVR6X3ljYmJieHAtLW9MUkhzWnB4VlpmUEVTSUZicWtXZDBYbkJFOTBkMnpCeW1rc0ZqSDRXb2hGYWpHNzVRa3BhdTR1Tk9zRkVJM2NUbWE2Q25POFdhemstbXZMdGxs?oc=5",
-   "tag": "Fed taux",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "La tribune éco : Les banques centrales à l'épreuve des politiques - 29/12",
-   "source": "BFM Économie",
-   "date": "Tue, 29 Dec 2026 08:20:05 GMT",
-   "lien": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/la-tribune-eco-les-banques-centrales-a-l-epreuve-des-politiques-29-12_EN-202612290168.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "La tribune éco : Les banques centrales à l'épreuve des politiques - 29/12",
-   "source": "BFM Économie",
-   "date": "Tue, 29 Dec 2026 08:20:02 GMT",
-   "lien": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-la-tribune-eco-les-banques-centrales-a-l-epreuve-des-politiques-29-12_VN-202612290170.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "L’or progresse, porté par les achats à bon compte ; les minutes de la Fed au centre de l’attention - Zonebourse Suisse",
-   "source": "Zonebourse Suisse",
-   "date": "Tue, 29 Dec 2026 05:07:16 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWHBqVko1enoyMEl6T19hcnZWWWNUMmFUcjhyOHZKeTBkOU9sSURGVUx1REljZ1RDSTNZTUlkTDN3d3dKZHg4Z210WUt3Sk1hQkNCMTJrcmNNQVpSbVdETlhhYzc4VUJHVnBvc1R6UlkyRHFzRU9pV05vOGQ3VFgwa3JrTmZoaTBiTTNqTV9wTl9uQVQyQ2sySXhDcUt5dUVyQUJCYndQQVVNeGVUVEZaTUlmVW1ZbWpLMFlKZkZqQlFJUXkxTklqblV3MWF0V3JWQVB3dTdkTnhhTlRxQXE0aWJ6cXJfQnpzNkFr?oc=5",
-   "tag": "Fed taux",
-   "categorie": "eco",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "États-Unis : Donald Trump durcit encore le ton contre la Fed - Le Revenu",
-   "source": "Le Revenu",
-   "date": "Mon, 28 Dec 2026 15:37:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR3ZuaWlILVVic21zTVc2Y1B2Rmg5ZjE4YVFvVG9FMDBtLWNqLXFVeFFoWnY5RW5Lb0NTZEl6dHNYbTNVMHBPSHNjQmxYTm1LOUNKYU9pRmNDZ3BZa0J5Y09wUlV3ckpIeXJ2TW42eWNkZEt4TFUtVzFxN0hCR2QyRUVIUWh4aTlJOFlCZkFjWjJ4dmZuS1YwdUgyd29zMEJiSWhGSnpCcUhrQUg0Rk90QQ?oc=5",
-   "tag": "Fed taux",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Pire que la Chine ou la Russie ? Trump accuse la Fed d'être « le plus dangereux ennemi » de l'Amérique - Les Echos",
-   "source": "Les Echos",
-   "date": "Mon, 28 Dec 2026 14:13:15 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPRG94cTdFcFNCUHpOUHhULVlhVW4zUVlPSWRwZDZqVDFjNUxJM2U3b2NFMXVxd1QxUmt6R1pJNWJZNm1HbWpiYkZXYTVqZ0ZxUEduRjJ1dlZIbDlVQ2U0cTY3Yktjak5TUXczUWN0T29DSWFWYmdlUElYNTdxVGpwQlR3RVlmbHRsbHFrU2tNdTZDNXlSb3FDQ0xsWGEyVnFScElmeUxSYnNrcWRER2R0b1l2TEh6QjdyM3J3dy01YlhZT19MN1MzUGFoMmhzTUNtS2txVlZkNWV4Mm1JOWhBWURSME9SOVpEVHg5VmJCcmFNUVU?oc=5",
-   "tag": "Fed taux",
-   "categorie": "eco",
-   "sentiment": "neutre"
   }
  ],
  "fiscal": [],
  "uc": [
-  {
-   "titre": "Magellan Copper and Gold Corporation (MAGE) Reports Blue Queen Samples Up to 8.93 g/t Gold - TradingView",
-   "source": "TradingView",
-   "date": "Mon, 21 Dec 2026 11:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbjRlWk5UZGNReFZ4T1pYMExNWUI5U1BPdk5lbVlOZGFpY01ESlZXSkdqUl9XV2czOWZidkZnckF1WmM3aDNNTjB5VHdPc0FKS29NUnFyRU9SMGFfTzJjdVJ2djJnZGprVzBYZm9VY1YwbFA3aGl3WFgtOGRYVUtqUDBSaERJMVMxY3JQN1VGRXd2anc1T2JySnJSYVdTUTNOTDNJeFZ4LXA2Vi1VRXlsZl9TUlNZRDUtTmtOSVpqcFA5d3hxVU1sUVhYOXJaX04zVXlOOWRwaDMwcFpEbG5mMHFEZw?oc=5",
-   "tag": "Magellan",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "C’est qui Magellan ? - 1jour1actu.com",
-   "source": "1jour1actu.com",
-   "date": "Fri, 18 Dec 2026 08:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1yOGJ5MUJFZFR2NlFHOGZVWnVrV1luY0hLUmdtYjJDTE5xaXFTMnl4TkpCVE1YYkd5TG5ZTS1uWUFKYldiVjliQ0wxWVY4eFcxNmR0RDhfMndPMzNPR0lJM3Nn?oc=5",
-   "tag": "Magellan",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "PARIS : Conseil et Tech - Magellan finalise l'acquisition d'une division de Worldline et se réinvente à l'ère de l'IA - Presse Agence",
-   "source": "Presse Agence",
-   "date": "Fri, 18 Dec 2026 00:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQYUpUU3BvQ19nZFNLZU0wV25SVlgzVGhPc2FTdm51VG5YdnlKNzM2MHVyU0lNelNBX3FaT0FtdVotTGtCOFpNNGtpRUZjSjQ3RV9DMmZtZk52VzRnYjRlUnlrY2p5SWJOazB5UHJaTS1TV05lZy04M2NkYW42cC1iS3pBT1dSNnZCYUR5ZGd3MXV6ekhLcEdCX1FDbnh4T3ZWRC1YVExpX0czTlBRMHRRRWxrcG8yQ1ppRS0xaXlsNm5vYzQ2Z2RILTdOamdiNzQ?oc=5",
-   "tag": "Magellan",
-   "categorie": "uc",
-   "sentiment": "negative"
-  },
-  {
-   "titre": "C'est qui Magellan ? en replay - 1 jour, 1 question - France TV",
-   "source": "France TV",
-   "date": "Thu, 17 Dec 2026 23:09:33 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMlVMS01WWmF4U0otYVRMRlF1YTdjSDM5WVUtY3BLczMxeGQwS29LSmo0cHhtaml5VThoV2xwT2QyOVVQbnRFUjFoS08ya2pLTUtwT2xQdFliY3JRR2VYRExCWGl3NnZ2QnFTZGM0cDBsaWVzTGZKZUxqU1BWbFJ5WC1uZHZqQQ?oc=5",
-   "tag": "Magellan",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "« Pour une fois, je ne me suis pas inspiré du Périgord » : pour son spectacle « Pigafetta, la mémoire de Magellan », Jean Bonnefon fait « le tour du monde en 80 minutes à Périgueux - Dordogne Libre",
-   "source": "Dordogne Libre",
-   "date": "Mon, 14 Dec 2026 05:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiygJBVV95cUxNYzg3OE9HQUtpSUMyYkVCcmxybXl0cTVlZzB1T1YzU1diMlNQMnZpSG14cC1XYlNWcF9Gb2tMTGZtS013WGZSNUxlZnp0emllNTF2bWdfUVlkcENZT3p5N0E0OWpvMU91T3VuY3lIcUhvVkpad1hYdlZkczFFeUJsSTVQUXdnS2Y0RDNmU0NwaDlIbTRYbXJJXzRnN3kwV3lTVE9hRWlwOXJyVmhLQ3kzQVk1c3c0TGlta2FNazJhdGZ3YXlHQkh5bG84NHdKU3B6ZFNYZ01GQTJYS0ZmV0ZQMnhCSUNXQW1ZLW5DZDVwMnUyRUJZSzFmclh1Y25NQnp3ZWdUVlc1RFowVk1ZSVZQZlhraVh2c2lVRXVMTXdieXMzRmE1emN5WXRZYlpHZHJzQUZZQU9jR21zeVhqSU9LQVBXbUhQNXpjZ1E?oc=5",
-   "tag": "Magellan",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "LA LPHF ET MAGELLAN CORPORATION ANNONCENT UN NOUVEAU PARTENARIAT PLURIANNUEL - Professional Women's Hockey League (PWHL)",
-   "source": "Professional Women's Hockey League (PWHL)",
-   "date": "Thu, 03 Dec 2026 08:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMjVPLUlYS0tuVGdSRWxhd3FkUVZKZHRyci0tbmJYQmM3SDNrSDlQWjhFYlhUR0VteVNlNkFJTkNMU3B2MG9VYVNEUWgtUUJfdkNOeWdHY1A5QWlpRkY1MTZyM2JGRWJyVEdzR3ZxRkNFcjRyc1RHNmlrTVhLbE1RNWhkeGxOWkN4aW9OUjViZ19qR21wMG5pc01WMzNFVVRLeVBxTWdQTHFyRnZFdW1UU3ZaRC1sTFd1VHBISGhOTFFOVnpyUk1CTW1R?oc=5",
-   "tag": "Magellan",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Fonds DNCA Invest SRI Europe Growth - Banque Populaire",
-   "source": "Banque Populaire",
-   "date": "Sat, 21 Nov 2026 08:17:03 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcm1jMDVaMlB2WGFwU2NoN1l4aGxfZ0pzQnNWc0ZSdGZfNDZvMW1GRjNsbWMyYkRjV1lIdjk4enV6N3RUYWJkWkhIbjlNMlhtNURYRk5mQnE4dlotYWtLYnF0dlN6YnJheUdCMXJ2U1RBVjgzX0N3ZFlRcm5KUHA5NTFOVnQ5TkpKUngw?oc=5",
-   "tag": "DNCA Invest SRI Europe Growth",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
   {
    "titre": "« Carmignac Patrimoine : notre flexibilité nous a permis de capter le rebond des marchés » - Club Patrimoine",
    "source": "Club Patrimoine",
@@ -270,24 +225,6 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "Point sur… Echiquier Artificial Intelligence ǀ Janvier 2026 - La Financière de l'Echiquier",
-   "source": "La Financière de l'Echiquier",
-   "date": "Thu, 15 Jan 2026 08:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeF9ObU9hYmlReDZpSlRLYVUwMXZ5c3dnZUFWU0dzaUJ0bVVYUnl1Nnp4UnZUaGN0T2tFU3FaUE1hYkJpa2xWMUVha3lPNWxZMk5UNHBoRS1CNnZySENRTWNsVEVGcmVOWlVMRzV2UlJlMUVMblhScjVYWUg4ODNZOERoekhmZWdLREZ5dnRuLWV3VTJ0dnc?oc=5",
-   "tag": "Echiquier Artificial Intelligence",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Point sur... Echiquier Artificial Intelligence | Septembre 2024 - La Financière de l'Echiquier",
-   "source": "La Financière de l'Echiquier",
-   "date": "Tue, 17 Sep 2024 07:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ09OcTNVV0laZjhKQUhnSlNac1ItUVNSRUlvVUdoVU1GcHlLMGxxRFh2VHJCNnVubHlQYy1RVXRyb0tvY185UWJJS1FlaGNXejNYZ3FwNFdFTU5iRms2QU5JcDFzTW1QcUZOaUFVeGtlbVZiQ0FON0lDZk1tMWxzaV9NUndNOWN5Sk5ZRWhHYTJUMllXa09GNDhxZzBERC14QlNuOGVUYw?oc=5",
-   "tag": "Echiquier Artificial Intelligence",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
-  {
    "titre": "Carmignac Patrimoine FR0010135103, fonds patrimonial diversifié - MACSF",
    "source": "MACSF",
    "date": "Fri, 17 Jun 2022 01:42:12 GMT",
@@ -297,29 +234,65 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "Fonds CPR Global Silver Age - Banque Populaire",
-   "source": "Banque Populaire",
-   "date": "Sat, 12 Feb 2022 09:15:29 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQXy01M0NVUTVPaVF3NFFraC1OazB2VUVlU3Y1TUhGWm1nc1E2RGdYdy1yaTBRdHVISVowVGFBZkpFY2RIZk0tREZYVnk1djIwOVRsU21sUk1ZX2NvOGhvS2tkeFBOZERPOUJ6VnB1elplQnRweU5LQkpBTHprTXAzOW8zNlYxYVd6VDQ5QWloUFg1WGFJOVkzTEQ4ZUM?oc=5",
-   "tag": "CPR Global Silver Age",
+   "titre": "Investir dans une alimentation eco responsable avec le fonds Thématique Pictet Nutrition - Cafédelabourse",
+   "source": "Cafédelabourse",
+   "date": "Wed, 14 Apr 2021 07:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZUZPMF84Q2xFeXc1U2dCR092ZUdid2wxeV9xX0sydktRWjRqc2o4ZzZSWEZKVFhCZ1JQR2dYcU1NR3FuS0ZMRUFvNG41S2oydV9WN21QUkQ0cHNSVzFWNHlIVmh0OENNLURlNDIwdmJ1UkJERGEwV08yTmFKNDJaWHVsMlVJb2wxWFp3ZENkSVY0WGZycnRzYUJWZTJCMHEyRzNBQ1pmUEhoZW1tX2pJZzdHSQ?oc=5",
+   "tag": "Pictet Nutrition",
    "categorie": "uc",
    "sentiment": "neutre"
   },
   {
-   "titre": "Fonds DNCA Invest SRI Norden Europe - Banque Populaire",
-   "source": "Banque Populaire",
-   "date": "Wed, 12 Jan 2022 16:36:39 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUXl0NjdwQl9jcU1lQ1ZRRElGUGFwVFVrYnhoVG0xYXV3MlNZeTlTQmtCdEFqYkVfcWdOdFJJbTFWd3VKbVdoZmF0NjJsZkdrQlJRT0xGQmVwZmtId2ozZXQyNnlFOXpuM2lHWmFZN3RxQ21pem9ySnFVVVJFdHJKY01ZcURYZGhGYkxJ?oc=5",
-   "tag": "DNCA Invest SRI Norden Europe",
+   "titre": "Keith Ney est nommé co-gérant de Carmignac patrimoine - allnews.ch",
+   "source": "allnews.ch",
+   "date": "Mon, 12 Apr 2021 07:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONm9QSkl3eExRbWRqSWFMUGM5WlJDcjRGemVDWGZucUQ3THMyeURsdWZHS01BcGRVTHgxQkVwT2UtVU1TVm9lcUZ2UnR1MTlfekdWUEJkU3lORlFOZjRIT182YnVNa1FFb0VQWXFpYnlJUUNraF9pWnMtUWIxcERTT0tEbmlRczJ6T0NZRUdDNm1NUXNJRzlRSkJpaG93QUNFOG1USndDQQ?oc=5",
+   "tag": "Carmignac Patrimoine",
    "categorie": "uc",
    "sentiment": "neutre"
   },
   {
-   "titre": "CPR Invest Climate Action A EUR Inc - EUR - LU1902443693 - Cours OPCVM - Boursorama",
+   "titre": "Mayssa Al Midani, Gérante du fonds Pictet Nutrition - Boursier.com",
+   "source": "Boursier.com",
+   "date": "Fri, 28 Aug 2020 07:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWjFYNHZaMlBZamx3djRPZDZxX3ZIcEIxYlZwWUw4UVhXVXdHWVMyUUZabGxoclBoMGhpc0loQ2c4OVI3eEhBM2wxSzJqSDhkYzZuX05zTFVFZV9CV1hXYWt3SjFaNWJxS0pPSDlTOGlDd0tDM1lKZDZiczNrejZKdFVkQVcyMUx3WFJET2lZUGotaTBlVHZuZ09TNGdoUDVOUWUwTGs2REFXRUJ1aXF5UWVaaw?oc=5",
+   "tag": "Pictet Nutrition",
+   "categorie": "uc",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Edouard Carmignac se retire de la gestion de Carmignac Patrimoine - L'Agefi",
+   "source": "L'Agefi",
+   "date": "Tue, 22 Jan 2019 08:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRXUtUXBkTU9SYWV4R05kaFp0RVRNcWdENmJPLWFjdGhqWkhzNnIxdXpvRl9DSlhqVmVwVVd0TXZETjZQdFJHWHJsb044cXQ4MWctdGtRZUdOTGVDaUhJTFNrbU5iQmVjM1FhWXlVNVBuRzRnSHMxeDBXMnFacXBzTUZBdl9kNE1sMTljNDdaTndmdDJNYXVic1NVNWFrbHJ1b21tRnJUYnQ3RUpTZDFhX3RmRHc?oc=5",
+   "tag": "Carmignac Patrimoine",
+   "categorie": "uc",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Cédric Lecamp (Pictet Nutrition) : « Nous analysons la gouvernance n... - DECIDEURS MAGAZINE",
+   "source": "DECIDEURS MAGAZINE",
+   "date": "Fri, 04 May 2018 07:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMihwJBVV95cUxORldPQXdvdVJNQXpDZy03dEo5NGRDZXpVOEJpSWZzcUVWZS05T0FhT0tDT2ZhZWJjSl9STHJ1VFJYUzlQNkFPVGRsa0tkSWRtSmpHRmVNZXo2NnhEVlZUUTBMT3BXNUc4QUpTTU5kR0ZiRGU2WTFKWXlia1FoZU9TNFZSM0Q4T1d5TVlvXzVNSmFRVzB0eVkwYWRpYXJldlhTdG9xQWFlLUJTaHVJQTlCbEs4V0VlUkM4cjYydzNQcGMwQ0t5U1ZoQmJ5U0hVUTROZVdtN3djdGlkaDJsaXFmdU1kWmxrNmp2YzkyVk9iM1JiZHNQZ0k3endVZ3NyRjZaUUhiSmlrMA?oc=5",
+   "tag": "Pictet Nutrition",
+   "categorie": "uc",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Congrégation Investissement C - EUR - FR0007439666 - Cours OPCVM - Boursorama",
    "source": "Boursorama",
-   "date": "Tue, 31 Aug 2021 00:47:29 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ud2dBZkxHamhxN1JlMGtTc0tOOWVuWWtSVmMtZE9zSkNfNGJIc0xyWFZUb1dlS0ZXMWtpQ21Bc2Q5N3B6cy1vQVhVcWk1S002ZkR3c3M5RlJ1dGpQMUo5Q1BNSGRXQlc4?oc=5",
-   "tag": "CPR Invest Climate Action",
+   "date": "Tue, 27 Mar 2018 13:04:36 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5iTU9JRm1vYnRKdGJjdjM1OUIxOUxZQThHNndTcUs1VGU4aVRvZkFYSFdCVTdfcTdRMWx4a19BNlgwS2ZlRUpvdkRJN3VFOUdhb0NSUUJMV3VrSkRZX294bzFBUzhaSVRF?oc=5",
+   "tag": "Congrégation Investissement",
+   "categorie": "uc",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Pictet-Premium Brands P EUR - EUR - LU0217139020 - Cours OPCVM - Boursorama",
+   "source": "Boursorama",
+   "date": "Wed, 21 Mar 2018 23:44:32 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lTjRLR2NFUTJmSHl6azhITnlxamQ1UUpzaHg2N0dQcE9salZUZ0R4ZDBrTEVUOUVOT3BFdnBPRjE0TkxIMnEtb1N3SS0tUG1DRmUteEhHRVFUWEhGR19WaFhJa2IySnM?oc=5",
+   "tag": "Pictet-Premium Brands",
    "categorie": "uc",
    "sentiment": "neutre"
   }
