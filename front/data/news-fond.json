@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-31T12:59:15.202Z",
+ "genere": "2026-12-31T20:29:31.891Z",
  "globales": [
   {
    "titre": "CAC 40 en 2026 : les grands gagnants et perdants de la Bourse de Paris - Le Revenu",
@@ -58,15 +58,6 @@
  ],
  "produits": [
   {
-   "titre": "STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris - Boursorama",
-   "source": "Boursorama",
-   "date": "Thu, 31 Dec 2026 11:01:27 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NR0Rfci13d0ZjSVNlQXVlSU5WdG9HZTJmNTRzZ1BhWXhiQzlKa1diY25Ebi1KS0ZiN0NLWENYOTRFOUtLRjVvWmRsdk1NUS0zblRQeg?oc=5",
-   "tag": "Stellantis",
-   "categorie": "produits",
-   "sentiment": "neutre"
-  },
-  {
    "titre": "Bourse : Stellantis, Kering, Saipem… les valeurs à suivre ce 30 décembre 2026 - Le Revenu",
    "source": "Le Revenu",
    "date": "Wed, 30 Dec 2026 09:21:00 GMT",
@@ -81,6 +72,15 @@
    "date": "Tue, 29 Dec 2026 08:00:00 GMT",
    "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ta1FZdnY5UVUzYUVtX2hTeFJrVEtVcjlFVTl4MVVwQjA0REFoWk9GdjQwQi1vOXRBVTVLSDZXOW12d1RXR0Z3WXNEV0c0WUxO?oc=5",
    "tag": "Pernod Ricard",
+   "categorie": "produits",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris - Boursorama",
+   "source": "Boursorama",
+   "date": "Tue, 29 Dec 2026 08:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NR0Rfci13d0ZjSVNlQXVlSU5WdG9HZTJmNTRzZ1BhWXhiQzlKa1diY25Ebi1KS0ZiN0NLWENYOTRFOUtLRjVvWmRsdk1NUS0zblRQeg?oc=5",
+   "tag": "Stellantis",
    "categorie": "produits",
    "sentiment": "neutre"
   },
@@ -101,51 +101,78 @@
    "tag": "CAC 40",
    "categorie": "produits",
    "sentiment": "neutre"
-  },
-  {
-   "titre": "Le Cac 40 s'offre une sixième hausse avant Noël, la détente commerciale l'emporte sur les tensions autour des puces - Investir Les Echos",
-   "source": "Investir Les Echos",
-   "date": "Thu, 24 Dec 2026 13:19:44 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOVk1aWXJtTTZVSU5wdENZQTB3X3MxaFBhSDZuekN0ZEc1SmluOWJwRnNEYVZhSGtweG9wbEdLa3Rvd3hMTHRlVzFFRWdPZDhzeTZBUnBGNFZQdUY4N2JEQ21qVDVWNHRQVkdHaVRua3BRTEFyeGlFei13aFBXWmlObkpjYkxJR3JiN1d6bHU0Slg3SG1WbktsUGUxeGZwN2dwbkxEM0JkOEQ5ZW96c0VFUHdTYXl4Nl9fS0h4Nk9VdmJkNVlmZ2pSNVRMWEtqcWhDakZrRnFLOXZVLWd5V3NScGlFTWRUMjdDN0dTaGRZM0dkQ2wxVGszbnVnaVpfTlpSamZadkVlNE16Yld1YkhfeQ?oc=5",
-   "tag": "CAC 40",
-   "categorie": "produits",
-   "sentiment": "neutre"
   }
  ],
  "eco": [
   {
-   "titre": "La Fed, le pétrole et la Chine plombent l'ambiance pour le Nouvel An - Zonebourse Suisse",
+   "titre": "La Réserve fédérale (Fed) injecte 20,5 milliards de dollars via sa facilité de pension avant la fin de l’année - Zonebourse Suisse",
    "source": "Zonebourse Suisse",
-   "date": "Thu, 31 Dec 2026 12:56:17 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNejZ2QnJ5QngwVk1EOWRTTUlHRGtzZTc0bDlncU02RTlkVGRzNnM4dF8tU0pHbEw4cTdwaWFaa0lKNkhTbEZXUjlDcHZnei1Cc3NVX3lYRWczMHRZa1MxVFo5YXFJTm5fZ2thVjcxWVc5c19na3ozYXkwSFlMdWxrWl82dUxHdHVPWERyX1hZemh6VDNvcjEtaTNuUXhmNjFDbjFOS0Ytc0xVOUViZmlsZC1faFVOMTF5OGhlX0ZEajN2TUxNdUE?oc=5",
+   "date": "Thu, 31 Dec 2026 20:08:12 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVURKVGp3bm9qdFRLakFUX3JKb2VfSzBxYnF4dmh2RVUzQVBCWWxjSkVvM0NxcXRYbW43NXptSGplc2JfNWVXOVg4ZE9QRGQ3TXhCZkc1SlpSeFlVanptYXFDUnRCM0NLaUt3cTZyaXB2SGpNaXdJb2RWN0F4cWI5OEVFMzA5c1UtTXM5enFpRHJtTkpfTTBQdWN4aFB2MVlXeE5URkQ0d0dDWkJUalJrS1JHWUJPYmt1ZENDU2RaU1Fmc0RPYl9GVkdJQUp2bUdEWHlpd1pLNmxHbmdtQl9iSWxDRVE4Wm5LcDhmenVB?oc=5",
    "tag": "Fed taux",
    "categorie": "eco",
    "sentiment": "neutre"
   },
   {
-   "titre": "Les banques néerlandaises font face à une forte hausse des incidents cyber, selon la banque centrale - Zonebourse",
-   "source": "Zonebourse",
-   "date": "Thu, 31 Dec 2026 12:52:15 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPQmtSSGp6eDBkX2ZuZWF2V0JGRTB0ZkpvdVgyVi1EMGMyVExHX2NrSC10akpadkdmM21hcVNKR09ibkN0ZUV5M0swQ0ZfUlFDUnBjR3llWEtJZnZOalpuUENoc09CRWN4M01vQjFLdlJtRXZSeXdMRVo2ZEFQdHYwZVBWMGVobmpJeXNCOXR6Q0NmQklOeEhyazRTX2w3RU9HdUxoZDN2RUd0UXl0THhuNmI5TkR3ckRjRjY1UUFEdXNSZnljNy04RmRaWndZZDJDVXBqcnhGQ3ZGTDZxSXlKTnlpUWZCblE2VXRfNkxFNHVTUQ?oc=5",
-   "tag": "banque centrale",
-   "categorie": "eco",
-   "sentiment": "positive"
-  },
-  {
-   "titre": "Nasdaq 100 : Moderna écrase le classement 2026 avec une envolée de près de 800 % - Le Revenu",
-   "source": "Le Revenu",
-   "date": "Thu, 31 Dec 2026 12:30:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWG0xcWdiNVY2b2VQaFFFVUZac0NZVDdjODdFRzkzalR2ZFd6SE5DM1hZT01Ea2NFS3pJaVAxd1lqZDJQMHJLSmFnZnhuSFp1OHNraU9vR0FOc19tRzRzcEgzRGdRSVRjd3hqOTk2NkZ2SnJnTS1oTnhjS2xiMXV1NkcwY1haWlREdm5nelMxX29kMEctMnlOTG5QU1ZvN1JpTFA0OVRUWGN1Z1B3eXlUMGxXME8xRmtrb1A2RzFicDkzMDhaUGdfcVJXUVU?oc=5",
+   "titre": "Les fondamentaux des mémoires devraient s’être dégradés au quatrième trimestre, selon Wedbush - Zonebourse Suisse",
+   "source": "Zonebourse Suisse",
+   "date": "Thu, 31 Dec 2026 19:48:13 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOLWJqZXFmbl94ekVSMTJ0QklRQ0t1R1Q2THNkS1NDeHFvRy16NFdJY3lwTk9zejdzaXVwYlBHQlhhd09Ia2tHSVVnS1c2U0xCeG5VT3g0bi1ucW4zR3k3Xzk2bWdpdzlkaEZCMFNYRGFtaThEdGM1ajBrQXRqY29FQk4wbm92WUg0SHhGeGlwS2d0b1lWUW1QSFpzVmlHNGhhY0RIU00yT0E4aDFhQ3dWSHlXRTBRM29zVmtRTFE2YUxfOXZqTndLWUxteXI4cHc2M1picnh2aElIVlNPd2VoeWZtc1Y4VlJ4?oc=5",
    "tag": "bourse",
    "categorie": "eco",
    "sentiment": "neutre"
   },
   {
-   "titre": "France : le budget 2027 entre officiellement en vigueur - Le Revenu",
-   "source": "Le Revenu",
-   "date": "Thu, 31 Dec 2026 12:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORnEyZkFYVHBELXliTWh0NFVXXzE1UnNkaXhJRlBCQ2NGRnJiMWtGaDZsX1JUSTBXWVB4OUdKcS1XNDJ6LVlqa29hWF9oQUVRVi1NRldXQ1lRVkNkaXpiQVNqZmNpVU1uZ0FHY3IwM0tpUWpuTWRYRDNCZEJncGs3aVVmemRRMXBfYjdodVdob3pMR1RhMnZ6SXJTd1RudVdkQ3Y1VnFRWmFnOXM?oc=5",
-   "tag": "bourse",
+   "titre": "Le dollar termine l'année en hausse, porté par une nouvelle flambée du pétrole - TradingView",
+   "source": "TradingView",
+   "date": "Thu, 31 Dec 2026 19:40:33 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mVDdQRUhsNjByWDFnOUlRU1hjSUhIWUEtbUtVVUFLTmtDaENld2VocVNIVVEzWldtd293YlpKa2lrd0hhNGZyTWJKWEhvblpnbVdHcGhwem5FMGxMNXhzYU13?oc=5",
+   "tag": "CAC 40",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
+  {
+   "titre": "Les traders anticipent trois hausses des taux de la Fed d’ici à juin, alors que les risques inflationnistes augmentent - Zonebourse Suisse",
+   "source": "Zonebourse Suisse",
+   "date": "Thu, 31 Dec 2026 18:22:14 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNW4zQ01UbnJ0T2JHbHB1dkZmRzkzRFFrNjdFN1Y2cmttbFh5NHpLV01VT0lXRUlZUTdVMEFjbjBqdnY4YjBNa0FIZElIMXRDczl3R2ExUXdlcTdkVFFsdjY0V3UtRHBwODRWWDlTYnVZdnZUVXlvWUI5M201YV9lN3FYRG16WFBKWk5lSVVMVVgzVm9fYXpDc2s1SlhMYk9sU2Jwbk1CVTcwMHNNc21Yd3NpMzhuVG42X09qcmdZOTJXVXpTcU8wNjN6SGI3aG1sSksxRldpaDVsNWNqNFROcExUREt6VzljQU1peTNWMA?oc=5",
+   "tag": "Fed taux",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "2026 aura été l'année du comeback pour le dollar",
+   "source": "BFM Économie",
+   "date": "Thu, 31 Dec 2026 17:00:05 GMT",
+   "lien": "https://www.bfmtv.com/economie/video-2026-aura-ete-l-annee-du-comeback-pour-le-dollar_VN-202612310399.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Le géant du poulet LDC (Le Gaulois, Loué, Maitre Coq) prend le contrôle du spécialiste des substituts végétaux Happyvore",
+   "source": "BFM Économie",
+   "date": "Thu, 31 Dec 2026 16:22:51 GMT",
+   "lien": "https://www.bfmtv.com/economie/entreprises/le-geant-du-poulet-ldc-le-gaulois-loue-maitre-coq-prend-le-controle-du-specialiste-des-substituts-vegetaux-happyvore_AD-202612310384.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Freinée par une demande intérieure atone, la croissance de la Chine ralentit à 4,6% en 2026 et dépend davantage des exportations",
+   "source": "BFM Économie",
+   "date": "Thu, 31 Dec 2026 13:11:12 GMT",
+   "lien": "https://www.bfmtv.com/economie/international/freinee-par-une-demande-interieure-atone-la-croissance-de-la-chine-ralentit-a-4-6-en-2026-et-depend-davantage-des-exportations_AV-202612310338.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
+  {
+   "titre": "Les marchés font leur rentrée ce lundi, l'inflation européenne et l'emploi américain rythmeront la première semaine de 2027 - Investir Les Echos",
+   "source": "Investir Les Echos",
+   "date": "Thu, 31 Dec 2026 13:00:16 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPd2JibjB6WDRnUEdid3hDSUdHOUZsdHVnS0xqZG12M016eFlxV0ZHNDFPQnVBN2NvS1pyUXQwUmR2ajNreXpSOGl0ZU43WTFNN0w0RkJMY0F3eERTQU9vYUg5bFZHdk9QWnYwbFdhZm0zeThqNF92cnRGQVlMTXZXUDhYNU5YeVdQX2NWa0diamJKOXdEUGJKQXlQX2ZOZG9kcWh3TzBZQlBHUU1UUXFpLVA0WU9qWjI2VVE1YTk2SEl1R045R2EzVW5LYVA1S1E5SWNXQUFHMGxURWN5dGJCWkZRejJkTWE3c2Q4MjBTY2UwRXZuR0hvTHJ1dG84ZFZMRm5lMWVFbGRIX25waHpCc2lZTFZ0eWN5MlFr?oc=5",
+   "tag": "inflation zone euro",
    "categorie": "eco",
    "sentiment": "neutre"
   },
@@ -186,51 +213,6 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "Le resserrement de la Réserve fédérale (Fed) destine l’or à sa pire année depuis 2013 - Zonebourse Suisse",
-   "source": "Zonebourse Suisse",
-   "date": "Thu, 31 Dec 2026 09:21:17 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZW5lUm9kb3F6MDl0RUVrWVp0dENiM1JsQVp5QVVCQ01FTmVjek53M0U3TldrSnA5aHlnZTYtUWJ4Ykg2MC1zNjNlQlY1UnhwY2RNTlZOckVTTmVwRlY4UGd0NmtLVW1yOGJhMlUtdVpxaUhkQlZEZktpTFlOb3FYUEIwSU80WWpjOUJmV09tcTNZQkdoQnNYc3AyekRMYmlaX1pYbThxMW05SUU0dTRGMldZeGhFMXRvLXBROUlGZThyREt3MHRCRURWYk9Ybm9IQmtFWDJ5MHd6Y2Ri?oc=5",
-   "tag": "Fed taux",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Fin du GNL russe : TotalEnergies pourra toujours vendre en Europe",
-   "source": "BFM Économie",
-   "date": "Thu, 31 Dec 2026 08:07:57 GMT",
-   "lien": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-fin-du-gnl-russe-total-energies-pourra-toujours-vendre-en-europe_VN-202612310206.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Hermès : LVMH et Nicolas Puech mettent fin au litige",
-   "source": "BFM Économie",
-   "date": "Thu, 31 Dec 2026 08:00:07 GMT",
-   "lien": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-hermes-lvmh-et-nicolas-puech-mettent-fin-au-litige_VN-202612310195.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Maîtrise de l'IA, menace chinoise sur Taïwan, Trump face à un nouveau Congrès: ces trois chocs géopolitiques qui pourraient bouleverser le monde en 2027",
-   "source": "BFM Économie",
-   "date": "Thu, 31 Dec 2026 07:59:04 GMT",
-   "lien": "https://www.bfmtv.com/economie/international/maitrise-de-l-ia-menace-chinoise-sur-taiwan-trump-face-a-un-nouveau-congres-ces-trois-chocs-geopolitiques-qui-pourraient-bouleverser-le-monde-en-2027_AV-202612310192.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "negative"
-  },
-  {
-   "titre": "2027 : quels seront les prochains enjeux géopolitiques ?",
-   "source": "BFM Économie",
-   "date": "Thu, 31 Dec 2026 07:48:26 GMT",
-   "lien": "https://www.bfmtv.com/economie/replay-emissions/good-morning-business/video-2027-quels-seront-les-prochains-enjeux-geopolitiques_VN-202612310180.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
    "titre": "L'Europe attendue dans le rouge après les \"minutes\" de la Fed - ABC Bourse",
    "source": "ABC Bourse",
    "date": "Thu, 31 Dec 2026 07:04:22 GMT",
@@ -245,15 +227,6 @@
    "date": "Thu, 31 Dec 2026 06:10:09 GMT",
    "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMVAyNXhVZENTM1NiTDNnTjI1UVlTc1l5cjFqdWRJbk9XVkFTRW9pMkZJd09pUEc2Q3JyRlhJSkpvUGdIVUhHSWFOUFZVY3pVcm5qaDdOS0JGQTZad1N3MDJqSG9MV3pScHlyNGM1U08tSWExcFRnMW1FSnZvQmF5UE12VHhRaTdYMkZGRU5rT2l3VWJZZWNYbDhha0E0ajlZX0tjUTh2Wm5peXBLU3d0cnBxVTFTWjZOZTd3azZsOElJenJFYXZqOEtTeUJ1UExzTGxrTTN2VVhqUlZfenpHMXozY0JmVGFqNnBWSQ?oc=5",
    "tag": "BCE taux",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Wall Street ouvre en ordre dispersé avant les \"minutes\" de la Fed - Investir Les Echos",
-   "source": "Investir Les Echos",
-   "date": "Wed, 30 Dec 2026 14:40:55 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNckVKdkdEN3B6WjlhQm5JdXFLVFZ6RHh5bTZzZTdSNGlUTlZtalZ4SEVLQnRLUVNfV0MxVVc3emRoUnBscF9QckdjMk5NazFOSGMtcUlWNkp1eE1KRjV0RWFoWTQ3V2RHbFpVaV8xcVk2U0NWUl9VcFo0d3VlajFNUW5sQTlaZjUyM1pXU19ubVVqQV9OMVJGVW1qcEx4SWxObkF4VF9IUkVkMUZMZEJvZVJ6eGtzV2FIbi03akxDYjB3XzdFcExyX01CeFQ5MXc?oc=5",
-   "tag": "Fed taux",
    "categorie": "eco",
    "sentiment": "neutre"
   }
@@ -299,7 +272,7 @@
   {
    "titre": "Point sur… Echiquier Artificial Intelligence | Décembre 2026 - La Financière de l'Echiquier",
    "source": "La Financière de l'Echiquier",
-   "date": "Mon, 14 Dec 2026 15:29:20 GMT",
+   "date": "Mon, 14 Dec 2026 08:00:00 GMT",
    "lien": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNa3hkWnB0c2NIV1R2QjV4bDQxMzhqQ1lzMFYtNHB1TFZyX3p1RHB0MWJ2ZnBVY05ROXJKQWFFZWNHWlFKUlVyT2ZLZk15b2VWSTRTMXhxYXU0NkZ0TG55TDVJeXFER2JuU012RjlzN19VR19JM1ZCQnFMSXFWNjJ3bmwxTGlrb05zZWJ4WUU2cVRJcTdoRTdFczVFTm5tc1lkd0NwdDJn?oc=5",
    "tag": "Echiquier Artificial Intelligence",
    "categorie": "uc",
