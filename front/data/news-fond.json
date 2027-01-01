@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-31T20:29:31.891Z",
+ "genere": "2027-01-01T13:33:26.851Z",
  "globales": [
   {
    "titre": "CAC 40 en 2026 : les grands gagnants et perdants de la Bourse de Paris - Le Revenu",
@@ -58,6 +58,24 @@
  ],
  "produits": [
   {
+   "titre": "STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris - Boursorama",
+   "source": "Boursorama",
+   "date": "Fri, 01 Jan 2027 11:07:50 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NR0Rfci13d0ZjSVNlQXVlSU5WdG9HZTJmNTRzZ1BhWXhiQzlKa1diY25Ebi1KS0ZiN0NLWENYOTRFOUtLRjVvWmRsdk1NUS0zblRQeg?oc=5",
+   "tag": "Stellantis",
+   "categorie": "produits",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Action Rheinmetall AG | Cours RHM Bourse Xetra - Zonebourse",
+   "source": "Zonebourse",
+   "date": "Wed, 30 Dec 2026 13:08:39 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oWEVwU0FKaW9rdmRUcVFlWTF2eVpIeHJra1NhSmR3ZE5pUW4tR2pZRWFLQl9INXlKTXd0YVdYUVhzT3hSQ2xBZDFEcEVrSE5FVmtFenR2TVpTajR3UlE3ejloQnAxV3l2Nm55R2ViQQ?oc=5",
+   "tag": "Rheinmetall",
+   "categorie": "produits",
+   "sentiment": "neutre"
+  },
+  {
    "titre": "Bourse : Stellantis, Kering, Saipem… les valeurs à suivre ce 30 décembre 2026 - Le Revenu",
    "source": "Le Revenu",
    "date": "Wed, 30 Dec 2026 09:21:00 GMT",
@@ -69,27 +87,9 @@
   {
    "titre": "PERNOD RICARD Cours Action RI, Cotation Bourse Euronext Paris - Boursorama",
    "source": "Boursorama",
-   "date": "Tue, 29 Dec 2026 08:00:00 GMT",
+   "date": "Wed, 30 Dec 2026 08:00:00 GMT",
    "lien": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4ta1FZdnY5UVUzYUVtX2hTeFJrVEtVcjlFVTl4MVVwQjA0REFoWk9GdjQwQi1vOXRBVTVLSDZXOW12d1RXR0Z3WXNEV0c0WUxO?oc=5",
    "tag": "Pernod Ricard",
-   "categorie": "produits",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris - Boursorama",
-   "source": "Boursorama",
-   "date": "Tue, 29 Dec 2026 08:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NR0Rfci13d0ZjSVNlQXVlSU5WdG9HZTJmNTRzZ1BhWXhiQzlKa1diY25Ebi1KS0ZiN0NLWENYOTRFOUtLRjVvWmRsdk1NUS0zblRQeg?oc=5",
-   "tag": "Stellantis",
-   "categorie": "produits",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "CAPGEMINI Cours Action CAP, Cotation Bourse Euronext Paris - Boursorama",
-   "source": "Boursorama",
-   "date": "Tue, 29 Dec 2026 08:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0xWm5HTWQ2S2xzeU5QS00xVTdHdWxMTDBESEltN2t5eUdxVzlfZnJTbUlnSUQ2ZC1mV3RuTW1FMGY5d3Fnb1pyWFZNLUx4RklvLVE?oc=5",
-   "tag": "Capgemini",
    "categorie": "produits",
    "sentiment": "neutre"
   },
@@ -105,6 +105,51 @@
  ],
  "eco": [
   {
+   "titre": "« Roboshops » et versions « secrètes » : Pop Mart cherche la recette magique pour relancer ses ventes après le krach des Labubu - Les Echos",
+   "source": "Les Echos",
+   "date": "Fri, 01 Jan 2027 13:00:09 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOd3MwZ3kyMW4xRDNrTXo0eS1LR2M5b09SS1luRm5KZXlid1FCNmxqNVhBOEFmVTNFUDZGVWpjVk9XU0tVX3QxRDdDRWZySnI5Tm82dllLZ1hFWm1NV0RnMHpOUTJpZzlIZFFPNHphTnJxa3otTllxaG9xX05pNkpIVkxRMVQtNThJb0pNLURxY2RrZlNRZ0hTNkhIMk5NZ01ScjZNT0hNeWh6Q3c5aWo3VWp6bGQ5QTJ4RzMtUHJYT3BDNDljQmVKcy1DRWZ0eGl2V3NxTmtRY2lIWGt1ZnlrdDlEeVhlMHo2amItSUt4eUNkWFg1LXdJdHhOdzBFcnRJdjJtVlFhbzR3djI1d2dXekN5UmE4UQ?oc=5",
+   "tag": "bourse",
+   "categorie": "eco",
+   "sentiment": "negative"
+  },
+  {
+   "titre": "Les actions indiennes terminent la semaine quasi inchangées ; le pétrole et la Réserve fédérale (Fed) pèsent sur l’appétit pour le risque - Zonebourse",
+   "source": "Zonebourse",
+   "date": "Fri, 01 Jan 2027 10:28:31 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeXdQSWRMZUJFMHVpbHJGZnJKaXJFMkVtejZhc3BJd1ExUElOTVZiamFVNkJKdGVRcjJRbXhieFFvQVBGaE1qeWhXUHlZcTZoMUJhc3FzUnZqdW94UXhJZEhFT3lYUGhfd2dyNEdCbGlEakFPbGh6cjhnR3d0U2JqbEwtaFVINlJHUXROWXRZNDNqSElWRjFoazBNd0tDT3JyX1NOX1JCRVdjYTFDbUt2eWhaRzA4SU9YVS1DTEJxNzZiTGs1VUtnVGFwWC1pTVRHSmhlUXd3MGpRMmZhYWtwdERxYzY2WDNjRFctLXg3MA?oc=5",
+   "tag": "Fed taux",
+   "categorie": "eco",
+   "sentiment": "negative"
+  },
+  {
+   "titre": "L’inflation annuelle du Pakistan accélère à 10 % en décembre - Zonebourse Suisse",
+   "source": "Zonebourse Suisse",
+   "date": "Fri, 01 Jan 2027 09:24:12 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOU9WV2VoLTk1NzZaZExkSUE3cUhHODdSNUNrcWt1OEVubzRsbWZCZWwxaDd4TUpKZG5NNXVvTmU3THZnZUV2WFNrRHdOSVFnZ1FweVU4QURrRHN5cHBMSlByZlpNSkRzajcwOFdXdFRoQ09iNTdvbkZNYnhad2xfWnVod19pX01vOVpEb3NvdDl0YVRScV9zU1g3d2lGd0FLcDhfNjFQNms2LWNRS3NwY01mQzRJbkVWZW9r?oc=5",
+   "tag": "inflation zone euro",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
+  {
+   "titre": "\"Le Canada a profité des États-Unis pendant de très, très nombreuses années\": Donald Trump impose des droits de douane de 35% sur les voitures canadiennes, Ottawa dénonce des mesures \"totalement injustifiées\" et menace de répliquer",
+   "source": "BFM Économie",
+   "date": "Fri, 01 Jan 2027 07:40:32 GMT",
+   "lien": "https://www.bfmtv.com/economie/international/le-canada-a-profite-des-etats-unis-pendant-de-tres-tres-nombreuses-annees-donald-trump-impose-des-droits-de-douane-de-35-sur-les-voitures-canadiennes-ottawa-denonce-des-mesures-totalement-injustifiees-et-menace-de-repliquer_AD-202701010128.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "negative"
+  },
+  {
+   "titre": "L'Europe ferme ses ports au GNL russe: à partir de ce 1er janvier, l'UE interdit officiellement les importations de gaz naturel liquifié depuis la Russie (mais les approvisionnements par gazoduc pourront continuer jusqu’à la fin de l'année)",
+   "source": "BFM Économie",
+   "date": "Fri, 01 Jan 2027 06:08:00 GMT",
+   "lien": "https://www.bfmtv.com/economie/entreprises/energie/l-europe-ferme-ses-ports-au-gnl-russe-a-partir-de-ce-1er-janvier-l-ue-interdit-officiellement-les-importations-de-gaz-naturel-liquifie-depuis-la-russie-mais-les-approvisionnements-par-gazoduc-pourront-continuer-jusqu-a-la-fin-de-l-annee_AD-202701010082.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
    "titre": "La Réserve fédérale (Fed) injecte 20,5 milliards de dollars via sa facilité de pension avant la fin de l’année - Zonebourse Suisse",
    "source": "Zonebourse Suisse",
    "date": "Thu, 31 Dec 2026 20:08:12 GMT",
@@ -114,28 +159,28 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "Les fondamentaux des mémoires devraient s’être dégradés au quatrième trimestre, selon Wedbush - Zonebourse Suisse",
-   "source": "Zonebourse Suisse",
-   "date": "Thu, 31 Dec 2026 19:48:13 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOLWJqZXFmbl94ekVSMTJ0QklRQ0t1R1Q2THNkS1NDeHFvRy16NFdJY3lwTk9zejdzaXVwYlBHQlhhd09Ia2tHSVVnS1c2U0xCeG5VT3g0bi1ucW4zR3k3Xzk2bWdpdzlkaEZCMFNYRGFtaThEdGM1ajBrQXRqY29FQk4wbm92WUg0SHhGeGlwS2d0b1lWUW1QSFpzVmlHNGhhY0RIU00yT0E4aDFhQ3dWSHlXRTBRM29zVmtRTFE2YUxfOXZqTndLWUxteXI4cHc2M1picnh2aElIVlNPd2VoeWZtc1Y4VlJ4?oc=5",
-   "tag": "bourse",
+   "titre": "Fed injects $20.5 billion in repo facility ahead of year-end - TradingView",
+   "source": "TradingView",
+   "date": "Thu, 31 Dec 2026 20:05:51 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdFQwMTBWYWpjMGpoOFd2ejdaczFvZ2ZORTRiWkhOQUxyZW82ZW5GQ3FPOG44Yzk3TV9NUjZWeUtIajZYTTBsSTdTcVU5LUFhNUNDNDM0MDFtVGpLcVYyM1hoLXNKeVo0bVJWWUJvSm05RXlINVM0YVJCNUpfNjJaUFBZRW1kWFBaeEdHSmY4czhmTnRQMW9lSTJuTFpZdUZqeURObjVTY3FjdnhhYWpFeHY1MW5ZMk04MGg5bWNjNDhLdFZkSXUw?oc=5",
+   "tag": "Fed taux",
    "categorie": "eco",
    "sentiment": "neutre"
-  },
-  {
-   "titre": "Le dollar termine l'année en hausse, porté par une nouvelle flambée du pétrole - TradingView",
-   "source": "TradingView",
-   "date": "Thu, 31 Dec 2026 19:40:33 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mVDdQRUhsNjByWDFnOUlRU1hjSUhIWUEtbUtVVUFLTmtDaENld2VocVNIVVEzWldtd293YlpKa2lrd0hhNGZyTWJKWEhvblpnbVdHcGhwem5FMGxMNXhzYU13?oc=5",
-   "tag": "CAC 40",
-   "categorie": "eco",
-   "sentiment": "positive"
   },
   {
    "titre": "Les traders anticipent trois hausses des taux de la Fed d’ici à juin, alors que les risques inflationnistes augmentent - Zonebourse Suisse",
    "source": "Zonebourse Suisse",
    "date": "Thu, 31 Dec 2026 18:22:14 GMT",
    "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNW4zQ01UbnJ0T2JHbHB1dkZmRzkzRFFrNjdFN1Y2cmttbFh5NHpLV01VT0lXRUlZUTdVMEFjbjBqdnY4YjBNa0FIZElIMXRDczl3R2ExUXdlcTdkVFFsdjY0V3UtRHBwODRWWDlTYnVZdnZUVXlvWUI5M201YV9lN3FYRG16WFBKWk5lSVVMVVgzVm9fYXpDc2s1SlhMYk9sU2Jwbk1CVTcwMHNNc21Yd3NpMzhuVG42X09qcmdZOTJXVXpTcU8wNjN6SGI3aG1sSksxRldpaDVsNWNqNFROcExUREt6VzljQU1peTNWMA?oc=5",
+   "tag": "Fed taux",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "2026's economic takeaways: sticky inflation, Fed hikes, declining egg prices - TradingView",
+   "source": "TradingView",
+   "date": "Thu, 31 Dec 2026 18:19:38 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVU96VnJNVUMyRDVvWnluWUotNm9NME5yeUh5RUNBbEVDRU45UFFfUFpZTW1lYVZ5R2xPN3IySnNXTlJiV2Q3WlZRb2JtWV83M3dIb1V0V1JtMnEtQVE5YzJsNm9wd3Y0c2xvTThFaUdwWEd1LWdlVlo1UkpMbFFHWlR1R3F4WTNJdVA5Y3ZwQzlfREdvVTNJeDBOemFJdUF3Sm5odW1WR012clZqdzFOdHhOUWpWal9Ba2ppSmJNQmhmWFVoLUpmWWYtaFFqNWxq?oc=5",
    "tag": "Fed taux",
    "categorie": "eco",
    "sentiment": "neutre"
@@ -168,24 +213,6 @@
    "sentiment": "positive"
   },
   {
-   "titre": "Les marchés font leur rentrée ce lundi, l'inflation européenne et l'emploi américain rythmeront la première semaine de 2027 - Investir Les Echos",
-   "source": "Investir Les Echos",
-   "date": "Thu, 31 Dec 2026 13:00:16 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPd2JibjB6WDRnUEdid3hDSUdHOUZsdHVnS0xqZG12M016eFlxV0ZHNDFPQnVBN2NvS1pyUXQwUmR2ajNreXpSOGl0ZU43WTFNN0w0RkJMY0F3eERTQU9vYUg5bFZHdk9QWnYwbFdhZm0zeThqNF92cnRGQVlMTXZXUDhYNU5YeVdQX2NWa0diamJKOXdEUGJKQXlQX2ZOZG9kcWh3TzBZQlBHUU1UUXFpLVA0WU9qWjI2VVE1YTk2SEl1R045R2EzVW5LYVA1S1E5SWNXQUFHMGxURWN5dGJCWkZRejJkTWE3c2Q4MjBTY2UwRXZuR0hvTHJ1dG84ZFZMRm5lMWVFbGRIX25waHpCc2lZTFZ0eWN5MlFr?oc=5",
-   "tag": "inflation zone euro",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Le dollar atone après le compte rendu de la Fed - TradingView",
-   "source": "TradingView",
-   "date": "Thu, 31 Dec 2026 11:14:43 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNV3FvQ3Q1RW1kVnRSZ0FmaWhhMmZXWENMdUhqZHNPT3ZITDN0WkVQUkV3NVpmMkpqRlRHUVRFUnJLeHFSZlI3NnhlRXItZkJWaHhiQk5OSk9jcE9kRFpSTGJB?oc=5",
-   "tag": "Fed taux",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
    "titre": "Droits de douane de Trump",
    "source": "BFM Économie",
    "date": "Thu, 31 Dec 2026 10:47:02 GMT",
@@ -211,37 +238,10 @@
    "tag": "BFM Économie",
    "categorie": "eco",
    "sentiment": "neutre"
-  },
-  {
-   "titre": "L'Europe attendue dans le rouge après les \"minutes\" de la Fed - ABC Bourse",
-   "source": "ABC Bourse",
-   "date": "Thu, 31 Dec 2026 07:04:22 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaWNxMkVBeW9VZ2lnOWRFVHV3SkZ5ZUYwY2pid1FaN1J3WUVKT1NhSUYyZXQyUFRpXzZwQ24yQThLYkl4UlBnTEF1SXg4dDk3aW1jWU15VXh2SHRYbTY1MFNlbzYySUNpNmFkNUV1QjdRQlNPcmVCbUlHQlNfYTBNRkJBZWwtQTY1VTZsSWFiVDl1cmYySF9MOEVpMWJ0dV85Zmc?oc=5",
-   "tag": "Fed taux",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "« Fantômes du passé », Mythos, départ de Lagarde… L'année de tous les bouleversements pour la BCE - Les Echos",
-   "source": "Les Echos",
-   "date": "Thu, 31 Dec 2026 06:10:09 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMVAyNXhVZENTM1NiTDNnTjI1UVlTc1l5cjFqdWRJbk9XVkFTRW9pMkZJd09pUEc2Q3JyRlhJSkpvUGdIVUhHSWFOUFZVY3pVcm5qaDdOS0JGQTZad1N3MDJqSG9MV3pScHlyNGM1U08tSWExcFRnMW1FSnZvQmF5UE12VHhRaTdYMkZGRU5rT2l3VWJZZWNYbDhha0E0ajlZX0tjUTh2Wm5peXBLU3d0cnBxVTFTWjZOZTd3azZsOElJenJFYXZqOEtTeUJ1UExzTGxrTTN2VVhqUlZfenpHMXozY0JmVGFqNnBWSQ?oc=5",
-   "tag": "BCE taux",
-   "categorie": "eco",
-   "sentiment": "neutre"
   }
  ],
  "fiscal": [],
  "uc": [
-  {
-   "titre": "Fernand de Magellan et la première expédition du monde - Head Topics",
-   "source": "Head Topics",
-   "date": "Wed, 30 Dec 2026 04:10:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT1gyalFCYWZka2xwUHNTWUJNcDJ3aVk5dFR0TlJvOTBuSHpDOVhIQk9lcjhBUEVtQ2NXVnYzMUtBSUpXbm03Y2hFX0I1RnZnNkhUeWxYRWlvVm5NeFk5em9HS2VMSjVTSUpEb1lObnl2bS1MbmFWeXRvbmhObVlWbzFsM3o5ZE1KZEFvYy1aMUp2Zm5Ec3dqNDN3?oc=5",
-   "tag": "Magellan",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
   {
    "titre": "C’est qui Magellan ? - 1jour1actu.com",
    "source": "1jour1actu.com",
@@ -315,6 +315,15 @@
    "sentiment": "positive"
   },
   {
+   "titre": "Echiquier Artificial Intelligence K USD - USD - LU2417017865 - Cours OPCVM - Boursorama",
+   "source": "Boursorama",
+   "date": "Fri, 17 Oct 2025 22:32:20 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBndXRDbkhUZlFGYS05ZHJsbGpBc1hkY3B2R1c1bGZmdDBWVVNYR1JQQ3FFTXFVNmZRLUYwdHJRNVNLZ281aHI0TEo4d2NaeFBaVEtCc1lnTVpLWUZ5YnpuYzVGeWZ6aGZm?oc=5",
+   "tag": "Echiquier Artificial Intelligence",
+   "categorie": "uc",
+   "sentiment": "neutre"
+  },
+  {
    "titre": "Point sur… Echiquier Artificial Intelligence ǀ Mai 2025 - La Financière de l'Echiquier",
    "source": "La Financière de l'Echiquier",
    "date": "Fri, 23 May 2025 07:00:00 GMT",
@@ -329,15 +338,6 @@
    "date": "Fri, 17 Jun 2022 01:42:12 GMT",
    "lien": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRW9ZNld4a3I5Tk0wcm5JY05SUDdqSi1VeDBLWFptNzJoR3ktNWxzZ3FUYWVjQW1JMlBkdUVBRkdDUTRKaXZ5Z2dhVXFBc3hzck9KVzBUUElyX1V0QzVPRDZwRjdLMVNKZU8ta2JzLWFaN3pXSWNIeXQ1NFhpR01qdHRSSFU1S3dmRmZJRDdkM2d1cnJZc3V5UUNkZ0hJUk9LV0FYNHBJSnZVbi1TaWVjUm9Gc2NwX3Job25HenF2OXlTLWQ4Y1BnVThVVmREOTRUclFaQlpNN0hTRzRTZVE?oc=5",
    "tag": "Carmignac Patrimoine",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Fonds CPR Global Silver Age - Banque Populaire",
-   "source": "Banque Populaire",
-   "date": "Sat, 12 Feb 2022 09:15:29 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQXy01M0NVUTVPaVF3NFFraC1OazB2VUVlU3Y1TUhGWm1nc1E2RGdYdy1yaTBRdHVISVowVGFBZkpFY2RIZk0tREZYVnk1djIwOVRsU21sUk1ZX2NvOGhvS2tkeFBOZERPOUJ6VnB1elplQnRweU5LQkpBTHprTXAzOW8zNlYxYVd6VDQ5QWloUFg1WGFJOVkzTEQ4ZUM?oc=5",
-   "tag": "CPR Global Silver Age",
    "categorie": "uc",
    "sentiment": "neutre"
   },
@@ -365,6 +365,15 @@
    "date": "Wed, 14 Apr 2021 07:00:00 GMT",
    "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZUZPMF84Q2xFeXc1U2dCR092ZUdid2wxeV9xX0sydktRWjRqc2o4ZzZSWEZKVFhCZ1JQR2dYcU1NR3FuS0ZMRUFvNG41S2oydV9WN21QUkQ0cHNSVzFWNHlIVmh0OENNLURlNDIwdmJ1UkJERGEwV08yTmFKNDJaWHVsMlVJb2wxWFp3ZENkSVY0WGZycnRzYUJWZTJCMHEyRzNBQ1pmUEhoZW1tX2pJZzdHSQ?oc=5",
    "tag": "Pictet Nutrition",
+   "categorie": "uc",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Keith Ney est nommé co-gérant de Carmignac patrimoine - allnews.ch",
+   "source": "allnews.ch",
+   "date": "Mon, 12 Apr 2021 07:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONm9QSkl3eExRbWRqSWFMUGM5WlJDcjRGemVDWGZucUQ3THMyeURsdWZHS01BcGRVTHgxQkVwT2UtVU1TVm9lcUZ2UnR1MTlfekdWUEJkU3lORlFOZjRIT182YnVNa1FFb0VQWXFpYnlJUUNraF9pWnMtUWIxcERTT0tEbmlRczJ6T0NZRUdDNm1NUXNJRzlRSkJpaG93QUNFOG1USndDQQ?oc=5",
+   "tag": "Carmignac Patrimoine",
    "categorie": "uc",
    "sentiment": "neutre"
   }
