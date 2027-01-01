@@ -1,5 +1,5 @@
 {
- "genere": "2027-01-01T13:33:26.851Z",
+ "genere": "2027-01-01T21:16:27.684Z",
  "globales": [
   {
    "titre": "CAC 40 en 2026 : les grands gagnants et perdants de la Bourse de Paris - Le Revenu",
@@ -58,29 +58,11 @@
  ],
  "produits": [
   {
-   "titre": "STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris - Boursorama",
-   "source": "Boursorama",
-   "date": "Fri, 01 Jan 2027 11:07:50 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NR0Rfci13d0ZjSVNlQXVlSU5WdG9HZTJmNTRzZ1BhWXhiQzlKa1diY25Ebi1KS0ZiN0NLWENYOTRFOUtLRjVvWmRsdk1NUS0zblRQeg?oc=5",
-   "tag": "Stellantis",
-   "categorie": "produits",
-   "sentiment": "neutre"
-  },
-  {
    "titre": "Action Rheinmetall AG | Cours RHM Bourse Xetra - Zonebourse",
    "source": "Zonebourse",
    "date": "Wed, 30 Dec 2026 13:08:39 GMT",
    "lien": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oWEVwU0FKaW9rdmRUcVFlWTF2eVpIeHJra1NhSmR3ZE5pUW4tR2pZRWFLQl9INXlKTXd0YVdYUVhzT3hSQ2xBZDFEcEVrSE5FVmtFenR2TVpTajR3UlE3ejloQnAxV3l2Nm55R2ViQQ?oc=5",
    "tag": "Rheinmetall",
-   "categorie": "produits",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Bourse : Stellantis, Kering, Saipem… les valeurs à suivre ce 30 décembre 2026 - Le Revenu",
-   "source": "Le Revenu",
-   "date": "Wed, 30 Dec 2026 09:21:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRURlWHd5ZWFyeW54RWktY3p5T1F6QWZfMDlQUGpla0lra01hQkRDbW84Z1BYaVo1OG5RemwyYXozWTdqMEl2NklBTXVJNldmTWRSOUlCZno3djBRbzJwS3pnekdCdklGbG1kaUNLMGJqSG10V08zejdUTGJCOGFnWGJ4YU9iWVZ5ZTFTMVFSY0JxTjJHb0toZUlGMzNnZWJjM19XSUdaS0RvNExxVTJMWHRJNWVpcDBodk9OdmdPWTBoRjRjYUU0?oc=5",
-   "tag": "Stellantis",
    "categorie": "produits",
    "sentiment": "neutre"
   },
@@ -94,6 +76,24 @@
    "sentiment": "neutre"
   },
   {
+   "titre": "STELLANTIS Cours Action STLAP, Cotation Bourse Euronext Paris - Boursorama",
+   "source": "Boursorama",
+   "date": "Wed, 30 Dec 2026 08:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NR0Rfci13d0ZjSVNlQXVlSU5WdG9HZTJmNTRzZ1BhWXhiQzlKa1diY25Ebi1KS0ZiN0NLWENYOTRFOUtLRjVvWmRsdk1NUS0zblRQeg?oc=5",
+   "tag": "Stellantis",
+   "categorie": "produits",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Stellantis rebondit en Bourse, la piste Dongfeng en France se précise - Le Revenu",
+   "source": "Le Revenu",
+   "date": "Mon, 28 Dec 2026 13:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTUdHRjNhQ3VrS0hleHBQamtnOVdtaTcxMjlLazhRNGNYdjIyZ2xmSEFXMmVxaFNVdnVlTHZXNnpJRUpDZmxJQWdIRGVUVFJ6emFhS0F0WnNkTUNOY2pMX0Q5Ym5NeExzOFN3OVRXQVF6Rkc1X094VDFFSTJGalE5UzR3eGF4dUJRMDkyZUxXOFh5dXBIeXUyQi01SVp2ZXM5VzluXzRuRG94aXFiV3BHNlJ3bFE0TGstSTJVWk44c2JaQ3l4VWdLY1NucDZZa0F4MG1KQjJfNVFhdWdla2dBVTNidw?oc=5",
+   "tag": "Stellantis",
+   "categorie": "produits",
+   "sentiment": "positive"
+  },
+  {
    "titre": "Le Cac 40 risque d'interrompre sa série de hausses, Trump laisse les restrictions sur les puces devenir loi et annonce une frappe contre Cuba - Investir Les Echos",
    "source": "Investir Les Echos",
    "date": "Mon, 28 Dec 2026 07:32:47 GMT",
@@ -105,19 +105,46 @@
  ],
  "eco": [
   {
-   "titre": "« Roboshops » et versions « secrètes » : Pop Mart cherche la recette magique pour relancer ses ventes après le krach des Labubu - Les Echos",
-   "source": "Les Echos",
-   "date": "Fri, 01 Jan 2027 13:00:09 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOd3MwZ3kyMW4xRDNrTXo0eS1LR2M5b09SS1luRm5KZXlid1FCNmxqNVhBOEFmVTNFUDZGVWpjVk9XU0tVX3QxRDdDRWZySnI5Tm82dllLZ1hFWm1NV0RnMHpOUTJpZzlIZFFPNHphTnJxa3otTllxaG9xX05pNkpIVkxRMVQtNThJb0pNLURxY2RrZlNRZ0hTNkhIMk5NZ01ScjZNT0hNeWh6Q3c5aWo3VWp6bGQ5QTJ4RzMtUHJYT3BDNDljQmVKcy1DRWZ0eGl2V3NxTmtRY2lIWGt1ZnlrdDlEeVhlMHo2amItSUt4eUNkWFg1LXdJdHhOdzBFcnRJdjJtVlFhbzR3djI1d2dXekN5UmE4UQ?oc=5",
-   "tag": "bourse",
+   "titre": "Une nouvelle étape dans la chute d'Evergrande: \"incapable de régler ses dettes\", la principale filiale du groupe immobilier chinois déclarée en faillite par la justice",
+   "source": "BFM Économie",
+   "date": "Fri, 01 Jan 2027 16:37:15 GMT",
+   "lien": "https://www.bfmtv.com/economie/entreprises/une-nouvelle-etape-dans-la-chute-d-evergrande-incapable-de-regler-ses-dettes-la-principale-filiale-du-groupe-immobilier-chinois-declaree-en-faillite-par-la-justice_AD-202701010285.html",
+   "tag": "BFM Économie",
    "categorie": "eco",
    "sentiment": "negative"
   },
   {
-   "titre": "Les actions indiennes terminent la semaine quasi inchangées ; le pétrole et la Réserve fédérale (Fed) pèsent sur l’appétit pour le risque - Zonebourse",
-   "source": "Zonebourse",
+   "titre": "Le taux de chômage dans le secteur financier est au plus haut depuis plus de 30 ans: après avoir subi le naufrage de Crédit Suisse, les banquiers helvétiques en première ligne face à l'essor de l'intelligence artificielle",
+   "source": "BFM Économie",
+   "date": "Fri, 01 Jan 2027 15:09:15 GMT",
+   "lien": "https://www.bfmtv.com/economie/international/le-taux-de-chomage-dans-le-secteur-financier-est-au-plus-haut-depuis-plus-de-30-ans-apres-avoir-subi-le-naufrage-de-credit-suisse-les-banquiers-helvetiques-en-premiere-ligne-face-a-l-essor-de-l-intelligence-artificielle_AN-202701010262.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Livret A : 367 euros d'intérêts au mieux en 2026, ce que vous pourriez toucher en 2027 si le taux remonte - Capital.fr",
+   "source": "Capital.fr",
+   "date": "Fri, 01 Jan 2027 14:20:31 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQY3UzbXNmd055TGxfeVh2SzVCRDlkZWN6MV8xeVdOaDNKQjVVdTNVMXdiTFVaTDB3NU9YUUo5Q2JPdWtCUXZIR19SemJhcjhWdzVzSXkwNkgyT3MtMjVqUjhpTEFpb3V2bHRHeVcyeVlUd1Rlcjg1a0RUTFVqdmtTX3dBUFVERl9Mc3ZCODUzbF8zRnNJZF9ZVHlJNGdfd0hfX0JYMWlPcXR0OFJEVWNkVDNoMHdCd2ZWS1FaMWl3NVJhTmZQeTdpclpvZy05MGZ4VGkzaTFZaG9LUGhCaWpr?oc=5",
+   "tag": "BCE taux",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
+  {
+   "titre": "C'était un \"petit prix à payer\" pour Trump: propulsés par la guerre au Moyen-Orient, les cours du pétrole ont bondi de plus de 40% en 2026 (mais l'offre devrait devenir excédentaire en 2027)",
+   "source": "BFM Économie",
+   "date": "Fri, 01 Jan 2027 13:53:55 GMT",
+   "lien": "https://www.bfmtv.com/economie/entreprises/energie/c-etait-un-petit-prix-a-payer-pour-trump-propulses-par-la-guerre-au-moyen-orient-les-cours-du-petrole-ont-bondi-de-plus-de-40-en-2026-mais-l-offre-devrait-devenir-excedentaire-en-2027_AD-202701010242.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
+  {
+   "titre": "Les actions indiennes terminent la semaine quasi inchangées ; le pétrole et la Réserve fédérale (Fed) pèsent sur l’appétit pour le risque - Zonebourse Suisse",
+   "source": "Zonebourse Suisse",
    "date": "Fri, 01 Jan 2027 10:28:31 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPeXdQSWRMZUJFMHVpbHJGZnJKaXJFMkVtejZhc3BJd1ExUElOTVZiamFVNkJKdGVRcjJRbXhieFFvQVBGaE1qeWhXUHlZcTZoMUJhc3FzUnZqdW94UXhJZEhFT3lYUGhfd2dyNEdCbGlEakFPbGh6cjhnR3d0U2JqbEwtaFVINlJHUXROWXRZNDNqSElWRjFoazBNd0tDT3JyX1NOX1JCRVdjYTFDbUt2eWhaRzA4SU9YVS1DTEJxNzZiTGs1VUtnVGFwWC1pTVRHSmhlUXd3MGpRMmZhYWtwdERxYzY2WDNjRFctLXg3MA?oc=5",
+   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMlFhVERhd1RZQXA4VXdQTFFZNmE1WFk2SjZ4S3JyTk9Cc2hxUFg0Q25BbzVTRmltTUNjSnVoUW9TTmkySG0zbTZDYTQwS3RXUUU1eGxqSHFkLUstb0lNdFB5ZjZCSmk3LTlvYTZLWF9oTmhQeF9HUDlEMXhUd0JHVkJxeHZoa0ZUMWF2bUlDZDBac1ZqOHE3UHB3MHJZVmZwWVJPQ0ZOVkpnWGlWN0YzZk9rXzRXNjZCaDJ6cnFTdENQMFUtR0RXMjBGSUlzV21Sb2JYalhYdExjRmRDTjFGanAtc05CT1UzMDdTN3lR?oc=5",
    "tag": "Fed taux",
    "categorie": "eco",
    "sentiment": "negative"
@@ -130,6 +157,15 @@
    "tag": "inflation zone euro",
    "categorie": "eco",
    "sentiment": "positive"
+  },
+  {
+   "titre": "Parents, malades, étudiants... Ces mesures qui changent leur budget quotidien - Les Echos",
+   "source": "Les Echos",
+   "date": "Fri, 01 Jan 2027 08:15:08 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeGRZQzExTGk4QlBMOTY0OExZUW1KX0NkYVpfM0pIOVJ4Vjlfd3NNd1NwVmdZamhfZDl1Ri1Dcm9OVXlvQ1c3VnpHU0pRYXBxMlR1MGEySDEyYURCcks4UVd1YW16N01WbkJXc1oxX1pJM1dCTjJ5Z2UtbVZ2SUlNX001bmpzdW9nTGN3VUc2Y0hYMVRUZUE1cEQ5YjdIeEJEMFZzVHF2UFlDUGF6MnNQLTJ5V2Jva1NHTVdGVUp2enVHNTZt?oc=5",
+   "tag": "BCE taux",
+   "categorie": "eco",
+   "sentiment": "neutre"
   },
   {
    "titre": "\"Le Canada a profité des États-Unis pendant de très, très nombreuses années\": Donald Trump impose des droits de douane de 35% sur les voitures canadiennes, Ottawa dénonce des mesures \"totalement injustifiées\" et menace de répliquer",
@@ -150,38 +186,11 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "La Réserve fédérale (Fed) injecte 20,5 milliards de dollars via sa facilité de pension avant la fin de l’année - Zonebourse Suisse",
-   "source": "Zonebourse Suisse",
-   "date": "Thu, 31 Dec 2026 20:08:12 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVURKVGp3bm9qdFRLakFUX3JKb2VfSzBxYnF4dmh2RVUzQVBCWWxjSkVvM0NxcXRYbW43NXptSGplc2JfNWVXOVg4ZE9QRGQ3TXhCZkc1SlpSeFlVanptYXFDUnRCM0NLaUt3cTZyaXB2SGpNaXdJb2RWN0F4cWI5OEVFMzA5c1UtTXM5enFpRHJtTkpfTTBQdWN4aFB2MVlXeE5URkQ0d0dDWkJUalJrS1JHWUJPYmt1ZENDU2RaU1Fmc0RPYl9GVkdJQUp2bUdEWHlpd1pLNmxHbmdtQl9iSWxDRVE4Wm5LcDhmenVB?oc=5",
-   "tag": "Fed taux",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Fed injects $20.5 billion in repo facility ahead of year-end - TradingView",
+   "titre": "Le Dow Jones perd 447 points, Wall Street clôture 2026 sur une note morose - TradingView",
    "source": "TradingView",
-   "date": "Thu, 31 Dec 2026 20:05:51 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdFQwMTBWYWpjMGpoOFd2ejdaczFvZ2ZORTRiWkhOQUxyZW82ZW5GQ3FPOG44Yzk3TV9NUjZWeUtIajZYTTBsSTdTcVU5LUFhNUNDNDM0MDFtVGpLcVYyM1hoLXNKeVo0bVJWWUJvSm05RXlINVM0YVJCNUpfNjJaUFBZRW1kWFBaeEdHSmY4czhmTnRQMW9lSTJuTFpZdUZqeURObjVTY3FjdnhhYWpFeHY1MW5ZMk04MGg5bWNjNDhLdFZkSXUw?oc=5",
-   "tag": "Fed taux",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Les traders anticipent trois hausses des taux de la Fed d’ici à juin, alors que les risques inflationnistes augmentent - Zonebourse Suisse",
-   "source": "Zonebourse Suisse",
-   "date": "Thu, 31 Dec 2026 18:22:14 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNW4zQ01UbnJ0T2JHbHB1dkZmRzkzRFFrNjdFN1Y2cmttbFh5NHpLV01VT0lXRUlZUTdVMEFjbjBqdnY4YjBNa0FIZElIMXRDczl3R2ExUXdlcTdkVFFsdjY0V3UtRHBwODRWWDlTYnVZdnZUVXlvWUI5M201YV9lN3FYRG16WFBKWk5lSVVMVVgzVm9fYXpDc2s1SlhMYk9sU2Jwbk1CVTcwMHNNc21Yd3NpMzhuVG42X09qcmdZOTJXVXpTcU8wNjN6SGI3aG1sSksxRldpaDVsNWNqNFROcExUREt6VzljQU1peTNWMA?oc=5",
-   "tag": "Fed taux",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "2026's economic takeaways: sticky inflation, Fed hikes, declining egg prices - TradingView",
-   "source": "TradingView",
-   "date": "Thu, 31 Dec 2026 18:19:38 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVU96VnJNVUMyRDVvWnluWUotNm9NME5yeUh5RUNBbEVDRU45UFFfUFpZTW1lYVZ5R2xPN3IySnNXTlJiV2Q3WlZRb2JtWV83M3dIb1V0V1JtMnEtQVE5YzJsNm9wd3Y0c2xvTThFaUdwWEd1LWdlVlo1UkpMbFFHWlR1R3F4WTNJdVA5Y3ZwQzlfREdvVTNJeDBOemFJdUF3Sm5odW1WR012clZqdzFOdHhOUWpWal9Ba2ppSmJNQmhmWFVoLUpmWWYtaFFqNWxq?oc=5",
-   "tag": "Fed taux",
+   "date": "Thu, 31 Dec 2026 21:17:55 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sQzFzdVh1c3F5SXZvQVhvSHl2d0h3eDUydmZVbjJ2blBoZVN6MmhHUHo5M1J3dzY3X2pZcWVEUEtZbGR6NHJsTWNjcExMTXBzQWZPNmNVLVJpMXlCY1JNUXpFZ29Xdw?oc=5",
+   "tag": "BCE taux",
    "categorie": "eco",
    "sentiment": "neutre"
   },
@@ -211,33 +220,6 @@
    "tag": "BFM Économie",
    "categorie": "eco",
    "sentiment": "positive"
-  },
-  {
-   "titre": "Droits de douane de Trump",
-   "source": "BFM Économie",
-   "date": "Thu, 31 Dec 2026 10:47:02 GMT",
-   "lien": "https://www.bfmtv.com/economie/international/droits-de-douane-de-trump_DN-202504040609.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "De nouvelles surtaxes qui font flamber les cours du métal: Donald Trump impose 15% de droits de douane sur le cuivre dès le 1er janvier et 30% en 2028",
-   "source": "BFM Économie",
-   "date": "Thu, 31 Dec 2026 10:47:01 GMT",
-   "lien": "https://www.bfmtv.com/economie/international/de-nouvelles-surtaxes-qui-font-flamber-les-cours-du-metal-donald-trump-impose-15-de-droits-de-douane-sur-le-cuivre-des-le-1er-janvier-et-30-en-2028_AD-202612310278.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "+6% pour le Cac 40 en 2026 : bien mais peut mieux faire",
-   "source": "BFM Économie",
-   "date": "Thu, 31 Dec 2026 10:38:53 GMT",
-   "lien": "https://www.bfmtv.com/economie/video-6-pour-le-cac-40-en-2026-bien-mais-peut-mieux-faire_VN-202612310275.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
   }
  ],
  "fiscal": [],
@@ -315,6 +297,15 @@
    "sentiment": "positive"
   },
   {
+   "titre": "Point sur… Echiquier Artificial Intelligence ǀ Janvier 2026 - La Financière de l'Echiquier",
+   "source": "La Financière de l'Echiquier",
+   "date": "Thu, 15 Jan 2026 08:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeF9ObU9hYmlReDZpSlRLYVUwMXZ5c3dnZUFWU0dzaUJ0bVVYUnl1Nnp4UnZUaGN0T2tFU3FaUE1hYkJpa2xWMUVha3lPNWxZMk5UNHBoRS1CNnZySENRTWNsVEVGcmVOWlVMRzV2UlJlMUVMblhScjVYWUg4ODNZOERoekhmZWdLREZ5dnRuLWV3VTJ0dnc?oc=5",
+   "tag": "Echiquier Artificial Intelligence",
+   "categorie": "uc",
+   "sentiment": "neutre"
+  },
+  {
    "titre": "Echiquier Artificial Intelligence K USD - USD - LU2417017865 - Cours OPCVM - Boursorama",
    "source": "Boursorama",
    "date": "Fri, 17 Oct 2025 22:32:20 GMT",
@@ -347,15 +338,6 @@
    "date": "Wed, 12 Jan 2022 16:36:39 GMT",
    "lien": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUXl0NjdwQl9jcU1lQ1ZRRElGUGFwVFVrYnhoVG0xYXV3MlNZeTlTQmtCdEFqYkVfcWdOdFJJbTFWd3VKbVdoZmF0NjJsZkdrQlJRT0xGQmVwZmtId2ozZXQyNnlFOXpuM2lHWmFZN3RxQ21pem9ySnFVVVJFdHJKY01ZcURYZGhGYkxJ?oc=5",
    "tag": "DNCA Invest SRI Norden Europe",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "CPR Invest Climate Action A EUR Inc - EUR - LU1902443693 - Cours OPCVM - Boursorama",
-   "source": "Boursorama",
-   "date": "Tue, 31 Aug 2021 00:47:29 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ud2dBZkxHamhxN1JlMGtTc0tOOWVuWWtSVmMtZE9zSkNfNGJIc0xyWFZUb1dlS0ZXMWtpQ21Bc2Q5N3B6cy1vQVhVcWk1S002ZkR3c3M5RlJ1dGpQMUo5Q1BNSGRXQlc4?oc=5",
-   "tag": "CPR Invest Climate Action",
    "categorie": "uc",
    "sentiment": "neutre"
   },
