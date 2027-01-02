@@ -1,5 +1,5 @@
 {
- "genere": "2027-01-02T12:05:43.696Z",
+ "genere": "2027-01-02T18:17:35.326Z",
  "globales": [
   {
    "titre": "Le ralentissement des investissements dans l’IA entraînera une baisse des taux d’intérêt - Morningstar",
@@ -105,6 +105,24 @@
  ],
  "eco": [
   {
+   "titre": "Tesla se rapproche des 2 millions de voitures vendues: l'entreprise a battu son record de ventes en 2026 (mais reste très loin du Chinois BYD)",
+   "source": "BFM Économie",
+   "date": "Sat, 02 Jan 2027 15:56:36 GMT",
+   "lien": "https://www.bfmtv.com/economie/entreprises/tesla-se-rapproche-des-2-millions-de-voitures-vendues-l-entreprise-a-battu-son-record-de-ventes-en-2026-mais-reste-tres-loin-du-chinois-byd_AD-202701020234.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "positive"
+  },
+  {
+   "titre": "Palaces ressuscités, destinations inédites et nouveaux marchés : voici les ouvertures les plus attendues dans l’hôtellerie de luxe en 2027 (La Grande-Motte veut aussi sa part du gâteau)",
+   "source": "BFM Économie",
+   "date": "Sat, 02 Jan 2027 15:52:29 GMT",
+   "lien": "https://www.bfmtv.com/economie/international/palaces-ressuscites-destinations-inedites-et-nouveaux-marches-voici-les-ouvertures-les-plus-attendues-dans-l-hotellerie-de-luxe-en-2027-la-grande-motte-veut-aussi-sa-part-du-gateau_GN-202701020232.html",
+   "tag": "BFM Économie",
+   "categorie": "eco",
+   "sentiment": "neutre"
+  },
+  {
    "titre": "Que l'IA soit \"orientée vers le bien\": la Chine a présenté un projet de réglementation face aux \"risques extrêmes\" de l'intelligence artificielle",
    "source": "BFM Économie",
    "date": "Sat, 02 Jan 2027 10:48:15 GMT",
@@ -121,15 +139,6 @@
    "tag": "BCE taux",
    "categorie": "eco",
    "sentiment": "negative"
-  },
-  {
-   "titre": "Budget 2027 : les principales mesures qui vont transformer l’immobilier - Le Revenu",
-   "source": "Le Revenu",
-   "date": "Sat, 02 Jan 2027 08:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdE1ockJFeXBhT08xQ1ZtYjQ1cEJ6d3VPWndNbXBEVVNZdU9iZ3ZFSjkwc2JKRFNyZDlFMU5CTXc3U1NsS1dVR3k3VVJJRm52RnlEcjZBUmtUaGk0N0VrVFNBc0N0Mjd6T1k3ekxCa0RQblRJMWF6cUplbUpDTFNBdUd2bzRuTW9kRnY4NHdiVkdxVm5FV19xZTJjMkNiOHFTbkJybllZaTNMa0JYaTZmemJkWmxnV0Nja1VzOWlOLXJWdS1SbkRYN0xQd2oxdWlQaF93?oc=5",
-   "tag": "BCE taux",
-   "categorie": "eco",
-   "sentiment": "neutre"
   },
   {
    "titre": "CAC 40 : alors que l'Europe triomphe de Wall Street, Paris est toujours à la traîne - Le Revenu",
@@ -159,15 +168,6 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "Livret A : 367 euros d'intérêts au mieux en 2026, ce que vous pourriez toucher en 2027 si le taux remonte - Capital.fr",
-   "source": "Capital.fr",
-   "date": "Fri, 01 Jan 2027 14:20:31 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQY3UzbXNmd055TGxfeVh2SzVCRDlkZWN6MV8xeVdOaDNKQjVVdTNVMXdiTFVaTDB3NU9YUUo5Q2JPdWtCUXZIR19SemJhcjhWdzVzSXkwNkgyT3MtMjVqUjhpTEFpb3V2bHRHeVcyeVlUd1Rlcjg1a0RUTFVqdmtTX3dBUFVERl9Mc3ZCODUzbF8zRnNJZF9ZVHlJNGdfd0hfX0JYMWlPcXR0OFJEVWNkVDNoMHdCd2ZWS1FaMWl3NVJhTmZQeTdpclpvZy05MGZ4VGkzaTFZaG9LUGhCaWpr?oc=5",
-   "tag": "BCE taux",
-   "categorie": "eco",
-   "sentiment": "positive"
-  },
-  {
    "titre": "C'était un \"petit prix à payer\" pour Trump: propulsés par la guerre au Moyen-Orient, les cours du pétrole ont bondi de plus de 40% en 2026 (mais l'offre devrait devenir excédentaire en 2027)",
    "source": "BFM Économie",
    "date": "Fri, 01 Jan 2027 13:53:55 GMT",
@@ -175,33 +175,6 @@
    "tag": "BFM Économie",
    "categorie": "eco",
    "sentiment": "positive"
-  },
-  {
-   "titre": "\"Le Canada a profité des États-Unis pendant de très, très nombreuses années\": Donald Trump impose des droits de douane de 35% sur les voitures canadiennes, Ottawa dénonce des mesures \"totalement injustifiées\" et menace de répliquer",
-   "source": "BFM Économie",
-   "date": "Fri, 01 Jan 2027 07:40:32 GMT",
-   "lien": "https://www.bfmtv.com/economie/international/le-canada-a-profite-des-etats-unis-pendant-de-tres-tres-nombreuses-annees-donald-trump-impose-des-droits-de-douane-de-35-sur-les-voitures-canadiennes-ottawa-denonce-des-mesures-totalement-injustifiees-et-menace-de-repliquer_AD-202701010128.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "negative"
-  },
-  {
-   "titre": "L'Europe ferme ses ports au GNL russe: à partir de ce 1er janvier, l'UE interdit officiellement les importations de gaz naturel liquifié depuis la Russie (mais les approvisionnements par gazoduc pourront continuer jusqu’à la fin de l'année)",
-   "source": "BFM Économie",
-   "date": "Fri, 01 Jan 2027 06:08:00 GMT",
-   "lien": "https://www.bfmtv.com/economie/entreprises/energie/l-europe-ferme-ses-ports-au-gnl-russe-a-partir-de-ce-1er-janvier-l-ue-interdit-officiellement-les-importations-de-gaz-naturel-liquifie-depuis-la-russie-mais-les-approvisionnements-par-gazoduc-pourront-continuer-jusqu-a-la-fin-de-l-annee_AD-202701010082.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "2026 aura été l'année du comeback pour le dollar",
-   "source": "BFM Économie",
-   "date": "Thu, 31 Dec 2026 17:00:05 GMT",
-   "lien": "https://www.bfmtv.com/economie/video-2026-aura-ete-l-annee-du-comeback-pour-le-dollar_VN-202612310399.html",
-   "tag": "BFM Économie",
-   "categorie": "eco",
-   "sentiment": "neutre"
   }
  ],
  "fiscal": [],
@@ -211,6 +184,15 @@
    "source": "Periskopi",
    "date": "Fri, 01 Jan 2027 21:04:08 GMT",
    "lien": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeXh3ZWZXTXhUV3g1NGNaTTl6U0VJY2NZek9GQ2xPeGRQd3gydkZNSXZxNU1Fb1lZemZWR1RCNnRmOHdKQ0NuLTNmNmk1VG12RmJrS3ZpWGZFWmJJb2k3Uk1KZTFDWkNuaEJjMUJEUHJ2b1pTajZ4SjByclFZSXd1Mnk5NFV5dkhWZXJHTXpwdzlNSlBiMm5RZUZ3?oc=5",
+   "tag": "Magellan",
+   "categorie": "uc",
+   "sentiment": "neutre"
+  },
+  {
+   "titre": "Un manchot de Magellan qui est apparu blessé à Las Grutas est retourné à la mer après quatre mois de réhabilitation - Noticias Ambientales",
+   "source": "Noticias Ambientales",
+   "date": "Sun, 27 Dec 2026 23:05:36 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZ1lDblVZbGNtbk51R3F5d05ybVdfT25UeFFWVzlwV0ZnVEpJdXNGTDBmTzFvT0dmcnhzUFU1Rzh6SXhGWk81cDdzY0l6VmRlenRwM1p0MnFVcUFMLWxxbUJJWHV2WGpNdTl4aGl2SmxlQ19kYVh6alZJNDRtZWQ1TE1Mb1RwR1VtRDEzMm1BRkpsS1NiYlJ4SVdsQ2txcTVvQ0FoWVdRRjl4ck9VNW5WOFdoOTRTa1hxSVRNd2RLNm9mRjdNbnVKRzh4bmFyYS1NZWJ0NnhVam4yWEFicW9KQkh3bHd5WDFBRkRiSdIB8gFBVV95cUxOd2pKcE43QS1mMWlSNVVIbjhIS19YT1pSbGlDT3o0YWFLWjZiUHVrb1pGT2lzWXByUm9PZm1EY19JRGhiSUhjOENFRlcxS3VGWXlvVFBzY3lMcmFmWGxub05QYkJyZWRWYmg5WGxxbUZ5b2tFMFdEZmtCQ0ZpTDBCM0djN1htRGFhUm1UdmN4OXVCUExqaWdibnJfWW85RVpsR0kyX1Zvcm5CTTlqbzhQdndWdzB0TmN5Mlc2VUhNUFNPeUg2QzVSWGdkZjQzNmlFWmRIUWIzSHpxTG9abkJHTndGU0FyX1B5SjlCMWg3VmpjZw?oc=5",
    "tag": "Magellan",
    "categorie": "uc",
    "sentiment": "neutre"
@@ -324,19 +306,10 @@
    "sentiment": "neutre"
   },
   {
-   "titre": "Investir dans une alimentation eco responsable avec le fonds Thématique Pictet Nutrition - Cafédelabourse",
-   "source": "Cafédelabourse",
-   "date": "Wed, 14 Apr 2021 07:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZUZPMF84Q2xFeXc1U2dCR092ZUdid2wxeV9xX0sydktRWjRqc2o4ZzZSWEZKVFhCZ1JQR2dYcU1NR3FuS0ZMRUFvNG41S2oydV9WN21QUkQ0cHNSVzFWNHlIVmh0OENNLURlNDIwdmJ1UkJERGEwV08yTmFKNDJaWHVsMlVJb2wxWFp3ZENkSVY0WGZycnRzYUJWZTJCMHEyRzNBQ1pmUEhoZW1tX2pJZzdHSQ?oc=5",
-   "tag": "Pictet Nutrition",
-   "categorie": "uc",
-   "sentiment": "neutre"
-  },
-  {
-   "titre": "Keith Ney est nommé co-gérant de Carmignac patrimoine - allnews.ch",
-   "source": "allnews.ch",
-   "date": "Mon, 12 Apr 2021 07:00:00 GMT",
-   "lien": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONm9QSkl3eExRbWRqSWFMUGM5WlJDcjRGemVDWGZucUQ3THMyeURsdWZHS01BcGRVTHgxQkVwT2UtVU1TVm9lcUZ2UnR1MTlfekdWUEJkU3lORlFOZjRIT182YnVNa1FFb0VQWXFpYnlJUUNraF9pWnMtUWIxcERTT0tEbmlRczJ6T0NZRUdDNm1NUXNJRzlRSkJpaG93QUNFOG1USndDQQ?oc=5",
+   "titre": "Carmignac Patrimoine renforce son équipe de gestion - Profession CGP",
+   "source": "Profession CGP",
+   "date": "Thu, 15 Apr 2021 07:00:00 GMT",
+   "lien": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdkJWVkVvQ3R1cTZJUzB6OUQ3OVp5cHhqbm0tVEtqTURwNzNjRUc1RG5sWVNQVlRaVTVkOTh6SmNlTkFQWUJvYlptZzROdldLMml6RzFNNkxTWEtsWkpoRlM4U0xyLTlEcVIxYXVzTjNUTGNUT0tDaVZLTDN3NzVwSVY4VWlGVU9oQzhDUTFMLTFpUWhtdXp3cjNhQmVMbU4xZHNzZDdTZmsxZUhFS0ZXSFlXdXBac2tyTFE?oc=5",
    "tag": "Carmignac Patrimoine",
    "categorie": "uc",
    "sentiment": "neutre"
